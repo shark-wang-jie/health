@@ -2,12 +2,12 @@
   "schema_version": 3,
   "date": "2026-11-28",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
-  "training_status": "unknown",
-  "training_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-11-28 21:33 用户「封账」。饮食：早餐悦鲜活自制酸奶2瓶520mL、午饭沙县单腿版655、下午加餐脐橙2个+荞麦锅巴100g、晚饭聚餐（烤羊排半份/羊蝎子4块/羊拐筋4块/花生半盘/拍黄瓜半盘/花蛤半碗/黄油炼乳烤土司2片/烤油边2大串/掌中宝2串/北冰洋1罐）。训练：用户确认休息日，无训练，按confirmed_rest。全天热量5427.3、蛋白294.5、脂肪309.8、碳水338.2、钠约11600，日内盈余3244.2。全部晚饭条目为按用户口述份量估算（source_kind=label_known_quantity/photo_estimate），羊排按带骨半份可食约410g、偏肥口径300kcal/100g估，误差主要来自肥瘦比例（全天区间约4800–6100kcal）。本日为已知的一次性高摄入日，不作为趋势校准样本，不触发任何补偿性调整。",
+  "food_coverage": "confirmed_complete",
+  "training_status": "confirmed_rest",
+  "training_coverage": "confirmed_complete",
   "missing_sections": [],
   "non_energy_pending_notes": [],
   "trend_context": [],
@@ -364,7 +364,7 @@
       "fat_g": 309.8,
       "carbs_g": 338.2
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": -3244.2000000000003,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -375,14 +375,14 @@
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2183.1,
     "estimated_deficit_kcal": -3244.2000000000003,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": -3244.2000000000003,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1800.0,
       1800.0
     ],
-    "target_is_provisional": true,
-    "energy_estimate_provisional": true,
+    "target_is_provisional": false,
+    "energy_estimate_provisional": false,
     "consumed_entries": 14,
     "protein_by_meal_g": {
       "afternoon_snack": 8.8,
@@ -390,11 +390,7 @@
       "dinner": 228.5,
       "lunch": 40.0
     },
-    "warnings": [
-      "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
@@ -414,5 +410,6 @@
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
