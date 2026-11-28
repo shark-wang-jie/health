@@ -130,6 +130,216 @@
       "sodium_mg_estimate": null,
       "basis": "用户2026-11-28报「大概100g荞麦锅巴」；沿本月同款标签1667kJ/100g（P5.6/F2.8/C83.5，无钠数据）。",
       "uncertainty": "用户估重100g；本月第4次同类（11-11 200g、11-15 200g、11-19 216g、11-28 100g）。"
+    },
+    {
+      "id": "dinner_lamb_ribs_half_nov28",
+      "meal": "dinner",
+      "description": "晚饭烤羊排：整份生重1500g（三斤，带骨），吃一半≈带骨750g，可食肉约410g（偏肥）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 410.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 1230.0,
+      "kcal_booked": 1230.0,
+      "kcal_range": [
+        980,
+        1480
+      ],
+      "protein_g_estimate": 78.0,
+      "fat_g_estimate": 107.0,
+      "carbs_g_estimate": 0.0,
+      "sodium_mg_estimate": 1230.0,
+      "potassium_mg_estimate": null,
+      "basis": "用户2026-11-28报「羊排吃了一半 生重三斤 偏肥」；按带骨可食率55%、烤羊排（偏肥）约300kcal/100g可食（P19/F26）估410g=1230kcal。",
+      "uncertainty": "带骨重为用户报告；可食率与肥瘦比例按经验估，脂肪可能上下浮动30g。"
+    },
+    {
+      "id": "dinner_lamb_knuckle_4_nov28",
+      "meal": "dinner",
+      "description": "晚饭羊拐筋4块",
+      "source_kind": "photo_estimate",
+      "quantity_g": 220.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 440.0,
+      "kcal_booked": 440.0,
+      "kcal_range": [
+        340,
+        540
+      ],
+      "protein_g_estimate": 44.0,
+      "fat_g_estimate": 20.0,
+      "carbs_g_estimate": 6.0,
+      "sodium_mg_estimate": 880.0,
+      "potassium_mg_estimate": 900,
+      "basis": "用户报「羊拐筋…各四块」；按每块可食约55g、熟制羊拐筋约200kcal/100g（P20/F9）估220g=440kcal。",
+      "uncertainty": "单块可食重量未称，按常见size估；区间340–540。"
+    },
+    {
+      "id": "dinner_lamb_spine_4_nov28",
+      "meal": "dinner",
+      "description": "晚饭羊蝎子4块（挑肉吃）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 280.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 560.0,
+      "kcal_booked": 560.0,
+      "kcal_range": [
+        420,
+        700
+      ],
+      "protein_g_estimate": 48.0,
+      "fat_g_estimate": 39.0,
+      "carbs_g_estimate": 2.0,
+      "sodium_mg_estimate": 1120.0,
+      "potassium_mg_estimate": 1400,
+      "basis": "用户报「羊蝎子…各四块」；按每块可食肉约70g、红汤熟制羊蝎子约200kcal/100g（P17/F14）估280g=560kcal。",
+      "uncertainty": "单块大小未称；未计入涮菜与汤底吸油。"
+    },
+    {
+      "id": "dinner_peanut_half_nov28",
+      "meal": "dinner",
+      "description": "晚饭煮花生约半盘（带壳约125g，可食约75g）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 75.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 235.0,
+      "kcal_booked": 235.0,
+      "kcal_range": [
+        180,
+        300
+      ],
+      "protein_g_estimate": 9.0,
+      "fat_g_estimate": 19.0,
+      "carbs_g_estimate": 6.0,
+      "sodium_mg_estimate": 300.0,
+      "potassium_mg_estimate": 60,
+      "basis": "用户报花生吃了一半；整盘带壳约250g，可食率约60%→75g；煮花生可食313kcal/100g（P12/F25/C16）。",
+      "uncertainty": "带壳重量与可食率均按经验估。"
+    },
+    {
+      "id": "dinner_cucumber_half_nov28",
+      "meal": "dinner",
+      "description": "晚饭拍黄瓜半盘约100g",
+      "source_kind": "photo_estimate",
+      "quantity_g": 100.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 35.0,
+      "kcal_booked": 35.0,
+      "kcal_range": [
+        25,
+        50
+      ],
+      "protein_g_estimate": 1.5,
+      "fat_g_estimate": 2.0,
+      "carbs_g_estimate": 6.0,
+      "sodium_mg_estimate": 100.0,
+      "potassium_mg_estimate": 300,
+      "basis": "用户报黄瓜吃了一半；拍黄瓜约35kcal/100g（含少量油）。",
+      "uncertainty": "份量估。"
+    },
+    {
+      "id": "dinner_clam_half_nov28",
+      "meal": "dinner",
+      "description": "晚饭花蛤约半碗（带壳约150g，可食约75g）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 75.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 55.0,
+      "kcal_booked": 55.0,
+      "kcal_range": [
+        40,
+        90
+      ],
+      "protein_g_estimate": 8.0,
+      "fat_g_estimate": 1.0,
+      "carbs_g_estimate": 2.0,
+      "sodium_mg_estimate": 80.0,
+      "potassium_mg_estimate": 300,
+      "basis": "用户报花蛤吃了一半；蛤蜊肉约70kcal/100g（P11/F1.5），汤未喝。",
+      "uncertainty": "带壳重量估。"
+    },
+    {
+      "id": "dinner_butter_condensed_toast_2_nov28",
+      "meal": "dinner",
+      "description": "晚饭黄油炼乳烤吐司2片",
+      "source_kind": "photo_estimate",
+      "quantity_g": 160.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 420.0,
+      "kcal_booked": 420.0,
+      "kcal_range": [
+        360,
+        480
+      ],
+      "protein_g_estimate": 8.0,
+      "fat_g_estimate": 22.0,
+      "carbs_g_estimate": 48.0,
+      "sodium_mg_estimate": 260.0,
+      "potassium_mg_estimate": 300,
+      "basis": "用户报「黄油炼乳烤吐司两片」；按厚片吐司每片40g=110kcal、黄油8g=60kcal、炼乳10g=40kcal，单片约210kcal×2。",
+      "uncertainty": "黄油/炼乳用量按常见涂抹量估，实际可能更多。"
+    },
+    {
+      "id": "dinner_bbq_fat_skewer_2_nov28",
+      "meal": "dinner",
+      "description": "烤油边2大串（每串3块肉，约140g）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 140.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 560.0,
+      "kcal_booked": 560.0,
+      "kcal_range": [
+        440,
+        700
+      ],
+      "protein_g_estimate": 20.0,
+      "fat_g_estimate": 50.0,
+      "carbs_g_estimate": 1.0,
+      "sodium_mg_estimate": 700.0,
+      "potassium_mg_estimate": 300,
+      "basis": "用户报「两大串烤油边（每个三块肉）」；猪油边属高脂部位，按烤制约400kcal/100g（P14/F36）估140g=560kcal。",
+      "uncertainty": "串重按常见烧烤串估；油边肥瘦差异大，区间440–700。"
+    },
+    {
+      "id": "dinner_chicken_paw_2_nov28",
+      "meal": "dinner",
+      "description": "掌中宝2串（约80g）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 80.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 168.0,
+      "kcal_booked": 168.0,
+      "kcal_range": [
+        140,
+        220
+      ],
+      "protein_g_estimate": 12.0,
+      "fat_g_estimate": 10.0,
+      "carbs_g_estimate": 2.0,
+      "sodium_mg_estimate": 160.0,
+      "potassium_mg_estimate": 240,
+      "basis": "用户报「两串掌中宝」；鸡掌中宝（软骨+筋）烤制约210kcal/100g（P15/F12）。",
+      "uncertainty": "串重估。"
+    },
+    {
+      "id": "dinner_bingyangyang_1_nov28",
+      "meal": "dinner",
+      "description": "北冰洋橘子汽水1罐330mL",
+      "source_kind": "photo_estimate",
+      "quantity_g": 330.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 145.0,
+      "kcal_booked": 145.0,
+      "kcal_range": [
+        140,
+        160
+      ],
+      "protein_g_estimate": 0.0,
+      "fat_g_estimate": 0.0,
+      "carbs_g_estimate": 36.0,
+      "sodium_mg_estimate": 36.0,
+      "potassium_mg_estimate": 15,
+      "basis": "用户报「一罐北冰洋」；按330mL、约44kcal/100mL、糖约11g/100mL。",
+      "uncertainty": "罐装规格按常见330mL。"
     }
   ],
   "exercise_entries": [],
@@ -142,29 +352,29 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1579.3000000000002,
-    "intake_kcal_booked": 1579.3000000000002,
-    "protein_g_estimate": 66.0,
-    "fat_g_estimate": 39.8,
-    "carbs_g_estimate": 229.2,
-    "intake_kcal_estimate": 1579.3000000000002,
+    "intake_kcal_base_estimate": 5427.3,
+    "intake_kcal_booked": 5427.3,
+    "protein_g_estimate": 294.5,
+    "fat_g_estimate": 309.8,
+    "carbs_g_estimate": 338.2,
+    "intake_kcal_estimate": 5427.3,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 66.0,
-      "fat_g": 39.8,
-      "carbs_g": 229.2
+      "protein_g": 294.5,
+      "fat_g": 309.8,
+      "carbs_g": 338.2
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1390.0,
-      1780.0
+      4455.0,
+      6500.0
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2183.1,
-    "estimated_deficit_kcal": 603.7999999999997,
+    "estimated_deficit_kcal": -3244.2000000000003,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -173,10 +383,11 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 4,
+    "consumed_entries": 14,
     "protein_by_meal_g": {
       "afternoon_snack": 8.8,
       "breakfast": 17.2,
+      "dinner": 228.5,
       "lunch": 40.0
     },
     "warnings": [
@@ -197,8 +408,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2112.0,
-    "sodium_mg_entries_with_data": 3,
+    "sodium_mg_known_sum": 6978.0,
+    "sodium_mg_entries_with_data": 13,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
