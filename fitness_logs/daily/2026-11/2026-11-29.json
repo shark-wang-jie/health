@@ -141,7 +141,7 @@
     {
       "id": "apple_watch_indoor_walk_nov29",
       "event_id": "apple_watch_workout_2026_11_29_walk",
-      "type": "室内步行（Apple Watch 记录）",
+      "type": "室内步行·爬坡训练（Apple Watch 记录，跑步机坡度走）",
       "source": "用户上传 Apple Watch 训练摘要截图：2026-11-29 14:26–14:56",
       "energy_scope": "session_active",
       "active_kcal": 341.0,
@@ -159,8 +159,8 @@
         "aqi": 70
       },
       "estimate_method": "Apple Watch 实测（第三方算法）；室内模式无GPS，按步频与摆臂估算",
-      "uncertainty": "明显高估：2.00km/30.25分钟=3.97km/h，按87kg体重慢走净耗能约100–130kcal，手表给341kcal偏高约2.5–3倍。与 11-27 室内步行（2.85km/41分钟=384kcal）同一系统性偏差，室内模式无GPS时按摆臂幅度估能。",
-      "energy_interpretation_basis": "截图动态千卡341、总千卡397、时长0:30:15、距离2.00km、平均配速15'03\"/km；active_kcal按实测录入但标注为高估，保守核算应按100–130kcal折算。"
+      "uncertainty": "用户2026-11-29说明「这是爬坡训练」——即跑步机坡度走，非平地散步。此前按平地 4km/h 判为高估（100–130kcal）不成立：87kg 者在 4km/h 下，坡度5%约 4.3MET（净约5.0kcal/min，30分钟≈150）、10%约5.5MET（净约6.8，≈205）、15%约6.7MET（净约8.7，≈260）、20%约7.9MET（净约10.5，≈315）。手表341kcal对应约 20–22% 坡度，仅在坡度很大时成立；未提供坡度，故合理区间 200–360kcal，记账保留手表示数。",
+      "energy_interpretation_basis": "截图动态千卡341、总千卡397、时长0:30:15、距离2.00km、平均配速15'03\"/km；用户补充为爬坡训练。active_kcal按实测录入；若坡度未知，保守按 205–260（10–15%）折算。"
     }
   ],
   "recovery": {
