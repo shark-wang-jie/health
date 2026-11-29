@@ -133,22 +133,22 @@
     {
       "id": "dinner_braised_chicken_half_nov29",
       "meal": "dinner",
-      "description": "晚饭炒鸡+宽粉（吃了半份，约250g）",
+      "description": "晚饭炒鸡+宽粉（用户实际吃了约一斤=500g）",
       "source_kind": "photo_estimate",
-      "quantity_g": 250,
+      "quantity_g": 500,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 450.0,
-      "kcal_booked": 450.0,
+      "kcal_base_estimate": 950.0,
+      "kcal_booked": 950.0,
       "kcal_range": [
-        320,
-        600
+        780.0,
+        1150.0
       ],
-      "protein_g_estimate": 30.0,
-      "fat_g_estimate": 27.0,
-      "carbs_g_estimate": 22.0,
-      "sodium_mg_estimate": 900,
-      "basis": "用户报「炒鸡和宽粉吃了一半」；按带骨鸡块可食约200kcal/100g、宽粉吸油后约200kcal/100g、整份约900kcal折半。",
-      "uncertainty": "整份重量未知，按常见大盘估；区间320–600。"
+      "protein_g_estimate": 55.0,
+      "fat_g_estimate": 55.0,
+      "carbs_g_estimate": 42.0,
+      "sodium_mg_estimate": 1800,
+      "basis": "用户2026-11-29更正：「炒鸡份量蛮大的 应该不止半斤 我吃的都有一斤」→ 按实吃500g计；带骨鸡块可食约55%、炖鸡块可食部分约190–210kcal/100g，宽粉吸油后约200kcal/100g，合计按190kcal/100g计500g=950kcal。",
+      "uncertainty": "500g为含骨重估；鸡块与宽粉比例未知，区间780–1150。"
     },
     {
       "id": "dinner_bingzi_2_nov29",
@@ -209,6 +209,27 @@
       "sodium_mg_estimate": 1200,
       "basis": "用户报「半份肥肠酸菜」；肥肠熟制约300kcal/100g（P14/F26），半份按肥肠120g+酸菜30g。",
       "uncertainty": "肥肠肥瘦与份量未称；区间320–520。"
+    },
+    {
+      "id": "dinner_banana_drink_nov29",
+      "meal": "dinner",
+      "description": "饭后卡旺卡香蕉爽1杯（约500mL）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 500,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 400.0,
+      "kcal_booked": 400.0,
+      "kcal_range": [
+        320.0,
+        480.0
+      ],
+      "protein_g_estimate": 6.0,
+      "fat_g_estimate": 10.0,
+      "carbs_g_estimate": 68.0,
+      "sugar_g_estimate": 60.0,
+      "sodium_mg_estimate": 100,
+      "basis": "用户2026-11-29报「最后还喝了一杯卡旺卡的香蕉爽」；按500mL 奶昔类饮品、含香蕉果浆+糖+奶/奶精，约80kcal/100mL（P1.2/F2/C13.6）估400kcal。",
+      "uncertainty": "杯型与配方未确认（可能含奶盖/冰淇淋），区间320–480。"
     }
   ],
   "exercise_entries": [
@@ -294,29 +315,29 @@
     "2026-11-29 用户纠正：本次为「大桶装」酸奶，非自制悦鲜活款；今后酸奶条目须先确认是自制还是大桶装（两者每100g 68.6 vs 83.17kcal、脂肪 3.38 vs 5.0）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2444.48,
-    "intake_kcal_booked": 2444.48,
-    "protein_g_estimate": 159.39999999999998,
-    "fat_g_estimate": 117.1,
-    "carbs_g_estimate": 177.8,
-    "intake_kcal_estimate": 2444.48,
+    "intake_kcal_base_estimate": 3344.48,
+    "intake_kcal_booked": 3344.48,
+    "protein_g_estimate": 190.39999999999998,
+    "fat_g_estimate": 155.1,
+    "carbs_g_estimate": 265.8,
+    "intake_kcal_estimate": 3344.48,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 159.39999999999998,
-      "fat_g": 117.1,
-      "carbs_g": 177.8
+      "protein_g": 190.39999999999998,
+      "fat_g": 155.1,
+      "carbs_g": 265.8
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 276.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2112.43,
-      2852.43
+      2892.43,
+      3882.43
     ],
     "exercise_active_kcal": 1106.0,
     "exercise_adjusted_kcal": 829.5,
     "tdee_kcal_estimate": 3015.6,
-    "estimated_deficit_kcal": 571.1199999999999,
+    "estimated_deficit_kcal": -328.8800000000001,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -325,10 +346,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 8,
+    "consumed_entries": 9,
     "protein_by_meal_g": {
       "breakfast": 37.8,
-      "dinner": 68.0,
+      "dinner": 99.0,
       "lunch": 53.6
     },
     "warnings": [
@@ -348,8 +369,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 4619.5,
-    "sodium_mg_entries_with_data": 7,
+    "sodium_mg_known_sum": 5619.5,
+    "sodium_mg_entries_with_data": 8,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
