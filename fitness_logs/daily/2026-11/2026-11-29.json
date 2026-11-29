@@ -89,6 +89,46 @@
       "sodium_mg_estimate": null,
       "basis": "用户2026-11-29报565g，「酸奶还是之前大桶装的 不是自制悦鲜活的 如果是自制我会说明」；按 food_catalog.json yogurt_bucket_100g（348kJ/100g，P4/F5/C5.6）折算565g。",
       "uncertainty": "克重为用户报告；大桶装款无钠数据，钠按缺项不计。"
+    },
+    {
+      "id": "postworkout_chicken_210g_nov29",
+      "meal": "lunch",
+      "description": "练后孜然鸡小胸生重210g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 210,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 228.4,
+      "kcal_booked": 228.4,
+      "kcal_range": [
+        228.4,
+        228.4
+      ],
+      "protein_g_estimate": 46.0,
+      "fat_g_estimate": 3.15,
+      "carbs_g_estimate": 3.36,
+      "sodium_mg_estimate": 1081.5,
+      "basis": "用户2026-11-29报「练后210g孜然鸡小胸」；标签455kJ/100g（P21.9/F1.5/C1.6/Na515），按生重。",
+      "uncertainty": "用户报重。"
+    },
+    {
+      "id": "postworkout_toast_1pack_nov29",
+      "meal": "lunch",
+      "description": "练后酵母蛋白吐司1包（暂按50g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 50,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 132.05,
+      "kcal_booked": 132.05,
+      "kcal_range": [
+        110.0,
+        150.0
+      ],
+      "protein_g_estimate": 7.6,
+      "fat_g_estimate": 0.9,
+      "carbs_g_estimate": 20.6,
+      "sodium_mg_estimate": 146,
+      "basis": "用户2026-11-29报一包；同款标签1105kJ/100g（P15.2/F1.8/C41.2/纤维10/Na292），按每包50g。",
+      "uncertainty": "「包」克重仍未核实。"
     }
   ],
   "exercise_entries": [
@@ -174,29 +214,29 @@
     "2026-11-29 用户纠正：本次为「大桶装」酸奶，非自制悦鲜活款；今后酸奶条目须先确认是自制还是大桶装（两者每100g 68.6 vs 83.17kcal、脂肪 3.38 vs 5.0）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 734.03,
-    "intake_kcal_booked": 734.03,
-    "protein_g_estimate": 37.8,
-    "fat_g_estimate": 30.05,
-    "carbs_g_estimate": 72.84,
-    "intake_kcal_estimate": 734.03,
+    "intake_kcal_base_estimate": 1094.48,
+    "intake_kcal_booked": 1094.48,
+    "protein_g_estimate": 91.39999999999999,
+    "fat_g_estimate": 34.1,
+    "carbs_g_estimate": 96.80000000000001,
+    "intake_kcal_estimate": 1094.48,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 37.8,
-      "fat_g": 30.05,
-      "carbs_g": 72.84
+      "protein_g": 91.39999999999999,
+      "fat_g": 34.1,
+      "carbs_g": 96.80000000000001
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 276.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      734.03,
-      734.03
+      1072.4299999999998,
+      1112.4299999999998
     ],
     "exercise_active_kcal": 1106.0,
     "exercise_adjusted_kcal": 829.5,
     "tdee_kcal_estimate": 3015.6,
-    "estimated_deficit_kcal": 2281.5699999999997,
+    "estimated_deficit_kcal": 1921.12,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -205,9 +245,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 4,
     "protein_by_meal_g": {
-      "breakfast": 37.8
+      "breakfast": 37.8,
+      "lunch": 53.6
     },
     "warnings": [
       "饮食完整性未确认：合计仅含已记录摄入",
@@ -226,8 +267,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 292.0,
-    "sodium_mg_entries_with_data": 1,
+    "sodium_mg_known_sum": 1519.5,
+    "sodium_mg_entries_with_data": 3,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
