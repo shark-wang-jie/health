@@ -49,7 +49,48 @@
     "deficit_min_kcal": 400,
     "deficit_max_kcal": 600
   },
-  "intake_entries": [],
+  "intake_entries": [
+    {
+      "id": "breakfast_toast_2packs_nov29",
+      "meal": "breakfast",
+      "description": "早餐酵母蛋白吐司2包（暂按每包50g，共100g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 264.1,
+      "kcal_booked": 264.1,
+      "kcal_range": [
+        264.1,
+        264.1
+      ],
+      "protein_g_estimate": 15.2,
+      "fat_g_estimate": 1.8,
+      "carbs_g_estimate": 41.2,
+      "sodium_mg_estimate": 292,
+      "basis": "用户2026-11-29报两包；同款标签1105kJ/100g（P15.2/F1.8/C41.2/纤维10/Na292），按每包50g。",
+      "uncertainty": "「包」克重仍未核实，区间220–300对应80–110g。"
+    },
+    {
+      "id": "breakfast_yogurt_565g_nov29",
+      "meal": "breakfast",
+      "description": "早餐悦鲜活牛奶自制酸奶565g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 565,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 387.6,
+      "kcal_booked": 387.6,
+      "kcal_range": [
+        387.6,
+        387.6
+      ],
+      "protein_g_estimate": 18.7,
+      "fat_g_estimate": 19.1,
+      "carbs_g_estimate": 27.2,
+      "sodium_mg_estimate": 226,
+      "basis": "用户2026-11-29报565g；沿同口径每100g 68.6kcal（P3.31/F3.38/C4.81/Na40）。",
+      "uncertainty": "克重为用户报告；自制酸奶稠度不同误差约10%。"
+    }
+  ],
   "exercise_entries": [
     {
       "id": "apple_watch_indoor_bike_nov29",
@@ -84,29 +125,29 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 0.0,
-    "intake_kcal_booked": 0.0,
-    "protein_g_estimate": 0.0,
-    "fat_g_estimate": 0.0,
-    "carbs_g_estimate": 0.0,
-    "intake_kcal_estimate": 0.0,
+    "intake_kcal_base_estimate": 651.7,
+    "intake_kcal_booked": 651.7,
+    "protein_g_estimate": 33.9,
+    "fat_g_estimate": 20.900000000000002,
+    "carbs_g_estimate": 68.4,
+    "intake_kcal_estimate": 651.7,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 0.0,
-      "fat_g": 0.0,
-      "carbs_g": 0.0
+      "protein_g": 33.9,
+      "fat_g": 20.900000000000002,
+      "carbs_g": 68.4
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 45.25,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      0.0,
-      0.0
+      651.7,
+      651.7
     ],
     "exercise_active_kcal": 181.0,
     "exercise_adjusted_kcal": 135.75,
     "tdee_kcal_estimate": 2321.85,
-    "estimated_deficit_kcal": 2321.85,
+    "estimated_deficit_kcal": 1670.1499999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -115,8 +156,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 0,
-    "protein_by_meal_g": {},
+    "consumed_entries": 2,
+    "protein_by_meal_g": {
+      "breakfast": 33.9
+    },
     "warnings": [
       "饮食完整性未确认：合计仅含已记录摄入",
       "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
@@ -134,9 +177,9 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": null,
-    "sodium_mg_entries_with_data": 0,
-    "sodium_mg_coverage_complete": false,
+    "sodium_mg_known_sum": 518.0,
+    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
