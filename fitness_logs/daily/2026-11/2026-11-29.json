@@ -129,6 +129,86 @@
       "sodium_mg_estimate": 146,
       "basis": "用户2026-11-29报一包；同款标签1105kJ/100g（P15.2/F1.8/C41.2/纤维10/Na292），按每包50g。",
       "uncertainty": "「包」克重仍未核实。"
+    },
+    {
+      "id": "dinner_braised_chicken_half_nov29",
+      "meal": "dinner",
+      "description": "晚饭炒鸡+宽粉（吃了半份，约250g）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 250,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 450.0,
+      "kcal_booked": 450.0,
+      "kcal_range": [
+        320,
+        600
+      ],
+      "protein_g_estimate": 30.0,
+      "fat_g_estimate": 27.0,
+      "carbs_g_estimate": 22.0,
+      "sodium_mg_estimate": 900,
+      "basis": "用户报「炒鸡和宽粉吃了一半」；按带骨鸡块可食约200kcal/100g、宽粉吸油后约200kcal/100g、整份约900kcal折半。",
+      "uncertainty": "整份重量未知，按常见大盘估；区间320–600。"
+    },
+    {
+      "id": "dinner_bingzi_2_nov29",
+      "meal": "dinner",
+      "description": "两块饼子（约120g）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 120,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 300.0,
+      "kcal_booked": 300.0,
+      "kcal_range": [
+        240,
+        360
+      ],
+      "protein_g_estimate": 6.0,
+      "fat_g_estimate": 8.0,
+      "carbs_g_estimate": 50.0,
+      "sodium_mg_estimate": 400,
+      "basis": "用户报「还额外吃了两块饼子」；按贴饼子/玉米饼约250kcal/100g、每块约60g。",
+      "uncertainty": "饼的种类与大小未确认。"
+    },
+    {
+      "id": "dinner_casserole_egg_nov29",
+      "meal": "dinner",
+      "description": "砂锅鸡蛋（约2-3个蛋，带油汤汁）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 180,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 200.0,
+      "kcal_booked": 200.0,
+      "kcal_range": [
+        160,
+        260
+      ],
+      "protein_g_estimate": 14.0,
+      "fat_g_estimate": 14.0,
+      "carbs_g_estimate": 3.0,
+      "sodium_mg_estimate": 600,
+      "basis": "用户报「砂锅鸡蛋」；按2.5个鸡蛋+少量油/汤汁估约200kcal（P14/F14）。",
+      "uncertainty": "具体蛋数未知；区间160–260。"
+    },
+    {
+      "id": "dinner_intestine_pickle_half_nov29",
+      "meal": "dinner",
+      "description": "肥肠酸菜半份（肥肠约120g）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 150,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 400.0,
+      "kcal_booked": 400.0,
+      "kcal_range": [
+        320,
+        520
+      ],
+      "protein_g_estimate": 18.0,
+      "fat_g_estimate": 34.0,
+      "carbs_g_estimate": 6.0,
+      "sodium_mg_estimate": 1200,
+      "basis": "用户报「半份肥肠酸菜」；肥肠熟制约300kcal/100g（P14/F26），半份按肥肠120g+酸菜30g。",
+      "uncertainty": "肥肠肥瘦与份量未称；区间320–520。"
     }
   ],
   "exercise_entries": [
@@ -214,29 +294,29 @@
     "2026-11-29 用户纠正：本次为「大桶装」酸奶，非自制悦鲜活款；今后酸奶条目须先确认是自制还是大桶装（两者每100g 68.6 vs 83.17kcal、脂肪 3.38 vs 5.0）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1094.48,
-    "intake_kcal_booked": 1094.48,
-    "protein_g_estimate": 91.39999999999999,
-    "fat_g_estimate": 34.1,
-    "carbs_g_estimate": 96.80000000000001,
-    "intake_kcal_estimate": 1094.48,
+    "intake_kcal_base_estimate": 2444.48,
+    "intake_kcal_booked": 2444.48,
+    "protein_g_estimate": 159.39999999999998,
+    "fat_g_estimate": 117.1,
+    "carbs_g_estimate": 177.8,
+    "intake_kcal_estimate": 2444.48,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 91.39999999999999,
-      "fat_g": 34.1,
-      "carbs_g": 96.80000000000001
+      "protein_g": 159.39999999999998,
+      "fat_g": 117.1,
+      "carbs_g": 177.8
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 276.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1072.4299999999998,
-      1112.4299999999998
+      2112.43,
+      2852.43
     ],
     "exercise_active_kcal": 1106.0,
     "exercise_adjusted_kcal": 829.5,
     "tdee_kcal_estimate": 3015.6,
-    "estimated_deficit_kcal": 1921.12,
+    "estimated_deficit_kcal": 571.1199999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -245,9 +325,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 4,
+    "consumed_entries": 8,
     "protein_by_meal_g": {
       "breakfast": 37.8,
+      "dinner": 68.0,
       "lunch": 53.6
     },
     "warnings": [
@@ -267,8 +348,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 1519.5,
-    "sodium_mg_entries_with_data": 3,
+    "sodium_mg_known_sum": 4619.5,
+    "sodium_mg_entries_with_data": 7,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
