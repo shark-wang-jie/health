@@ -137,17 +137,17 @@
       "source_kind": "photo_estimate",
       "quantity_g": 500,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 950.0,
-      "kcal_booked": 950.0,
+      "kcal_base_estimate": 1300.0,
+      "kcal_booked": 1300.0,
       "kcal_range": [
-        780.0,
-        1150.0
+        1050,
+        1600
       ],
       "protein_g_estimate": 55.0,
-      "fat_g_estimate": 55.0,
+      "fat_g_estimate": 85.0,
       "carbs_g_estimate": 42.0,
       "sodium_mg_estimate": 1800,
-      "basis": "用户2026-11-29更正：「炒鸡份量蛮大的 应该不止半斤 我吃的都有一斤」→ 按实吃500g计；带骨鸡块可食约55%、炖鸡块可食部分约190–210kcal/100g，宽粉吸油后约200kcal/100g，合计按190kcal/100g计500g=950kcal。",
+      "basis": "用户2026-11-29更正：「炒鸡份量蛮大的 应该不止半斤 我吃的都有一斤」→ 按实吃500g计；带骨鸡块可食约55%、炖鸡块可食部分约190–210kcal/100g，宽粉吸油后约200kcal/100g，合计按190kcal/100g计500g=950kcal。 【2026-11-29 按餐馆用油重估】餐馆炒鸡按260kcal/100g（含油约17g/100g）重估：原按190kcal/100g低估，用户指出外卖/餐馆用油量大。",
       "uncertainty": "500g为含骨重估；鸡块与宽粉比例未知，区间780–1150。"
     },
     {
@@ -157,17 +157,17 @@
       "source_kind": "photo_estimate",
       "quantity_g": 120,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 300.0,
-      "kcal_booked": 300.0,
+      "kcal_base_estimate": 320.0,
+      "kcal_booked": 320.0,
       "kcal_range": [
-        240,
-        360
+        260,
+        380
       ],
       "protein_g_estimate": 6.0,
-      "fat_g_estimate": 8.0,
+      "fat_g_estimate": 9.0,
       "carbs_g_estimate": 50.0,
       "sodium_mg_estimate": 400,
-      "basis": "用户报「还额外吃了两块饼子」；按贴饼子/玉米饼约250kcal/100g、每块约60g。",
+      "basis": "用户报「还额外吃了两块饼子」；按贴饼子/玉米饼约250kcal/100g、每块约60g。 【2026-11-29 按餐馆用油重估】贴饼子表面刷油，按320kcal重估。",
       "uncertainty": "饼的种类与大小未确认。"
     },
     {
@@ -177,17 +177,17 @@
       "source_kind": "photo_estimate",
       "quantity_g": 180,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 200.0,
-      "kcal_booked": 200.0,
+      "kcal_base_estimate": 330.0,
+      "kcal_booked": 330.0,
       "kcal_range": [
-        160,
-        260
+        260,
+        420
       ],
       "protein_g_estimate": 14.0,
-      "fat_g_estimate": 14.0,
+      "fat_g_estimate": 27.0,
       "carbs_g_estimate": 3.0,
       "sodium_mg_estimate": 600,
-      "basis": "用户报「砂锅鸡蛋」；按2.5个鸡蛋+少量油/汤汁估约200kcal（P14/F14）。",
+      "basis": "用户报「砂锅鸡蛋」；按2.5个鸡蛋+少量油/汤汁估约200kcal（P14/F14）。 【2026-11-29 按餐馆用油重估】砂锅鸡蛋用户明确指出油很大：按2.5蛋+约15g油重估330kcal（P14/F27）。",
       "uncertainty": "具体蛋数未知；区间160–260。"
     },
     {
@@ -197,17 +197,17 @@
       "source_kind": "photo_estimate",
       "quantity_g": 150,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 400.0,
-      "kcal_booked": 400.0,
+      "kcal_base_estimate": 470.0,
+      "kcal_booked": 470.0,
       "kcal_range": [
-        320,
-        520
+        380,
+        600
       ],
       "protein_g_estimate": 18.0,
-      "fat_g_estimate": 34.0,
+      "fat_g_estimate": 41.0,
       "carbs_g_estimate": 6.0,
       "sodium_mg_estimate": 1200,
-      "basis": "用户报「半份肥肠酸菜」；肥肠熟制约300kcal/100g（P14/F26），半份按肥肠120g+酸菜30g。",
+      "basis": "用户报「半份肥肠酸菜」；肥肠熟制约300kcal/100g（P14/F26），半份按肥肠120g+酸菜30g。 【2026-11-29 按餐馆用油重估】肥肠酸菜油重，按肥肠300kcal/100g+酸菜吸油重估470kcal（F41）。",
       "uncertainty": "肥肠肥瘦与份量未称；区间320–520。"
     },
     {
@@ -312,32 +312,33 @@
   },
   "corrections": [],
   "notes": [
-    "2026-11-29 用户纠正：本次为「大桶装」酸奶，非自制悦鲜活款；今后酸奶条目须先确认是自制还是大桶装（两者每100g 68.6 vs 83.17kcal、脂肪 3.38 vs 5.0）。"
+    "2026-11-29 用户纠正：本次为「大桶装」酸奶，非自制悦鲜活款；今后酸奶条目须先确认是自制还是大桶装（两者每100g 68.6 vs 83.17kcal、脂肪 3.38 vs 5.0）。",
+    "2026-11-29 用户指出「外面的菜油都放的挺多 砂锅鸡蛋油很大」→ 当晚餐馆菜按实际用油重估，炒鸡500g 1300kcal、砂锅鸡蛋330、肥肠酸菜470、饼子320。教训：外卖/餐馆炒菜一律按 +20–30%（或 +20–30g 油）计，不得沿用家庭做法口径。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 3344.48,
-    "intake_kcal_booked": 3344.48,
+    "intake_kcal_base_estimate": 3914.48,
+    "intake_kcal_booked": 3914.48,
     "protein_g_estimate": 190.39999999999998,
-    "fat_g_estimate": 155.1,
+    "fat_g_estimate": 206.1,
     "carbs_g_estimate": 265.8,
-    "intake_kcal_estimate": 3344.48,
+    "intake_kcal_estimate": 3914.48,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
       "protein_g": 190.39999999999998,
-      "fat_g": 155.1,
+      "fat_g": 206.1,
       "carbs_g": 265.8
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 276.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2892.43,
-      3882.43
+      3342.43,
+      4592.43
     ],
     "exercise_active_kcal": 1106.0,
     "exercise_adjusted_kcal": 829.5,
     "tdee_kcal_estimate": 3015.6,
-    "estimated_deficit_kcal": -328.8800000000001,
+    "estimated_deficit_kcal": -898.8800000000001,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
