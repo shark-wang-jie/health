@@ -149,6 +149,67 @@
       "sodium_mg_estimate": 1500,
       "basis": "按 food_catalog.json shaxian_two_skinless_legs=850 的单腿版口径（11-14 已核：双腿850减一根去皮鸡腿195=655），米饭由250g调为约280g（+约35kcal）→ 690。照片显示单腿+卤蛋1个+米饭偏多+白菜量足、油不多。",
       "uncertainty": "米饭与白菜克重为照片估算；区间600–780。用户未确认米饭末重。"
+    },
+    {
+      "id": "dinner_guoba_80_nov30",
+      "meal": "dinner",
+      "description": "晚饭荞麦锅巴80g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 80,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 318.72,
+      "kcal_booked": 318.72,
+      "kcal_range": [
+        288.0,
+        352.0
+      ],
+      "protein_g_estimate": 4.48,
+      "fat_g_estimate": 2.24,
+      "carbs_g_estimate": 66.8,
+      "sodium_mg_estimate": null,
+      "basis": "同款荞麦锅巴标签 1667kJ/100g（P5.6/F2.8/C83.5），80g=318.72kcal；无钠标注不计。",
+      "uncertainty": "用户报80g。"
+    },
+    {
+      "id": "dinner_toast_1pack_nov30",
+      "meal": "dinner",
+      "description": "晚饭酵母蛋白吐司1包50g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 50,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 132.05,
+      "kcal_booked": 132.05,
+      "kcal_range": [
+        132.05,
+        132.05
+      ],
+      "protein_g_estimate": 7.6,
+      "fat_g_estimate": 0.9,
+      "carbs_g_estimate": 20.6,
+      "fiber_g_estimate": 5.0,
+      "sodium_mg_estimate": 146,
+      "basis": "标签 1105kJ/100g（P15.2/F1.8/C41.2/纤维10.0/Na292），按每包50g计。",
+      "uncertainty": "包装克重仍未核实，沿用50g。"
+    },
+    {
+      "id": "dinner_chicken_tender_230_nov30",
+      "meal": "dinner",
+      "description": "晚饭孜然鸡小胸生重230g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 230,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 250.13,
+      "kcal_booked": 250.13,
+      "kcal_range": [
+        240.0,
+        262.0
+      ],
+      "protein_g_estimate": 50.37,
+      "fat_g_estimate": 3.45,
+      "carbs_g_estimate": 3.68,
+      "sodium_mg_estimate": 1184.5,
+      "basis": "标签 455kJ/100g（P21.9/F1.5/C1.6/Na515）按生重230g：108.75×2.3=250.13kcal。",
+      "uncertainty": "生重250g为标签口径，用户报230g。"
     }
   ],
   "exercise_entries": [
@@ -209,32 +270,33 @@
   },
   "corrections": [],
   "notes": [
-    "2026-11-30 上午加餐荞麦锅巴100g=398.4kcal，为本月第5次（11-11 200g、11-15 200g、11-19 216g、11-28 100g、11-30 100g），且均发生在上午/晚饭前、居家场景。"
+    "2026-11-30 上午加餐荞麦锅巴100g=398.4kcal，为本月第5次（11-11 200g、11-15 200g、11-19 216g、11-28 100g、11-30 100g），且均发生在上午/晚饭前、居家场景。",
+    "2026-11-30 晚饭含荞麦锅巴80g，为当月第6次（20g级之外），当日两次锅巴合计180g=717kcal、蛋白仅10g。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1578.35,
-    "intake_kcal_booked": 1578.35,
-    "protein_g_estimate": 90.4,
-    "fat_g_estimate": 55.93,
-    "carbs_g_estimate": 206.01,
-    "intake_kcal_estimate": 1578.35,
+    "intake_kcal_base_estimate": 2279.25,
+    "intake_kcal_booked": 2279.25,
+    "protein_g_estimate": 152.85,
+    "fat_g_estimate": 62.52,
+    "carbs_g_estimate": 297.09000000000003,
+    "intake_kcal_estimate": 2279.25,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 90.4,
-      "fat_g": 55.93,
-      "carbs_g": 206.01
+      "protein_g": 152.85,
+      "fat_g": 62.52,
+      "carbs_g": 297.09000000000003
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 301.75,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1422.35,
-      1740.35
+      2082.3999999999996,
+      2486.4
     ],
     "exercise_active_kcal": 1207.0,
     "exercise_adjusted_kcal": 905.25,
     "tdee_kcal_estimate": 3095.5499999999997,
-    "estimated_deficit_kcal": 1517.1999999999998,
+    "estimated_deficit_kcal": 816.2999999999997,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -243,9 +305,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 5,
+    "consumed_entries": 8,
     "protein_by_meal_g": {
       "breakfast": 42.300000000000004,
+      "dinner": 62.449999999999996,
       "lunch": 42.5,
       "morning_snack": 5.6
     },
@@ -264,11 +327,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": null,
-    "fiber_g_entries_with_data": 0,
+    "fiber_g_known_sum": 5.0,
+    "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 1604.0,
-    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_known_sum": 2934.5,
+    "sodium_mg_entries_with_data": 4,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
