@@ -174,6 +174,31 @@
       "estimate_method": "Apple Watch 实测（第三方算法，非实验室量热）",
       "uncertainty": "手表估算误差；原建议当日休息，实际仍练1:05:48、均心率127，强度高于11-27/11-29力量课。",
       "energy_interpretation_basis": "截图动态千卡587、总千卡705、时长1:05:48、平均心率127；active_kcal填实测值，统一重算时仅乘0.75一次。"
+    },
+    {
+      "id": "treadmill_incline_walk_nov30",
+      "event_id": "apple_watch_workout_2026_11_30_walk",
+      "type": "室内步行（跑步机爬坡训练，Apple Watch 记录）",
+      "source": "用户上传 Apple Watch 训练摘要截图：2026-11-30 19:04–20:03",
+      "energy_scope": "session_active",
+      "active_kcal": 620.0,
+      "total_kcal": 728.0,
+      "duration_seconds": 3508,
+      "duration_display": "0:58:28",
+      "avg_heart_rate_bpm": null,
+      "distance_km": 3.68,
+      "avg_pace": "15'52\"/km",
+      "start_local": "2026-11-30T19:04:00+08:00",
+      "end_local": "2026-11-30T20:03:00+08:00",
+      "location": "中国江苏省南京市",
+      "weather": {
+        "temp_c": 15,
+        "humidity_pct": 68,
+        "aqi": 46
+      },
+      "estimate_method": "Apple Watch 实测（第三方算法，非实验室量热）",
+      "uncertainty": "手表估算误差。与11-29爬坡走（30:15/2.00km/341kcal，11.28kcal/min）相比，本次 620/58.5min=10.60kcal/min，两次一致，支持『爬坡约20%＋4km/h』的解释，非单纯高估。坡度与心率数值截图未显示。",
+      "energy_interpretation_basis": "截图动态千卡620、总千卡728、时长0:58:28、距离3.68km、配速15'52\"/km；active_kcal填实测值，统一重算时仅乘0.75一次。"
     }
   ],
   "recovery": {
@@ -200,16 +225,16 @@
       "carbs_g": 206.01
     },
     "completed_day_base_intake_balance_kcal": null,
-    "training_discount_kcal": 146.75,
+    "training_discount_kcal": 301.75,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
       1422.35,
       1740.35
     ],
-    "exercise_active_kcal": 587.0,
-    "exercise_adjusted_kcal": 440.25,
-    "tdee_kcal_estimate": 2630.5499999999997,
-    "estimated_deficit_kcal": 1052.1999999999998,
+    "exercise_active_kcal": 1207.0,
+    "exercise_adjusted_kcal": 905.25,
+    "tdee_kcal_estimate": 3095.5499999999997,
+    "estimated_deficit_kcal": 1517.1999999999998,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
