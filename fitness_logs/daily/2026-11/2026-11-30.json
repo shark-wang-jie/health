@@ -89,6 +89,26 @@
       "sodium_mg_estimate": null,
       "basis": "沿 11-20 同款口径（南瓜子约617kcal/100g，P31.3/F48.8/C8.3；历史标签无钠数据，钠不计）。",
       "uncertainty": "用户报重7.8g。"
+    },
+    {
+      "id": "breakfast_sausage_no6_nov30",
+      "meal": "breakfast",
+      "description": "六号肠1根150g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 150,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 263.5,
+      "kcal_booked": 263.5,
+      "kcal_range": [
+        240.0,
+        290.0
+      ],
+      "protein_g_estimate": 31.28,
+      "fat_g_estimate": 20.48,
+      "carbs_g_estimate": 21.38,
+      "sodium_mg_estimate": null,
+      "basis": "同 11-26 同一款六号肠标签口径（735kJ/100g，P20.85/F13.65/C14.25）；150g=263.5kcal。历史标签无钠数据，钠不计入合计。",
+      "uncertainty": "重量按单根150g；该款无钠标注。"
     }
   ],
   "exercise_entries": [],
@@ -101,29 +121,29 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 226.45,
-    "intake_kcal_booked": 226.45,
-    "protein_g_estimate": 11.02,
-    "fat_g_estimate": 12.65,
-    "carbs_g_estimate": 13.13,
-    "intake_kcal_estimate": 226.45,
+    "intake_kcal_base_estimate": 489.95,
+    "intake_kcal_booked": 489.95,
+    "protein_g_estimate": 42.3,
+    "fat_g_estimate": 33.13,
+    "carbs_g_estimate": 34.51,
+    "intake_kcal_estimate": 489.95,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 11.02,
-      "fat_g": 12.65,
-      "carbs_g": 13.13
+      "protein_g": 42.3,
+      "fat_g": 33.13,
+      "carbs_g": 34.51
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      222.35,
-      230.35
+      462.35,
+      520.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2190.2999999999997,
-    "estimated_deficit_kcal": 1963.8499999999997,
+    "estimated_deficit_kcal": 1700.3499999999997,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -132,11 +152,12 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 3,
     "protein_by_meal_g": {
-      "breakfast": 11.02
+      "breakfast": 42.300000000000004
     },
     "warnings": [
+      "breakfast_sausage_no6_nov30:热量与宏量换算差异较大，请核对标签或估算，勿强行配平",
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
       "饮食完整性未确认：合计仅含已记录摄入",
       "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
