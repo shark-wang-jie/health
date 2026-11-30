@@ -49,7 +49,48 @@
     "deficit_min_kcal": 400,
     "deficit_max_kcal": 600
   },
-  "intake_entries": [],
+  "intake_entries": [
+    {
+      "id": "breakfast_milk_260_nov30",
+      "meal": "breakfast",
+      "description": "早餐牛奶260mL",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 260,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 178.35,
+      "kcal_booked": 178.35,
+      "kcal_range": [
+        178.35,
+        178.35
+      ],
+      "protein_g_estimate": 8.58,
+      "fat_g_estimate": 8.84,
+      "carbs_g_estimate": 12.48,
+      "sodium_mg_estimate": 104,
+      "basis": "沿 food_catalog.json milk_260ml 与 11-20/11-24 同口径（德亚全脂 264kJ/100mL）；包装规格固定。",
+      "uncertainty": "规格固定，按260mL计。"
+    },
+    {
+      "id": "breakfast_pumpkin_seed_7_8_nov30",
+      "meal": "breakfast",
+      "description": "早餐南瓜子7.8g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 7.8,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 48.1,
+      "kcal_booked": 48.1,
+      "kcal_range": [
+        44.0,
+        52.0
+      ],
+      "protein_g_estimate": 2.44,
+      "fat_g_estimate": 3.81,
+      "carbs_g_estimate": 0.65,
+      "sodium_mg_estimate": null,
+      "basis": "沿 11-20 同款口径（南瓜子约617kcal/100g，P31.3/F48.8/C8.3；历史标签无钠数据，钠不计）。",
+      "uncertainty": "用户报重7.8g。"
+    }
+  ],
   "exercise_entries": [],
   "recovery": {
     "hunger": null,
@@ -60,29 +101,29 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 0.0,
-    "intake_kcal_booked": 0.0,
-    "protein_g_estimate": 0.0,
-    "fat_g_estimate": 0.0,
-    "carbs_g_estimate": 0.0,
-    "intake_kcal_estimate": 0.0,
+    "intake_kcal_base_estimate": 226.45,
+    "intake_kcal_booked": 226.45,
+    "protein_g_estimate": 11.02,
+    "fat_g_estimate": 12.65,
+    "carbs_g_estimate": 13.13,
+    "intake_kcal_estimate": 226.45,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 0.0,
-      "fat_g": 0.0,
-      "carbs_g": 0.0
+      "protein_g": 11.02,
+      "fat_g": 12.65,
+      "carbs_g": 13.13
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      0.0,
-      0.0
+      222.35,
+      230.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2190.2999999999997,
-    "estimated_deficit_kcal": 2190.2999999999997,
+    "estimated_deficit_kcal": 1963.8499999999997,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -91,8 +132,10 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 0,
-    "protein_by_meal_g": {},
+    "consumed_entries": 2,
+    "protein_by_meal_g": {
+      "breakfast": 11.02
+    },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
       "饮食完整性未确认：合计仅含已记录摄入",
@@ -111,8 +154,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": null,
-    "sodium_mg_entries_with_data": 0,
+    "sodium_mg_known_sum": 104.0,
+    "sodium_mg_entries_with_data": 1,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
