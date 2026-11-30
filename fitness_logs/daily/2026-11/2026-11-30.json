@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-11-30",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-11-30 21:10 用户「封账」。饮食：早餐牛奶260mL+南瓜子7.8g+六号肠150g；上午加餐荞麦锅巴100g；午饭沙县单腿版（单去皮鸡腿+卤蛋1个+米饭约280g+白菜）；晚饭荞麦锅巴80g+酵母蛋白吐司1包50g+孜然鸡小胸生重230g。训练：传统力量1:05:48（动态587，均心127）、跑步机爬坡走58:28/3.68km（动态620），合计124分钟、动态1207。全天摄入2279.3、蛋白152.9、脂肪62.5、碳水297.1，账面日内缺口816.3（偏高于400–600带，但低于TDEE，属缺口日）。主食级碳水偏多（两次锅巴合计180g=717kcal），蛋白距目标差17.2g未强行补足以免影响睡眠；碳水超标为当日主要结构问题。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -286,7 +286,7 @@
       "fat_g": 62.52,
       "carbs_g": 297.09000000000003
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": 816.2999999999997,
     "training_discount_kcal": 301.75,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -297,14 +297,14 @@
     "exercise_adjusted_kcal": 905.25,
     "tdee_kcal_estimate": 3095.5499999999997,
     "estimated_deficit_kcal": 816.2999999999997,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": 816.2999999999997,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
       2000.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
+    "energy_estimate_provisional": false,
     "consumed_entries": 8,
     "protein_by_meal_g": {
       "breakfast": 42.300000000000004,
@@ -313,9 +313,7 @@
       "morning_snack": 5.6
     },
     "warnings": [
-      "breakfast_sausage_no6_nov30:热量与宏量换算差异较大，请核对标签或估算，勿强行配平",
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
+      "breakfast_sausage_no6_nov30:热量与宏量换算差异较大，请核对标签或估算，勿强行配平"
     ],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
@@ -336,5 +334,6 @@
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
