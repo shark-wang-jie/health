@@ -150,6 +150,26 @@
       "sodium_mg_estimate": null,
       "basis": "同款荞麦锅巴标签1667kJ/100g（P5.6/F2.8/C83.5），300g=1195.2kcal。用户17:43先前报「大概二十克」，17:44确认为「三百克」，以300g为准。",
       "uncertainty": "用户两次口述冲突（20g→300g），已按300g确认入账；若先前20g为另一次独立进食，需再加20g。"
+    },
+    {
+      "id": "night_guoba_200_dec1",
+      "meal": "late_night",
+      "description": "晚上加班荞麦锅巴约200g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 200,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 796.8,
+      "kcal_booked": 796.8,
+      "kcal_range": [
+        740.0,
+        860.0
+      ],
+      "protein_g_estimate": 11.2,
+      "fat_g_estimate": 5.6,
+      "carbs_g_estimate": 167.0,
+      "sodium_mg_estimate": null,
+      "basis": "同款荞麦锅巴标签1667kJ/100g（P5.6/F2.8/C83.5），200g=796.8kcal；无钠不计。",
+      "uncertainty": "用户报『大概200g』。"
     }
   ],
   "exercise_entries": [
@@ -194,32 +214,33 @@
     }
   ],
   "notes": [
-    "2026-12-01 下午练前荞麦锅巴300g=1195kcal，为建库以来单次最高（此前最高11-19 216g）；单次摄入夺走全天热量额度的66%，蛋白仅16.8g。"
+    "2026-12-01 下午练前荞麦锅巴300g=1195kcal，为建库以来单次最高（此前最高11-19 216g）；单次摄入夺走全天热量额度的66%，蛋白仅16.8g。",
+    "2026-12-01 全天锅巴三次合计500g=1992kcal（练前300g、晚加班200g，另上午20g已更正为300g的一部分），蛋白合计约28g。用户当晚表态「以后不买了」，应固化为不囤货规则。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2259.4,
-    "intake_kcal_booked": 2259.4,
-    "protein_g_estimate": 92.28,
-    "fat_g_estimate": 52.489999999999995,
-    "carbs_g_estimate": 375.43,
-    "intake_kcal_estimate": 2259.4,
+    "intake_kcal_base_estimate": 3056.2,
+    "intake_kcal_booked": 3056.2,
+    "protein_g_estimate": 103.48,
+    "fat_g_estimate": 58.089999999999996,
+    "carbs_g_estimate": 542.4300000000001,
+    "intake_kcal_estimate": 3056.2,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 92.28,
-      "fat_g": 52.489999999999995,
-      "carbs_g": 375.43
+      "protein_g": 103.48,
+      "fat_g": 58.089999999999996,
+      "carbs_g": 542.4300000000001
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 114.25,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2024.0,
-      2542.0
+      2764.0,
+      3402.0
     ],
     "exercise_active_kcal": 457.0,
     "exercise_adjusted_kcal": 342.75,
     "tdee_kcal_estimate": 2522.85,
-    "estimated_deficit_kcal": 263.4499999999998,
+    "estimated_deficit_kcal": -533.3499999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -228,10 +249,11 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 5,
+    "consumed_entries": 6,
     "protein_by_meal_g": {
       "afternoon_snack": 18.560000000000002,
       "breakfast": 33.72,
+      "late_night": 11.2,
       "lunch": 40.0
     },
     "warnings": [
