@@ -109,6 +109,47 @@
       "sodium_mg_estimate": 1700,
       "basis": "沿 food_catalog.json shaxian_two_skinless_legs（850，P68.5/F27.5/C79.7）扣除一只去皮卤鸡腿约195kcal/28.5g蛋白，得655kcal/P40，与2026-11-14、11-28 同口径。",
       "uncertainty": "米饭量与配菜油量未逐项确认；区间560–790。"
+    },
+    {
+      "id": "snack_kiwi_2_dec1",
+      "meal": "afternoon_snack",
+      "description": "下午猕猴桃2个（可食约160g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 160,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 97.6,
+      "kcal_booked": 97.6,
+      "kcal_range": [
+        80.0,
+        120.0
+      ],
+      "protein_g_estimate": 1.76,
+      "fat_g_estimate": 0.8,
+      "carbs_g_estimate": 23.2,
+      "sugar_g_estimate": 14.4,
+      "sodium_mg_estimate": 5,
+      "basis": "按中国食物成分表猕猴桃（绿心）61kcal/100g、P1.1/F0.5/C14.5，2个中果可食约160g。",
+      "uncertainty": "未称重，按中果估；区间80–120。"
+    },
+    {
+      "id": "snack_guoba_20_dec1",
+      "meal": "afternoon_snack",
+      "description": "下午荞麦锅巴约20g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 20,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 79.68,
+      "kcal_booked": 79.68,
+      "kcal_range": [
+        72.0,
+        88.0
+      ],
+      "protein_g_estimate": 1.12,
+      "fat_g_estimate": 0.56,
+      "carbs_g_estimate": 16.7,
+      "sodium_mg_estimate": null,
+      "basis": "同款荞麦锅巴标签1667kJ/100g（P5.6/F2.8/C83.5），20g=79.68kcal；无钠不计。",
+      "uncertainty": "用户报『大概20克』。"
     }
   ],
   "exercise_entries": [],
@@ -121,29 +162,29 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 966.6,
-    "intake_kcal_booked": 966.6,
-    "protein_g_estimate": 73.72,
-    "fat_g_estimate": 43.29,
-    "carbs_g_estimate": 101.73,
-    "intake_kcal_estimate": 966.6,
+    "intake_kcal_base_estimate": 1143.88,
+    "intake_kcal_booked": 1143.88,
+    "protein_g_estimate": 76.60000000000001,
+    "fat_g_estimate": 44.65,
+    "carbs_g_estimate": 141.63,
+    "intake_kcal_estimate": 1143.88,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 73.72,
-      "fat_g": 43.29,
-      "carbs_g": 101.73
+      "protein_g": 76.60000000000001,
+      "fat_g": 44.65,
+      "carbs_g": 141.63
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      844.0,
-      1132.0
+      996.0,
+      1340.0
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2180.1,
-    "estimated_deficit_kcal": 1213.5,
+    "estimated_deficit_kcal": 1036.2199999999998,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -152,8 +193,9 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 3,
+    "consumed_entries": 5,
     "protein_by_meal_g": {
+      "afternoon_snack": 2.88,
       "breakfast": 33.72,
       "lunch": 40.0
     },
@@ -176,8 +218,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 1700.0,
-    "sodium_mg_entries_with_data": 1,
+    "sodium_mg_known_sum": 1705.0,
+    "sodium_mg_entries_with_data": 2,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
