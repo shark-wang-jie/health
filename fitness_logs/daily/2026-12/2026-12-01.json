@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "record_status": "final",
   "food_log_closed": true,
-  "closure_basis": "2026-12-01 22:24 用户「封账」。饮食：早餐南瓜子7.8g+六号肠150g；午饭沙县单去皮鸡腿版655；下午猕猴桃2个；下午练前荞麦锅巴300g（用户先前报20g，经确认改为300g，corrections已记录）；晚加班荞麦锅巴200g。用户明确练后不再进食，此后无其他摄入。训练：传统力量1:00:18（动态457）、室内单车1:01:26（动态640、均心率144，为当月单车最高）；合计2节121分钟、动态1097。全天摄入3056.2、蛋白103.5、脂肪58.1、碳水542.4，账面日内盈余53.3（保守口径约+180）。本日特征：锅巴三次合计约520g约2072kcal（占摄入68%）、蛋白仅103.5（61%目标）、碳水542（3.2倍目标）；并在22:24晚间加班进食锅巴后立即加练61分钟，构成『摄入后加练』序列，符合已记录的『多吃→加练』行为模式。本日不作为趋势校准样本。用户当晚表态『以后不买了』，待其确认后固化为不囤货规则。",
+  "closure_basis": "2026-12-01 22:24 用户「封账」。饮食：早餐南瓜子7.8g+六号肠150g；午饭沙县单去皮鸡腿版655；下午猕猴桃2个；下午练前荞麦锅巴300g（用户先前报20g，经确认改为300g，corrections已记录）；晚加班荞麦锅巴200g。用户明确练后不再进食，此后无其他摄入。训练：传统力量1:00:18（动态457）、室内单车1:01:26（动态640、均心率144，为当月单车最高）；合计2节121分钟、动态1097。全天摄入3056.2、蛋白103.5、脂肪58.1、碳水542.4，账面日内盈余53.3（保守口径约+180）。本日特征：锅巴三次合计约520g约2072kcal（占摄入68%）、蛋白仅103.5（61%目标）、碳水542（3.2倍目标）；并在22:24晚间加班进食锅巴后立即加练61分钟，构成『摄入后加练』序列，符合已记录的『多吃→加练』行为模式。本日不作为趋势校准样本。用户当晚表态『以后不买了』，待其确认后固化为不囤货规则。 22:33 用户补报晚上烤土豆529g（按生重407.3kcal），已补入并重算完成日缺口；若为熟重需另行更正。",
   "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
@@ -170,6 +170,28 @@
       "sodium_mg_estimate": null,
       "basis": "同款荞麦锅巴标签1667kJ/100g（P5.6/F2.8/C83.5），200g=796.8kcal；无钠不计。",
       "uncertainty": "用户报『大概200g』。"
+    },
+    {
+      "id": "night_potato_529_dec1",
+      "meal": "late_night",
+      "description": "晚上烤土豆 生重353g+176g=529g",
+      "source_kind": "database_estimate",
+      "quantity_g": 529,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 407.33,
+      "kcal_booked": 407.33,
+      "kcal_range": [
+        317.0,
+        510.0
+      ],
+      "protein_g_estimate": 10.58,
+      "fat_g_estimate": 0.53,
+      "carbs_g_estimate": 90.99,
+      "fiber_g_estimate": 6.9,
+      "sodium_mg_estimate": 14.3,
+      "potassium_mg_estimate": 2116,
+      "basis": "按中国食物成分表马铃薯 77kcal/100g（P2.0/F0.1/C17.2/纤维1.3），生重529g=407.33kcal。用户表述为『烤了353+176g土豆』，按生重（进烤箱前称重）计。",
+      "uncertainty": "若353g与176g为烤后熟重，则对应生重约660g、热量约508kcal，需用户确认称重时点。"
     }
   ],
   "exercise_entries": [
@@ -238,33 +260,34 @@
   ],
   "notes": [
     "2026-12-01 下午练前荞麦锅巴300g=1195kcal，为建库以来单次最高（此前最高11-19 216g）；单次摄入夺走全天热量额度的66%，蛋白仅16.8g。",
-    "2026-12-01 全天锅巴三次合计500g=1992kcal（练前300g、晚加班200g，另上午20g已更正为300g的一部分），蛋白合计约28g。用户当晚表态「以后不买了」，应固化为不囤货规则。"
+    "2026-12-01 全天锅巴三次合计500g=1992kcal（练前300g、晚加班200g，另上午20g已更正为300g的一部分），蛋白合计约28g。用户当晚表态「以后不买了」，应固化为不囤货规则。",
+    "2026-12-01 22:33 用户补报晚上烤土豆529g（407kcal），此条在22:25封账后补入，已重算并更新closure_basis。土豆为烤制、无油，是当日唯一结构较好的碳水来源。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 3056.2,
-    "intake_kcal_booked": 3056.2,
-    "protein_g_estimate": 103.48,
-    "fat_g_estimate": 58.089999999999996,
-    "carbs_g_estimate": 542.4300000000001,
-    "intake_kcal_estimate": 3056.2,
+    "intake_kcal_base_estimate": 3463.5299999999997,
+    "intake_kcal_booked": 3463.5299999999997,
+    "protein_g_estimate": 114.06,
+    "fat_g_estimate": 58.62,
+    "carbs_g_estimate": 633.4200000000001,
+    "intake_kcal_estimate": 3463.5299999999997,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 103.48,
-      "fat_g": 58.089999999999996,
-      "carbs_g": 542.4300000000001
+      "protein_g": 114.06,
+      "fat_g": 58.62,
+      "carbs_g": 633.4200000000001
     },
-    "completed_day_base_intake_balance_kcal": -53.34999999999991,
+    "completed_day_base_intake_balance_kcal": -460.67999999999984,
     "training_discount_kcal": 274.25,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2764.0,
-      3402.0
+      3081.0,
+      3912.0
     ],
     "exercise_active_kcal": 1097.0,
     "exercise_adjusted_kcal": 822.75,
     "tdee_kcal_estimate": 3002.85,
-    "estimated_deficit_kcal": -53.34999999999991,
-    "completed_day_estimated_deficit_kcal": -53.34999999999991,
+    "estimated_deficit_kcal": -460.67999999999984,
+    "completed_day_estimated_deficit_kcal": -460.67999999999984,
     "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
@@ -272,11 +295,11 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": false,
-    "consumed_entries": 6,
+    "consumed_entries": 7,
     "protein_by_meal_g": {
       "afternoon_snack": 18.560000000000002,
       "breakfast": 33.72,
-      "late_night": 11.2,
+      "late_night": 21.78,
       "lunch": 40.0
     },
     "warnings": [
@@ -292,11 +315,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": null,
-    "fiber_g_entries_with_data": 0,
+    "fiber_g_known_sum": 6.9,
+    "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 1705.0,
-    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_known_sum": 1719.3,
+    "sodium_mg_entries_with_data": 3,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
