@@ -1,0 +1,329 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-01 22:24 用户「封账」。饮食：早餐南瓜子7.8g+六号肠150g；午饭沙县单去皮鸡腿版655；下午猕猴桃2个；下午练前荞麦锅巴300g（用户先前报20g，经确认改为300g，corrections已记录）；晚加班荞麦锅巴200g。用户明确练后不再进食，此后无其他摄入。训练：传统力量1:00:18（动态457）、室内单车1:01:26（动态640、均心率144，为当月单车最高）；合计2节121分钟、动态1097。全天摄入3056.2、蛋白103.5、脂肪58.1、碳水542.4，账面日内盈余53.3（保守口径约+180）。本日特征：锅巴三次合计约520g约2072kcal（占摄入68%）、蛋白仅103.5（61%目标）、碳水542（3.2倍目标）；并在22:24晚间加班进食锅巴后立即加练61分钟，构成『摄入后加练』序列，符合已记录的『多吃→加练』行为模式。本日不作为趋势校准样本。用户当晚表态『以后不买了』，待其确认后固化为不囤货规则。 22:33 用户补报晚上烤土豆529g（按生重407.3kcal），已补入并重算完成日缺口；若为熟重需另行更正。",
+  "food_coverage": "confirmed_complete",
+  "training_status": "reported_training",
+  "training_coverage": "confirmed_complete",
+  "missing_sections": [],
+  "non_energy_pending_notes": [],
+  "trend_context": [],
+  "weight_measurement_note": null,
+  "plan_version": "2026-09-08-v3.2",
+  "morning_weight_kg": 86.55,
+  "profile_snapshot": {
+    "sex": "男性",
+    "age": 27,
+    "height_cm": 173,
+    "bmr_weight_kg": 86.55,
+    "bmr_weight_date": "2026-12-01",
+    "bmr_kcal": 1816.75
+  },
+  "energy_method": {
+    "algorithm": "tdee_v1",
+    "activity_factor": 1.2,
+    "training_factor": 0.75
+  },
+  "food_estimation_policy": "photo_margin_v1",
+  "targets": {
+    "rest_day_intake_kcal_range": [
+      1800,
+      1800
+    ],
+    "training_day_intake_kcal_range": [
+      1900,
+      2000
+    ],
+    "protein_target_g": 170,
+    "protein_practical_g_range": [
+      140,
+      180
+    ],
+    "carbohydrate_reference_g_range": [
+      150,
+      180
+    ],
+    "deficit_min_kcal": 400,
+    "deficit_max_kcal": 600
+  },
+  "intake_entries": [
+    {
+      "id": "breakfast_pumpkin_seed_7_8_dec1",
+      "meal": "breakfast",
+      "description": "早餐南瓜子7.8g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 7.8,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 48.1,
+      "kcal_booked": 48.1,
+      "kcal_range": [
+        44.0,
+        52.0
+      ],
+      "protein_g_estimate": 2.44,
+      "fat_g_estimate": 3.81,
+      "carbs_g_estimate": 0.65,
+      "sodium_mg_estimate": null,
+      "basis": "沿 11-20/11-30 同款口径（南瓜子约617kcal/100g，P31.3/F48.8/C8.3；无钠数据不计）。",
+      "uncertainty": "用户报重7.8g。"
+    },
+    {
+      "id": "breakfast_sausage_no6_dec1",
+      "meal": "breakfast",
+      "description": "六号肠1根150g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 150,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 263.5,
+      "kcal_booked": 263.5,
+      "kcal_range": [
+        240.0,
+        290.0
+      ],
+      "protein_g_estimate": 31.28,
+      "fat_g_estimate": 20.48,
+      "carbs_g_estimate": 21.38,
+      "sodium_mg_estimate": null,
+      "basis": "同款六号肠标签（735kJ/100g，P20.85/F13.65/C14.25），150g=263.5kcal；无钠标注不计。",
+      "uncertainty": "按单根150g。"
+    },
+    {
+      "id": "lunch_shaxian_single_leg_dec1",
+      "meal": "lunch",
+      "description": "午饭沙县鸡腿饭·单去皮鸡腿版",
+      "source_kind": "matched_default",
+      "quantity_g": null,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 655.0,
+      "kcal_booked": 655.0,
+      "kcal_range": [
+        560.0,
+        790.0
+      ],
+      "protein_g_estimate": 40.0,
+      "fat_g_estimate": 19.0,
+      "carbs_g_estimate": 79.7,
+      "sodium_mg_estimate": 1700,
+      "basis": "沿 food_catalog.json shaxian_two_skinless_legs（850，P68.5/F27.5/C79.7）扣除一只去皮卤鸡腿约195kcal/28.5g蛋白，得655kcal/P40，与2026-11-14、11-28 同口径。",
+      "uncertainty": "米饭量与配菜油量未逐项确认；区间560–790。"
+    },
+    {
+      "id": "snack_kiwi_2_dec1",
+      "meal": "afternoon_snack",
+      "description": "下午猕猴桃2个（可食约160g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 160,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 97.6,
+      "kcal_booked": 97.6,
+      "kcal_range": [
+        80.0,
+        120.0
+      ],
+      "protein_g_estimate": 1.76,
+      "fat_g_estimate": 0.8,
+      "carbs_g_estimate": 23.2,
+      "sugar_g_estimate": 14.4,
+      "sodium_mg_estimate": 5,
+      "basis": "按中国食物成分表猕猴桃（绿心）61kcal/100g、P1.1/F0.5/C14.5，2个中果可食约160g。",
+      "uncertainty": "未称重，按中果估；区间80–120。"
+    },
+    {
+      "id": "snack_guoba_300_dec1",
+      "meal": "afternoon_snack",
+      "description": "下午练前荞麦锅巴300g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 300.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 1195.2,
+      "kcal_booked": 1195.2,
+      "kcal_range": [
+        1100.0,
+        1290.0
+      ],
+      "protein_g_estimate": 16.8,
+      "fat_g_estimate": 8.4,
+      "carbs_g_estimate": 250.5,
+      "sodium_mg_estimate": null,
+      "basis": "同款荞麦锅巴标签1667kJ/100g（P5.6/F2.8/C83.5），300g=1195.2kcal。用户17:43先前报「大概二十克」，17:44确认为「三百克」，以300g为准。",
+      "uncertainty": "用户两次口述冲突（20g→300g），已按300g确认入账；若先前20g为另一次独立进食，需再加20g。"
+    },
+    {
+      "id": "night_guoba_200_dec1",
+      "meal": "late_night",
+      "description": "晚上加班荞麦锅巴约200g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 200,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 796.8,
+      "kcal_booked": 796.8,
+      "kcal_range": [
+        740.0,
+        860.0
+      ],
+      "protein_g_estimate": 11.2,
+      "fat_g_estimate": 5.6,
+      "carbs_g_estimate": 167.0,
+      "sodium_mg_estimate": null,
+      "basis": "同款荞麦锅巴标签1667kJ/100g（P5.6/F2.8/C83.5），200g=796.8kcal；无钠不计。",
+      "uncertainty": "用户报『大概200g』。"
+    },
+    {
+      "id": "night_potato_529_dec1",
+      "meal": "late_night",
+      "description": "晚上烤土豆 生重353g+176g=529g",
+      "source_kind": "database_estimate",
+      "quantity_g": 529,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 407.33,
+      "kcal_booked": 407.33,
+      "kcal_range": [
+        317.0,
+        510.0
+      ],
+      "protein_g_estimate": 10.58,
+      "fat_g_estimate": 0.53,
+      "carbs_g_estimate": 90.99,
+      "fiber_g_estimate": 6.9,
+      "sodium_mg_estimate": 14.3,
+      "potassium_mg_estimate": 2116,
+      "basis": "按中国食物成分表马铃薯 77kcal/100g（P2.0/F0.1/C17.2/纤维1.3），生重529g=407.33kcal。用户表述为『烤了353+176g土豆』，按生重（进烤箱前称重）计。",
+      "uncertainty": "若353g与176g为烤后熟重，则对应生重约660g、热量约508kcal，需用户确认称重时点。"
+    }
+  ],
+  "exercise_entries": [
+    {
+      "id": "strength_dec1",
+      "event_id": "apple_watch_workout_2026_12_01_strength",
+      "type": "传统力量训练（Apple Watch 记录）",
+      "source": "用户上传 Apple Watch 训练摘要截图：2026-12-01 17:41–18:42",
+      "energy_scope": "session_active",
+      "active_kcal": 457.0,
+      "total_kcal": 564.0,
+      "duration_seconds": 3618,
+      "duration_display": "1:00:18",
+      "avg_heart_rate_bpm": 118,
+      "start_local": "2026-12-01T17:41:00+08:00",
+      "end_local": "2026-12-01T18:42:00+08:00",
+      "location": "中国江苏省南京市",
+      "weather": {
+        "temp_c": 18,
+        "humidity_pct": 65,
+        "aqi": 57
+      },
+      "estimate_method": "Apple Watch 实测（第三方算法，非实验室量热）",
+      "uncertainty": "手表估算误差；无动作/负荷明细。",
+      "energy_interpretation_basis": "截图动态千卡457、总千卡564、时长1:00:18、平均心率118；active_kcal填实测值，统一重算时仅乘0.75一次。"
+    },
+    {
+      "id": "bike_dec1_pm",
+      "event_id": "apple_watch_workout_2026_12_01_bike",
+      "type": "室内单车（Apple Watch 记录）",
+      "source": "用户上传 Apple Watch 训练摘要截图：2026-12-01 21:21–22:22",
+      "energy_scope": "session_active",
+      "active_kcal": 640.0,
+      "total_kcal": 754.0,
+      "duration_seconds": 3686,
+      "duration_display": "1:01:26",
+      "avg_heart_rate_bpm": 144,
+      "start_local": "2026-12-01T21:21:00+08:00",
+      "end_local": "2026-12-01T22:22:00+08:00",
+      "location": "中国江苏省南京市",
+      "weather": {
+        "temp_c": 15,
+        "humidity_pct": 72,
+        "aqi": 128
+      },
+      "estimate_method": "Apple Watch 实测（第三方算法，非实验室量热）",
+      "uncertainty": "手表估算误差；平均心率144为本月单车最高，强度偏大。时间点在晚间加班锅巴200g之后，属『摄入后加练』序列。",
+      "energy_interpretation_basis": "截图动态千卡640、总千卡754、时长1:01:26、平均心率144；active_kcal填实测值，统一重算时仅乘0.75一次。"
+    }
+  ],
+  "recovery": {
+    "hunger": null,
+    "sleep_hours": null,
+    "training_performance": null,
+    "fatigue_or_pain": null
+  },
+  "corrections": [
+    {
+      "at": "2026-12-01T17:44:00+08:00",
+      "entry_id": "snack_guoba_300_dec1",
+      "field": "quantity_g/kcal",
+      "from": "20g/79.68kcal",
+      "to": "300g/1195.2kcal",
+      "reason": "用户明确确认为三百克"
+    }
+  ],
+  "notes": [
+    "2026-12-01 下午练前荞麦锅巴300g=1195kcal，为建库以来单次最高（此前最高11-19 216g）；单次摄入夺走全天热量额度的66%，蛋白仅16.8g。",
+    "2026-12-01 全天锅巴三次合计500g=1992kcal（练前300g、晚加班200g，另上午20g已更正为300g的一部分），蛋白合计约28g。用户当晚表态「以后不买了」，应固化为不囤货规则。",
+    "2026-12-01 22:33 用户补报晚上烤土豆529g（407kcal），此条在22:25封账后补入，已重算并更新closure_basis。土豆为烤制、无油，是当日唯一结构较好的碳水来源。"
+  ],
+  "daily_summary": {
+    "intake_kcal_base_estimate": 3463.5299999999997,
+    "intake_kcal_booked": 3463.5299999999997,
+    "protein_g_estimate": 114.06,
+    "fat_g_estimate": 58.62,
+    "carbs_g_estimate": 633.4200000000001,
+    "intake_kcal_estimate": 3463.5299999999997,
+    "food_margin_kcal": 0.0,
+    "base_macro_estimates": {
+      "protein_g": 114.06,
+      "fat_g": 58.62,
+      "carbs_g": 633.4200000000001
+    },
+    "completed_day_base_intake_balance_kcal": -460.67999999999984,
+    "training_discount_kcal": 274.25,
+    "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
+    "intake_kcal_range": [
+      3081.0,
+      3912.0
+    ],
+    "exercise_active_kcal": 1097.0,
+    "exercise_adjusted_kcal": 822.75,
+    "tdee_kcal_estimate": 3002.85,
+    "estimated_deficit_kcal": -460.67999999999984,
+    "completed_day_estimated_deficit_kcal": -460.67999999999984,
+    "energy_balance_scope": "completed_day_estimate",
+    "intake_target_kcal_range": [
+      1900.0,
+      2000.0
+    ],
+    "target_is_provisional": false,
+    "energy_estimate_provisional": false,
+    "consumed_entries": 7,
+    "protein_by_meal_g": {
+      "afternoon_snack": 18.560000000000002,
+      "breakfast": 33.72,
+      "late_night": 21.78,
+      "lunch": 40.0
+    },
+    "warnings": [
+      "breakfast_sausage_no6_dec1:热量与宏量换算差异较大，请核对标签或估算，勿强行配平"
+    ],
+    "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
+    "protein_g_range": null,
+    "protein_g_entries_with_range": 0,
+    "protein_g_range_coverage_complete": false,
+    "fat_g_range": null,
+    "fat_g_entries_with_range": 0,
+    "fat_g_range_coverage_complete": false,
+    "carbs_g_range": null,
+    "carbs_g_entries_with_range": 0,
+    "carbs_g_range_coverage_complete": false,
+    "fiber_g_known_sum": 6.9,
+    "fiber_g_entries_with_data": 1,
+    "fiber_g_coverage_complete": false,
+    "sodium_mg_known_sum": 1719.3,
+    "sodium_mg_entries_with_data": 3,
+    "sodium_mg_coverage_complete": false,
+    "fruit_vegetable_g_known_sum": null,
+    "fruit_vegetable_g_entries_with_data": 0,
+    "fruit_vegetable_g_coverage_complete": false
+  },
+  "energy_estimate_provisional": false
+}
