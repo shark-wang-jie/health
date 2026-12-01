@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-01",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-01 22:24 用户「封账」。饮食：早餐南瓜子7.8g+六号肠150g；午饭沙县单去皮鸡腿版655；下午猕猴桃2个；下午练前荞麦锅巴300g（用户先前报20g，经确认改为300g，corrections已记录）；晚加班荞麦锅巴200g。用户明确练后不再进食，此后无其他摄入。训练：传统力量1:00:18（动态457）、室内单车1:01:26（动态640、均心率144，为当月单车最高）；合计2节121分钟、动态1097。全天摄入3056.2、蛋白103.5、脂肪58.1、碳水542.4，账面日内盈余53.3（保守口径约+180）。本日特征：锅巴三次合计约520g约2072kcal（占摄入68%）、蛋白仅103.5（61%目标）、碳水542（3.2倍目标）；并在22:24晚间加班进食锅巴后立即加练61分钟，构成『摄入后加练』序列，符合已记录的『多吃→加练』行为模式。本日不作为趋势校准样本。用户当晚表态『以后不买了』，待其确认后固化为不囤货规则。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -253,7 +253,7 @@
       "fat_g": 58.089999999999996,
       "carbs_g": 542.4300000000001
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": -53.34999999999991,
     "training_discount_kcal": 274.25,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -264,14 +264,14 @@
     "exercise_adjusted_kcal": 822.75,
     "tdee_kcal_estimate": 3002.85,
     "estimated_deficit_kcal": -53.34999999999991,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": -53.34999999999991,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
       2000.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
+    "energy_estimate_provisional": false,
     "consumed_entries": 6,
     "protein_by_meal_g": {
       "afternoon_snack": 18.560000000000002,
@@ -280,9 +280,7 @@
       "lunch": 40.0
     },
     "warnings": [
-      "breakfast_sausage_no6_dec1:热量与宏量换算差异较大，请核对标签或估算，勿强行配平",
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
+      "breakfast_sausage_no6_dec1:热量与宏量换算差异较大，请核对标签或估算，勿强行配平"
     ],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
@@ -303,5 +301,6 @@
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
