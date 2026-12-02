@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-02",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-02 22:20 用户「今天封账」。饮食：早餐自制酸奶约260mL+昨晚烤土豆约176g；午饭沙县单去皮鸡腿版655；下午红心火龙果432g带皮（可食约298g）；晚饭酵母蛋白吐司2包+牛奶260mL；晚间又酵母蛋白吐司2包。用户确认此后无其他进食。训练：用户报『加班没有锻炼』，按confirmed_rest记，训练覆盖确认完整（当日为练四休一第4练日，因加班未练）。全天摄入1839.4、蛋白94.4、脂肪41.1、碳水256.9，账面日内缺口345.5。本日特征：蛋白仅94.4（55%目标）、碳水256.9由吐司4包（528kcal）与土豆/水果构成；三顿均以碳水为主，无一次以蛋白为主。待确认项：自制酸奶份量与配方（是否含脱脂奶粉）、吐司每包克重、12-01烤土豆529g为生重还是熟重。",
+  "food_coverage": "confirmed_complete",
   "training_status": "confirmed_rest",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -173,6 +173,27 @@
       "sodium_mg_estimate": 104,
       "basis": "沿 milk_260ml 目录与11-20/11-24同口径（德亚全脂264kJ/100mL）。",
       "uncertainty": "包装固定。"
+    },
+    {
+      "id": "night_toast_2pack_dec2",
+      "meal": "late_night",
+      "description": "晚上又吃酵母蛋白吐司2包（约100g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 264.1,
+      "kcal_booked": 264.1,
+      "kcal_range": [
+        264.1,
+        264.1
+      ],
+      "protein_g_estimate": 15.2,
+      "fat_g_estimate": 1.8,
+      "carbs_g_estimate": 41.2,
+      "fiber_g_estimate": 10.0,
+      "sodium_mg_estimate": 292,
+      "basis": "标签1105kJ/100g，2包按100g计。",
+      "uncertainty": "每包克重未核实。"
     }
   ],
   "exercise_entries": [],
@@ -188,48 +209,46 @@
     "2026-12-02 用户报『加班没有锻炼』，训练按 confirmed_rest 记。当日为练四休一计划的第4练日，因加班未练，实际相当于提前一天休。全天蛋白仅79.2g（约47%目标），为近两周最低。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1575.3199999999997,
-    "intake_kcal_booked": 1575.3199999999997,
-    "protein_g_estimate": 79.17999999999999,
-    "fat_g_estimate": 39.260000000000005,
-    "carbs_g_estimate": 215.73,
-    "intake_kcal_estimate": 1575.3199999999997,
+    "intake_kcal_base_estimate": 1839.4199999999996,
+    "intake_kcal_booked": 1839.4199999999996,
+    "protein_g_estimate": 94.38,
+    "fat_g_estimate": 41.06,
+    "carbs_g_estimate": 256.93,
+    "intake_kcal_estimate": 1839.4199999999996,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 79.17999999999999,
-      "fat_g": 39.260000000000005,
-      "carbs_g": 215.73
+      "protein_g": 94.38,
+      "fat_g": 41.06,
+      "carbs_g": 256.93
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": 345.4800000000005,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1412.4499999999998,
-      1882.4499999999998
+      1676.5499999999997,
+      2146.5499999999997
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2184.9,
-    "estimated_deficit_kcal": 609.5800000000004,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "estimated_deficit_kcal": 345.4800000000005,
+    "completed_day_estimated_deficit_kcal": 345.4800000000005,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1800.0,
       1800.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
-    "consumed_entries": 6,
+    "energy_estimate_provisional": false,
+    "consumed_entries": 7,
     "protein_by_meal_g": {
       "afternoon_snack": 3.3,
       "breakfast": 12.1,
       "dinner": 23.78,
+      "late_night": 15.2,
       "lunch": 40.0
     },
-    "warnings": [
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
@@ -240,14 +259,15 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": 16.19,
-    "fiber_g_entries_with_data": 3,
+    "fiber_g_known_sum": 26.19,
+    "fiber_g_entries_with_data": 4,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2206.8,
-    "sodium_mg_entries_with_data": 6,
+    "sodium_mg_known_sum": 2498.8,
+    "sodium_mg_entries_with_data": 7,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
