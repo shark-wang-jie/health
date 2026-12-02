@@ -1,0 +1,165 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "record_status": "open",
+  "food_log_closed": false,
+  "closure_basis": null,
+  "food_coverage": "unknown",
+  "training_status": "unknown",
+  "training_coverage": "unknown",
+  "missing_sections": [],
+  "non_energy_pending_notes": [],
+  "trend_context": [],
+  "weight_measurement_note": null,
+  "plan_version": "2026-09-08-v3.2",
+  "morning_weight_kg": 86.95,
+  "profile_snapshot": {
+    "sex": "男性",
+    "age": 27,
+    "height_cm": 173,
+    "bmr_weight_kg": 86.95,
+    "bmr_weight_date": "2026-12-02",
+    "bmr_kcal": 1820.75
+  },
+  "energy_method": {
+    "algorithm": "tdee_v1",
+    "activity_factor": 1.2,
+    "training_factor": 0.75
+  },
+  "food_estimation_policy": "photo_margin_v1",
+  "targets": {
+    "rest_day_intake_kcal_range": [
+      1800,
+      1800
+    ],
+    "training_day_intake_kcal_range": [
+      1900,
+      2000
+    ],
+    "protein_target_g": 170,
+    "protein_practical_g_range": [
+      140,
+      180
+    ],
+    "carbohydrate_reference_g_range": [
+      150,
+      180
+    ],
+    "deficit_min_kcal": 400,
+    "deficit_max_kcal": 600
+  },
+  "intake_entries": [
+    {
+      "id": "breakfast_homemade_yogurt_260_dec2",
+      "meal": "breakfast",
+      "description": "早餐自制酸奶约260mL（待确认份量与配方）",
+      "source_kind": "database_estimate",
+      "quantity_g": 260,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 178.35,
+      "kcal_booked": 178.35,
+      "kcal_range": [
+        150.0,
+        300.0
+      ],
+      "protein_g_estimate": 8.58,
+      "fat_g_estimate": 8.84,
+      "carbs_g_estimate": 12.48,
+      "sodium_mg_estimate": 104,
+      "basis": "用户报『一份自制酸奶』，暂按历史同口径纯牛奶自制酸奶260mL（68.6kcal/100g，P3.3/F3.4/C4.8）计178.35kcal。若为『500g纯牛奶+100g脱脂奶粉』配方则约112.3kcal/100g、292kcal。",
+      "uncertainty": "份量与配方均未确认；区间150–300kcal，跨度较大，需用户补充毫升数并确认是否加奶粉。"
+    },
+    {
+      "id": "breakfast_roast_potato_176_dec2",
+      "meal": "breakfast",
+      "description": "早餐昨晚烤土豆三分之一（约生重176g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 176,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 135.52,
+      "kcal_booked": 135.52,
+      "kcal_range": [
+        110.0,
+        170.0
+      ],
+      "protein_g_estimate": 3.52,
+      "fat_g_estimate": 0.18,
+      "carbs_g_estimate": 30.27,
+      "fiber_g_estimate": 2.29,
+      "sodium_mg_estimate": 4.8,
+      "basis": "12-01 晚烤土豆总量529g（353+176），取三分之一≈176g，按生重77kcal/100g、C17.2/100g计。仍待确认529g为生重还是熟重。",
+      "uncertainty": "『三分之一』为约数；且529g生熟口径未确认。"
+    }
+  ],
+  "exercise_entries": [],
+  "recovery": {
+    "hunger": null,
+    "sleep_hours": null,
+    "training_performance": null,
+    "fatigue_or_pain": null
+  },
+  "corrections": [],
+  "notes": [],
+  "daily_summary": {
+    "intake_kcal_base_estimate": 313.87,
+    "intake_kcal_booked": 313.87,
+    "protein_g_estimate": 12.1,
+    "fat_g_estimate": 9.02,
+    "carbs_g_estimate": 42.75,
+    "intake_kcal_estimate": 313.87,
+    "food_margin_kcal": 0.0,
+    "base_macro_estimates": {
+      "protein_g": 12.1,
+      "fat_g": 9.02,
+      "carbs_g": 42.75
+    },
+    "completed_day_base_intake_balance_kcal": null,
+    "training_discount_kcal": 0.0,
+    "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
+    "intake_kcal_range": [
+      260.0,
+      470.0
+    ],
+    "exercise_active_kcal": 0.0,
+    "exercise_adjusted_kcal": 0.0,
+    "tdee_kcal_estimate": 2184.9,
+    "estimated_deficit_kcal": 1871.0300000000002,
+    "completed_day_estimated_deficit_kcal": null,
+    "energy_balance_scope": "provisional_recorded_balance",
+    "intake_target_kcal_range": [
+      1800.0,
+      1800.0
+    ],
+    "target_is_provisional": true,
+    "energy_estimate_provisional": true,
+    "consumed_entries": 2,
+    "protein_by_meal_g": {
+      "breakfast": 12.1
+    },
+    "warnings": [
+      "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
+      "饮食完整性未确认：合计仅含已记录摄入",
+      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
+    ],
+    "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
+    "protein_g_range": null,
+    "protein_g_entries_with_range": 0,
+    "protein_g_range_coverage_complete": false,
+    "fat_g_range": null,
+    "fat_g_entries_with_range": 0,
+    "fat_g_range_coverage_complete": false,
+    "carbs_g_range": null,
+    "carbs_g_entries_with_range": 0,
+    "carbs_g_range_coverage_complete": false,
+    "fiber_g_known_sum": 2.29,
+    "fiber_g_entries_with_data": 1,
+    "fiber_g_coverage_complete": false,
+    "sodium_mg_known_sum": 108.8,
+    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_coverage_complete": true,
+    "fruit_vegetable_g_known_sum": null,
+    "fruit_vegetable_g_entries_with_data": 0,
+    "fruit_vegetable_g_coverage_complete": false
+  }
+}
