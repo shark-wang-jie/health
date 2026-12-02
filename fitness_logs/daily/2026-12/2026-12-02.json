@@ -90,6 +90,48 @@
       "sodium_mg_estimate": 4.8,
       "basis": "12-01 晚烤土豆总量529g（353+176），取三分之一≈176g，按生重77kcal/100g、C17.2/100g计。仍待确认529g为生重还是熟重。",
       "uncertainty": "『三分之一』为约数；且529g生熟口径未确认。"
+    },
+    {
+      "id": "lunch_shaxian_single_leg_dec2",
+      "meal": "lunch",
+      "description": "午饭沙县鸡腿饭·单去皮鸡腿版",
+      "source_kind": "matched_default",
+      "quantity_g": null,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 655.0,
+      "kcal_booked": 655.0,
+      "kcal_range": [
+        560.0,
+        790.0
+      ],
+      "protein_g_estimate": 40.0,
+      "fat_g_estimate": 19.0,
+      "carbs_g_estimate": 79.7,
+      "sodium_mg_estimate": 1700,
+      "basis": "沿 shaxian_two_skinless_legs(850) 扣一只去皮卤鸡腿约195kcal/28.5g蛋白 = 655kcal/P40，与11-14、11-28、12-01 同口径。",
+      "uncertainty": "米饭与配菜油未逐项确认；区间560–790。"
+    },
+    {
+      "id": "snack_dragonfruit_432_dec2",
+      "meal": "afternoon_snack",
+      "description": "下午加餐红心火龙果1个（带皮432g，可食约298g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 298,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 164.0,
+      "kcal_booked": 164.0,
+      "kcal_range": [
+        150.0,
+        180.0
+      ],
+      "protein_g_estimate": 3.3,
+      "fat_g_estimate": 0.6,
+      "carbs_g_estimate": 39.6,
+      "sugar_g_estimate": 30.0,
+      "fiber_g_estimate": 3.9,
+      "sodium_mg_estimate": 2,
+      "basis": "用户2026-12-01晚报带皮432g红心火龙果；可食率69%≈298g，按红心55kcal/100g、C13.3/100g计164kcal、碳水39.6g。",
+      "uncertainty": "可食率按69%估；红心品种间糖度差异大，区间150–180。"
     }
   ],
   "exercise_entries": [],
@@ -100,31 +142,33 @@
     "fatigue_or_pain": null
   },
   "corrections": [],
-  "notes": [],
+  "notes": [
+    "2026-12-02 晚饭前蛋白仅55.4g（早餐12.1+沙县单腿40+火龙果3.3），训练日蛋白严重不足；当天已连续第二次选单腿版（少28.5g蛋白、省195kcal）。"
+  ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 313.87,
-    "intake_kcal_booked": 313.87,
-    "protein_g_estimate": 12.1,
-    "fat_g_estimate": 9.02,
-    "carbs_g_estimate": 42.75,
-    "intake_kcal_estimate": 313.87,
+    "intake_kcal_base_estimate": 1132.87,
+    "intake_kcal_booked": 1132.87,
+    "protein_g_estimate": 55.4,
+    "fat_g_estimate": 28.62,
+    "carbs_g_estimate": 162.05,
+    "intake_kcal_estimate": 1132.87,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 12.1,
-      "fat_g": 9.02,
-      "carbs_g": 42.75
+      "protein_g": 55.4,
+      "fat_g": 28.62,
+      "carbs_g": 162.05
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      260.0,
-      470.0
+      970.0,
+      1440.0
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2184.9,
-    "estimated_deficit_kcal": 1871.0300000000002,
+    "estimated_deficit_kcal": 1052.0300000000002,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -133,9 +177,11 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 4,
     "protein_by_meal_g": {
-      "breakfast": 12.1
+      "afternoon_snack": 3.3,
+      "breakfast": 12.1,
+      "lunch": 40.0
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -152,11 +198,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": 2.29,
-    "fiber_g_entries_with_data": 1,
+    "fiber_g_known_sum": 6.1899999999999995,
+    "fiber_g_entries_with_data": 2,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 108.8,
-    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_known_sum": 1810.8,
+    "sodium_mg_entries_with_data": 4,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
