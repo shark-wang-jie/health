@@ -153,6 +153,26 @@
       "sodium_mg_estimate": 481.6,
       "basis": "标签每100g 1351kJ/P8.2/F5.8/饱和4.8/C58.7/糖12.5/Na301，净含量160g 整块折算。宏量与热量自洽（反算319.8 vs 322.9）。",
       "uncertainty": "包装标注清晰，误差主要来自取整。"
+    },
+    {
+      "id": "night_eggs_3_dec3",
+      "meal": "late_night",
+      "description": "睡前又吃3个鸡蛋",
+      "source_kind": "database_estimate",
+      "quantity_g": 150,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 225.0,
+      "kcal_booked": 225.0,
+      "kcal_range": [
+        210.0,
+        240.0
+      ],
+      "protein_g_estimate": 18.9,
+      "fat_g_estimate": 15.9,
+      "carbs_g_estimate": 3.7,
+      "sodium_mg_estimate": 213,
+      "basis": "全蛋每个约50g可食：75kcal/P6.3/F5.3/C1.2/Na71，3个=225kcal。沿 11-17/11-24 同口径。",
+      "uncertainty": "蛋大小未称，按标准蛋估。"
     }
   ],
   "exercise_entries": [
@@ -189,32 +209,33 @@
   "corrections": [],
   "notes": [
     "2026-12-03 早餐仍无鸡蛋，蛋白仅11.6g；连续第三天早餐以碳水为主（12-01 南瓜子+六号肠33.7g、12-02 酸奶+土豆12.1g、12-03 土豆+牛奶11.6g）。",
-    "2026-12-03 午饭麦当劳：8根脆鸡柳+2盒酱+3份薯条（中份，已确认）。这顿约1940kcal，占当日近87%，蛋白仅约48g。"
+    "2026-12-03 午饭麦当劳：8根脆鸡柳+2盒酱+3份薯条（中份，已确认）。这顿约1940kcal，占当日近87%，蛋白仅约48g。",
+    "2026-12-03 睡前补3个鸡蛋（225kcal/蛋白18.9），全天蛋白回到91.7——当日唯一一次主动补蛋白，值得保留。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2752.25,
-    "intake_kcal_booked": 2752.25,
-    "protein_g_estimate": 72.75,
-    "fat_g_estimate": 118.27000000000001,
-    "carbs_g_estimate": 338.6,
-    "intake_kcal_estimate": 2752.25,
+    "intake_kcal_base_estimate": 2977.25,
+    "intake_kcal_booked": 2977.25,
+    "protein_g_estimate": 91.65,
+    "fat_g_estimate": 134.17000000000002,
+    "carbs_g_estimate": 342.3,
+    "intake_kcal_estimate": 2977.25,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 72.75,
-      "fat_g": 118.27000000000001,
-      "carbs_g": 338.6
+      "protein_g": 91.65,
+      "fat_g": 134.17000000000002,
+      "carbs_g": 342.3
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 150.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2544.95,
-      3019.95
+      2754.95,
+      3259.95
     ],
     "exercise_active_kcal": 602.0,
     "exercise_adjusted_kcal": 451.5,
     "tdee_kcal_estimate": 2630.4,
-    "estimated_deficit_kcal": -121.84999999999991,
+    "estimated_deficit_kcal": -346.8499999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -223,10 +244,11 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 5,
+    "consumed_entries": 6,
     "protein_by_meal_g": {
       "breakfast": 11.629999999999999,
       "dinner": 13.12,
+      "late_night": 18.9,
       "lunch": 48.0
     },
     "warnings": [
@@ -246,8 +268,8 @@
     "fiber_g_known_sum": 1.98,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 3139.7,
-    "sodium_mg_entries_with_data": 5,
+    "sodium_mg_known_sum": 3352.7,
+    "sodium_mg_entries_with_data": 6,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
