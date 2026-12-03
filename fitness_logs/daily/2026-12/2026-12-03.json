@@ -173,6 +173,66 @@
       "sodium_mg_estimate": 213,
       "basis": "全蛋每个约50g可食：75kcal/P6.3/F5.3/C1.2/Na71，3个=225kcal。沿 11-17/11-24 同口径。",
       "uncertainty": "蛋大小未称，按标准蛋估。"
+    },
+    {
+      "id": "night_instant_noodles_2_dec3",
+      "meal": "late_night",
+      "description": "夜里五谷道场非油炸泡面2包",
+      "source_kind": "photo_estimate",
+      "quantity_g": 200,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 920.0,
+      "kcal_booked": 920.0,
+      "kcal_range": [
+        760.0,
+        1100.0
+      ],
+      "protein_g_estimate": 16.0,
+      "fat_g_estimate": 38.0,
+      "carbs_g_estimate": 124.0,
+      "sodium_mg_estimate": 3600,
+      "basis": "按五谷道场非油炸面饼约100g/包、整包（含酱料）约460kcal（P8/F19/C62/Na1800）估，2包=920。",
+      "uncertainty": "净含量与口味未确认；非油炸面饼约350–400kcal/100g，加油包后单包400–500。"
+    },
+    {
+      "id": "night_chicken_leg_2_dec3",
+      "meal": "late_night",
+      "description": "夜里2个鸡腿（卤/烤，带皮）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 180,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 460.0,
+      "kcal_booked": 460.0,
+      "kcal_range": [
+        380.0,
+        540.0
+      ],
+      "protein_g_estimate": 24.0,
+      "fat_g_estimate": 28.0,
+      "carbs_g_estimate": 4.0,
+      "sodium_mg_estimate": 1200,
+      "basis": "带皮卤/烤鸡腿每个约可食90g、230kcal（P12/F14/C2），2个=460。",
+      "uncertainty": "是否为炸鸡腿（+80–120kcal/个）及大小未确认。"
+    },
+    {
+      "id": "night_pig_head_meat_dec3",
+      "meal": "late_night",
+      "description": "夜里一盒猪头肉（熟食，暂按250g）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 250,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 950.0,
+      "kcal_booked": 950.0,
+      "kcal_range": [
+        600.0,
+        1200.0
+      ],
+      "protein_g_estimate": 32.5,
+      "fat_g_estimate": 85.0,
+      "carbs_g_estimate": 2.5,
+      "sodium_mg_estimate": 1500,
+      "basis": "猪头肉（卤，含皮与肥肉）约380kcal/100g（P13/F34/C1），一盒暂按250g=950。",
+      "uncertainty": "盒装重量未知（常见200–300g），范围600–1200；纯瘦与带膘差异极大。"
     }
   ],
   "exercise_entries": [
@@ -210,32 +270,33 @@
   "notes": [
     "2026-12-03 早餐仍无鸡蛋，蛋白仅11.6g；连续第三天早餐以碳水为主（12-01 南瓜子+六号肠33.7g、12-02 酸奶+土豆12.1g、12-03 土豆+牛奶11.6g）。",
     "2026-12-03 午饭麦当劳：8根脆鸡柳+2盒酱+3份薯条（中份，已确认）。这顿约1940kcal，占当日近87%，蛋白仅约48g。",
-    "2026-12-03 睡前补3个鸡蛋（225kcal/蛋白18.9），全天蛋白回到91.7——当日唯一一次主动补蛋白，值得保留。"
+    "2026-12-03 睡前补3个鸡蛋（225kcal/蛋白18.9），全天蛋白回到91.7——当日唯一一次主动补蛋白，值得保留。",
+    "2026-12-03 深夜放纵：泡面2包+鸡腿2个+猪头肉一盒（估2330kcal）。用户明示「今天放纵掉 周末不放纵了」，按放纵日记录，不补偿、不加练、不扣后续。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2977.25,
-    "intake_kcal_booked": 2977.25,
-    "protein_g_estimate": 91.65,
-    "fat_g_estimate": 134.17000000000002,
-    "carbs_g_estimate": 342.3,
-    "intake_kcal_estimate": 2977.25,
+    "intake_kcal_base_estimate": 5307.25,
+    "intake_kcal_booked": 5307.25,
+    "protein_g_estimate": 164.15,
+    "fat_g_estimate": 285.17,
+    "carbs_g_estimate": 472.8,
+    "intake_kcal_estimate": 5307.25,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 91.65,
-      "fat_g": 134.17000000000002,
-      "carbs_g": 342.3
+      "protein_g": 164.15,
+      "fat_g": 285.17,
+      "carbs_g": 472.8
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 150.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2754.95,
-      3259.95
+      4494.95,
+      6099.95
     ],
     "exercise_active_kcal": 602.0,
     "exercise_adjusted_kcal": 451.5,
     "tdee_kcal_estimate": 2630.4,
-    "estimated_deficit_kcal": -346.8499999999999,
+    "estimated_deficit_kcal": -2676.85,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -244,14 +305,15 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 6,
+    "consumed_entries": 9,
     "protein_by_meal_g": {
       "breakfast": 11.629999999999999,
       "dinner": 13.12,
-      "late_night": 18.9,
+      "late_night": 91.4,
       "lunch": 48.0
     },
     "warnings": [
+      "night_chicken_leg_2_dec3:热量与宏量换算差异较大，请核对标签或估算，勿强行配平",
       "饮食完整性未确认：合计仅含已记录摄入",
       "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
     ],
@@ -268,8 +330,8 @@
     "fiber_g_known_sum": 1.98,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 3352.7,
-    "sodium_mg_entries_with_data": 6,
+    "sodium_mg_known_sum": 9652.7,
+    "sodium_mg_entries_with_data": 9,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
