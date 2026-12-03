@@ -91,6 +91,46 @@
       "sodium_mg_estimate": 104,
       "basis": "沿 milk_260ml 目录（德亚全脂264kJ/100mL）。",
       "uncertainty": "包装固定。"
+    },
+    {
+      "id": "lunch_mcd_chicken_strips_8_dec3",
+      "meal": "lunch",
+      "description": "午饭麦当劳蘸蘸脆鸡柳8根（九重奏单品，8根）+ 2盒蘸酱",
+      "source_kind": "photo_estimate",
+      "quantity_g": null,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 920.0,
+      "kcal_booked": 920.0,
+      "kcal_range": [
+        800.0,
+        1080.0
+      ],
+      "protein_g_estimate": 36.0,
+      "fat_g_estimate": 52.0,
+      "carbs_g_estimate": 74.0,
+      "sodium_mg_estimate": 1800,
+      "basis": "按同类手裹鸡柳推算：每根约100kcal（P4.5/F5.5/C8.5），8根=800；2盒蘸酱约120（每盒约60kcal/F4/C3）。合计920。官方未公开营养成分表，区间800–1080。",
+      "uncertainty": "裹粉厚度与油炸吸油量差异大；酱料实际吃完整盒按每盒60kcal估。"
+    },
+    {
+      "id": "lunch_mcd_fries_3_dec3",
+      "meal": "lunch",
+      "description": "午饭麦当劳薯条3份（暂按中份计）",
+      "source_kind": "database_estimate",
+      "quantity_g": null,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 1020.0,
+      "kcal_booked": 1020.0,
+      "kcal_range": [
+        690.0,
+        1470.0
+      ],
+      "protein_g_estimate": 12.0,
+      "fat_g_estimate": 48.0,
+      "carbs_g_estimate": 132.0,
+      "sodium_mg_estimate": 750,
+      "basis": "暂按中份薯条340kcal/份×3=1020（P4/F16/C44）。若为小份约230/份=690，大份约490/份=1470。份量待用户确认后修正。",
+      "uncertainty": "份量未知（小/中/大差一倍以上），已按中份取中值。"
     }
   ],
   "exercise_entries": [],
@@ -102,32 +142,33 @@
   },
   "corrections": [],
   "notes": [
-    "2026-12-03 早餐仍无鸡蛋，蛋白仅11.6g；连续第三天早餐以碳水为主（12-01 南瓜子+六号肠33.7g、12-02 酸奶+土豆12.1g、12-03 土豆+牛奶11.6g）。"
+    "2026-12-03 早餐仍无鸡蛋，蛋白仅11.6g；连续第三天早餐以碳水为主（12-01 南瓜子+六号肠33.7g、12-02 酸奶+土豆12.1g、12-03 土豆+牛奶11.6g）。",
+    "2026-12-03 午饭麦当劳：8根脆鸡柳+2盒酱+3份薯条（份量待确认）。这顿约1940kcal，占当日近87%，蛋白仅约48g。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 295.65,
-    "intake_kcal_booked": 295.65,
-    "protein_g_estimate": 11.629999999999999,
-    "fat_g_estimate": 8.99,
-    "carbs_g_estimate": 38.68,
-    "intake_kcal_estimate": 295.65,
+    "intake_kcal_base_estimate": 2235.65,
+    "intake_kcal_booked": 2235.65,
+    "protein_g_estimate": 59.629999999999995,
+    "fat_g_estimate": 108.99000000000001,
+    "carbs_g_estimate": 244.68,
+    "intake_kcal_estimate": 2235.65,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 11.629999999999999,
-      "fat_g": 8.99,
-      "carbs_g": 38.68
+      "protein_g": 59.629999999999995,
+      "fat_g": 108.99000000000001,
+      "carbs_g": 244.68
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      278.35,
-      323.35
+      1768.35,
+      2873.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2178.9,
-    "estimated_deficit_kcal": 1883.25,
+    "estimated_deficit_kcal": -56.75,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -136,9 +177,10 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 4,
     "protein_by_meal_g": {
-      "breakfast": 11.629999999999999
+      "breakfast": 11.629999999999999,
+      "lunch": 48.0
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -158,8 +200,8 @@
     "fiber_g_known_sum": 1.98,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 108.1,
-    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_known_sum": 2658.1,
+    "sodium_mg_entries_with_data": 4,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
