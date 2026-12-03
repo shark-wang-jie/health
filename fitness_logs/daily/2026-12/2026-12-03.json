@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-03",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-03 22:07 用户「今天封账」。饮食：早餐昨晚烤土豆1/3（约152g）+牛奶260mL；午饭麦当劳蘸蘸脆鸡柳8根+蘸酱2盒+中份薯条3份（薯条份量用户已确认为中份）；晚饭红豆乳酪包整块160g；睡前3个鸡蛋；深夜五谷道川非油炸泡面2包+鸡腿2个+猪头肉一盒，用户明示「今天放纵掉 周末不放纵了」。训练：Apple Watch 传统力量训练 1:08:34，动态602、总722、平均心率124（17:54–19:03）。全天摄入5307.3、蛋白164.2、脂肪285.2（3.3g/kg）、碳水472.8，日内盈余2676.9（约+348g脂肪理论值）；训练日目标1900–2000，超3300以上。标注：①本日为高摄入放纵日，按用户明确表态记录，不作趋势校准样本、不触发补偿性调整、不追加训练。②深夜三项（泡面净含量、鸡腿卤/炸、猪头肉盒重）为估算，写入时留有区间（泡面760–1100、鸡腿380–540、猪头肉600–1200）。③当日蛋白164.2来自深夜肉类，但三次明显饥饿分别出现在早餐后11.6g、午饭后48g、晚饭后72.8g的低蛋白阶段，属结构性问题而非意志问题。④今日钠摄入极高（泡面3600mg+猪头肉1500mg+麦当劳1800mg），预计次日晨重上升0.8–1.5kg，主要为水分与糖原。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -286,7 +286,7 @@
       "fat_g": 285.17,
       "carbs_g": 472.8
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": -2676.85,
     "training_discount_kcal": 150.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -297,14 +297,14 @@
     "exercise_adjusted_kcal": 451.5,
     "tdee_kcal_estimate": 2630.4,
     "estimated_deficit_kcal": -2676.85,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": -2676.85,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
       2000.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
+    "energy_estimate_provisional": false,
     "consumed_entries": 9,
     "protein_by_meal_g": {
       "breakfast": 11.629999999999999,
@@ -313,9 +313,7 @@
       "lunch": 48.0
     },
     "warnings": [
-      "night_chicken_leg_2_dec3:热量与宏量换算差异较大，请核对标签或估算，勿强行配平",
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
+      "night_chicken_leg_2_dec3:热量与宏量换算差异较大，请核对标签或估算，勿强行配平"
     ],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
@@ -336,5 +334,6 @@
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
