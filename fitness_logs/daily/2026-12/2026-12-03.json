@@ -115,22 +115,22 @@
     {
       "id": "lunch_mcd_fries_3_dec3",
       "meal": "lunch",
-      "description": "午饭麦当劳薯条3份（暂按中份计）",
+      "description": "午饭麦当劳薯条3份（中份，用户确认）",
       "source_kind": "database_estimate",
       "quantity_g": null,
       "status": "consumed_estimated",
       "kcal_base_estimate": 1020.0,
       "kcal_booked": 1020.0,
       "kcal_range": [
-        690.0,
-        1470.0
+        950.0,
+        1100.0
       ],
       "protein_g_estimate": 12.0,
       "fat_g_estimate": 48.0,
       "carbs_g_estimate": 132.0,
       "sodium_mg_estimate": 750,
-      "basis": "暂按中份薯条340kcal/份×3=1020（P4/F16/C44）。若为小份约230/份=690，大份约490/份=1470。份量待用户确认后修正。",
-      "uncertainty": "份量未知（小/中/大差一倍以上），已按中份取中值。"
+      "basis": "用户2026-12-03确认3份均为中份：中份薯条约340kcal/份（P4/F16/C44）×3=1020。",
+      "uncertainty": "按麦当劳中份薯条标准值；实际因油量与放置时间略有浮动。"
     }
   ],
   "exercise_entries": [],
@@ -143,7 +143,7 @@
   "corrections": [],
   "notes": [
     "2026-12-03 早餐仍无鸡蛋，蛋白仅11.6g；连续第三天早餐以碳水为主（12-01 南瓜子+六号肠33.7g、12-02 酸奶+土豆12.1g、12-03 土豆+牛奶11.6g）。",
-    "2026-12-03 午饭麦当劳：8根脆鸡柳+2盒酱+3份薯条（份量待确认）。这顿约1940kcal，占当日近87%，蛋白仅约48g。"
+    "2026-12-03 午饭麦当劳：8根脆鸡柳+2盒酱+3份薯条（中份，已确认）。这顿约1940kcal，占当日近87%，蛋白仅约48g。"
   ],
   "daily_summary": {
     "intake_kcal_base_estimate": 2235.65,
@@ -162,8 +162,8 @@
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1768.35,
-      2873.35
+      2028.35,
+      2503.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
