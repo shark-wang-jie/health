@@ -131,6 +131,28 @@
       "sodium_mg_estimate": 750,
       "basis": "用户2026-12-03确认3份均为中份：中份薯条约340kcal/份（P4/F16/C44）×3=1020。",
       "uncertainty": "按麦当劳中份薯条标准值；实际因油量与放置时间略有浮动。"
+    },
+    {
+      "id": "dinner_redbean_cheese_bun_160_dec3",
+      "meal": "dinner",
+      "description": "晚饭红豆乳酪包整块160g（南京清真桃源村，同罗宋芝士面包厂商）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 160,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 516.6,
+      "kcal_booked": 516.6,
+      "kcal_range": [
+        516.6,
+        516.6
+      ],
+      "protein_g_estimate": 13.12,
+      "fat_g_estimate": 9.28,
+      "saturated_fat_g_estimate": 7.68,
+      "carbs_g_estimate": 93.92,
+      "sugar_g_estimate": 20.0,
+      "sodium_mg_estimate": 481.6,
+      "basis": "标签每100g 1351kJ/P8.2/F5.8/饱和4.8/C58.7/糖12.5/Na301，净含量160g 整块折算。宏量与热量自洽（反算319.8 vs 322.9）。",
+      "uncertainty": "包装标注清晰，误差主要来自取整。"
     }
   ],
   "exercise_entries": [
@@ -170,29 +192,29 @@
     "2026-12-03 午饭麦当劳：8根脆鸡柳+2盒酱+3份薯条（中份，已确认）。这顿约1940kcal，占当日近87%，蛋白仅约48g。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2235.65,
-    "intake_kcal_booked": 2235.65,
-    "protein_g_estimate": 59.629999999999995,
-    "fat_g_estimate": 108.99000000000001,
-    "carbs_g_estimate": 244.68,
-    "intake_kcal_estimate": 2235.65,
+    "intake_kcal_base_estimate": 2752.25,
+    "intake_kcal_booked": 2752.25,
+    "protein_g_estimate": 72.75,
+    "fat_g_estimate": 118.27000000000001,
+    "carbs_g_estimate": 338.6,
+    "intake_kcal_estimate": 2752.25,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 59.629999999999995,
-      "fat_g": 108.99000000000001,
-      "carbs_g": 244.68
+      "protein_g": 72.75,
+      "fat_g": 118.27000000000001,
+      "carbs_g": 338.6
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 150.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2028.35,
-      2503.35
+      2544.95,
+      3019.95
     ],
     "exercise_active_kcal": 602.0,
     "exercise_adjusted_kcal": 451.5,
     "tdee_kcal_estimate": 2630.4,
-    "estimated_deficit_kcal": 394.75,
+    "estimated_deficit_kcal": -121.84999999999991,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -201,9 +223,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 4,
+    "consumed_entries": 5,
     "protein_by_meal_g": {
       "breakfast": 11.629999999999999,
+      "dinner": 13.12,
       "lunch": 48.0
     },
     "warnings": [
@@ -223,8 +246,8 @@
     "fiber_g_known_sum": 1.98,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2658.1,
-    "sodium_mg_entries_with_data": 4,
+    "sodium_mg_known_sum": 3139.7,
+    "sodium_mg_entries_with_data": 5,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
