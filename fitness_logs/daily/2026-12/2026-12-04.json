@@ -51,26 +51,26 @@
   },
   "intake_entries": [
     {
-      "id": "breakfast_potato_305_dec4",
+      "id": "breakfast_potato_203_dec4",
       "meal": "breakfast",
-      "description": "早餐剩余烤土豆约305g（12-02晚烤457g，12-03早餐已吃1/3）",
+      "description": "早餐剩余烤土豆实际吃约203.3g（剩305g吃了三分之二，一截口感不对丢弃）",
       "source_kind": "database_estimate",
-      "quantity_g": 305,
+      "quantity_g": 203.3,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 234.85,
-      "kcal_booked": 234.85,
+      "kcal_base_estimate": 156.54,
+      "kcal_booked": 156.54,
       "kcal_range": [
-        190.0,
-        290.0
+        140.9,
+        180.0
       ],
-      "protein_g_estimate": 6.1,
-      "fat_g_estimate": 0.3,
-      "carbs_g_estimate": 52.46,
-      "fiber_g_estimate": 3.96,
-      "sodium_mg_estimate": 8.2,
-      "potassium_mg_estimate": 1220,
-      "basis": "12-02晚新烤457g，12-03早餐吃1/3≈152g，剩305g按生重77kcal/100g计。",
-      "uncertainty": "是否一次吃完未明确；457g生熟口径未确认。"
+      "protein_g_estimate": 4.07,
+      "fat_g_estimate": 0.2,
+      "carbs_g_estimate": 34.97,
+      "fiber_g_estimate": 2.64,
+      "sodium_mg_estimate": 5.5,
+      "potassium_mg_estimate": 813,
+      "basis": "12-02晚烤457g，12-03早餐吃1/3≈152g，剩305g；用户2026-12-04更正实吃三分之二≈203.3g（一截口感不对丢弃），按生重77kcal/100g计。",
+      "uncertainty": "三分之二为约数；457g生熟口径未确认。"
     },
     {
       "id": "breakfast_milk_260_dec4",
@@ -91,6 +91,26 @@
       "sodium_mg_estimate": 104,
       "basis": "沿 milk_260ml 目录（德亚全脂264kJ/100mL）。",
       "uncertainty": "包装固定。"
+    },
+    {
+      "id": "breakfast_fried_egg_no_oil_2_dec4",
+      "meal": "breakfast",
+      "description": "早餐无油煎鸡蛋2个",
+      "source_kind": "database_estimate",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 150.0,
+      "kcal_booked": 150.0,
+      "kcal_range": [
+        140.0,
+        170.0
+      ],
+      "protein_g_estimate": 12.6,
+      "fat_g_estimate": 10.6,
+      "carbs_g_estimate": 1.4,
+      "sodium_mg_estimate": 142,
+      "basis": "全蛋每个约50g：75kcal/P6.3/F5.3/C0.7/Na71；无油煎不加价，2个=150kcal。",
+      "uncertainty": "蛋大小未称。"
     }
   ],
   "exercise_entries": [],
@@ -102,32 +122,33 @@
   },
   "corrections": [],
   "notes": [
-    "2026-12-04 晨重87.95（+1.50），高于昨日预案86.9–87.6上限；7日均值升至87.16（锚点86.90 +0.26），已接近0.3kg信号阈值，需观察12-05/06是否继续上行。"
+    "2026-12-04 晨重87.95（+1.50），高于昨日预案86.9–87.6上限；7日均值升至87.16（锚点86.90 +0.26），已接近0.3kg信号阈值，需观察12-05/06是否继续上行。",
+    "2026-12-04 早餐更正：土豆实吃2/3（约203g，一截丢弃），并补2个无油煎蛋（150kcal/蛋白12.6）——早餐蛋白由14.7升至25.3。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 413.2,
-    "intake_kcal_booked": 413.2,
-    "protein_g_estimate": 14.68,
-    "fat_g_estimate": 9.14,
-    "carbs_g_estimate": 64.94,
-    "intake_kcal_estimate": 413.2,
+    "intake_kcal_base_estimate": 484.89,
+    "intake_kcal_booked": 484.89,
+    "protein_g_estimate": 25.25,
+    "fat_g_estimate": 19.64,
+    "carbs_g_estimate": 48.85,
+    "intake_kcal_estimate": 484.89,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 14.68,
-      "fat_g": 9.14,
-      "carbs_g": 64.94
+      "protein_g": 25.25,
+      "fat_g": 19.64,
+      "carbs_g": 48.85
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      368.35,
-      468.35
+      459.25,
+      528.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2196.9,
-    "estimated_deficit_kcal": 1783.7,
+    "estimated_deficit_kcal": 1712.0100000000002,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -136,9 +157,9 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 3,
     "protein_by_meal_g": {
-      "breakfast": 14.68
+      "breakfast": 25.25
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -155,11 +176,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": 3.96,
+    "fiber_g_known_sum": 2.64,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 112.2,
-    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_known_sum": 251.5,
+    "sodium_mg_entries_with_data": 3,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
