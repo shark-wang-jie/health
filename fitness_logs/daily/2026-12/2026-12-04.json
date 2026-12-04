@@ -174,6 +174,28 @@
       "sodium_mg_estimate": 1,
       "basis": "蜜橘按可食部45kcal/100g、中等个可食约90g估。",
       "uncertainty": "未称重。"
+    },
+    {
+      "id": "dinner_potato_228_dec4",
+      "meal": "dinner",
+      "description": "晚上烤土豆熟重228g（本批生500g→熟416g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 228.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 211.01,
+      "kcal_booked": 211.01,
+      "kcal_range": [
+        189.9,
+        232.1
+      ],
+      "protein_g_estimate": 5.48,
+      "fat_g_estimate": 0.27,
+      "carbs_g_estimate": 47.13,
+      "fiber_g_estimate": 3.56,
+      "sodium_mg_estimate": 7.4,
+      "potassium_mg_estimate": 1096,
+      "basis": "用户2026-12-04报本批生500g→烤后416g（缩水比1.202，出成83.2%）；整批按生重77kcal/100g=385kcal，折算熟重0.9kcal/100g；实吃228g≈211.0kcal。按2026-11-17起生熟重口径：熟重仅适用本批，不得跨批套用。",
+      "uncertainty": "重量为用户报告；本批缩水比1.20，与12-02批1.12、11-17批1.38均不同，熟重单位热量仅适用本批。"
     }
   ],
   "exercise_entries": [
@@ -238,29 +260,29 @@
     "2026-12-04 早餐更正：土豆实吃2/3（约203g，一截丢弃），并补2个无油煎蛋（150kcal/蛋白12.6）——早餐蛋白由14.7升至25.3。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1511.9399999999998,
-    "intake_kcal_booked": 1511.9399999999998,
-    "protein_g_estimate": 102.05,
-    "fat_g_estimate": 48.24,
-    "carbs_g_estimate": 159.15,
-    "intake_kcal_estimate": 1511.9399999999998,
+    "intake_kcal_base_estimate": 1722.9499999999998,
+    "intake_kcal_booked": 1722.9499999999998,
+    "protein_g_estimate": 107.53,
+    "fat_g_estimate": 48.510000000000005,
+    "carbs_g_estimate": 206.28,
+    "intake_kcal_estimate": 1722.9499999999998,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 102.05,
-      "fat_g": 48.24,
-      "carbs_g": 159.15
+      "protein_g": 107.53,
+      "fat_g": 48.510000000000005,
+      "carbs_g": 206.28
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 171.75,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1356.3,
-      1700.3999999999999
+      1546.2,
+      1932.4999999999998
     ],
     "exercise_active_kcal": 687.0,
     "exercise_adjusted_kcal": 515.25,
     "tdee_kcal_estimate": 2712.15,
-    "estimated_deficit_kcal": 1200.2100000000003,
+    "estimated_deficit_kcal": 989.2000000000003,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -269,9 +291,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 6,
+    "consumed_entries": 7,
     "protein_by_meal_g": {
       "breakfast": 25.25,
+      "dinner": 5.48,
       "lunch": 68.5,
       "preworkout": 8.299999999999999
     },
@@ -289,11 +312,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": 7.640000000000001,
-    "fiber_g_entries_with_data": 2,
+    "fiber_g_known_sum": 11.2,
+    "fiber_g_entries_with_data": 3,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2098.5,
-    "sodium_mg_entries_with_data": 6,
+    "sodium_mg_known_sum": 2105.9,
+    "sodium_mg_entries_with_data": 7,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
