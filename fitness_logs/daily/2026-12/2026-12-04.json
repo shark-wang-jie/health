@@ -196,6 +196,26 @@
       "potassium_mg_estimate": 1096,
       "basis": "用户2026-12-04报本批生500g→烤后416g（缩水比1.202，出成83.2%）；整批按生重77kcal/100g=385kcal，折算熟重0.9kcal/100g；实吃228g≈211.0kcal。按2026-11-17起生熟重口径：熟重仅适用本批，不得跨批套用。",
       "uncertainty": "重量为用户报告；本批缩水比1.20，与12-02批1.12、11-17批1.38均不同，熟重单位热量仅适用本批。"
+    },
+    {
+      "id": "dinner_cumin_chicken_214_dec4",
+      "meal": "dinner",
+      "description": "晚上孜然鸡小胸生重214g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 214.0,
+      "status": "consumed",
+      "kcal_base_estimate": 232.72,
+      "kcal_booked": 232.72,
+      "kcal_range": [
+        232.72,
+        232.72
+      ],
+      "protein_g_estimate": 46.87,
+      "fat_g_estimate": 3.21,
+      "carbs_g_estimate": 3.42,
+      "sodium_mg_estimate": 1102.1,
+      "basis": "标签455kJ/P21.9/F1.5/C1.6/Na515 per 100g（生制品），按生重214g折算232.7kcal。",
+      "uncertainty": "标签值；实际烹饪无额外油。"
     }
   ],
   "exercise_entries": [
@@ -260,29 +280,29 @@
     "2026-12-04 早餐更正：土豆实吃2/3（约203g，一截丢弃），并补2个无油煎蛋（150kcal/蛋白12.6）——早餐蛋白由14.7升至25.3。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1722.9499999999998,
-    "intake_kcal_booked": 1722.9499999999998,
-    "protein_g_estimate": 107.53,
-    "fat_g_estimate": 48.510000000000005,
-    "carbs_g_estimate": 206.28,
-    "intake_kcal_estimate": 1722.9499999999998,
+    "intake_kcal_base_estimate": 1955.6699999999998,
+    "intake_kcal_booked": 1955.6699999999998,
+    "protein_g_estimate": 154.4,
+    "fat_g_estimate": 51.720000000000006,
+    "carbs_g_estimate": 209.7,
+    "intake_kcal_estimate": 1955.6699999999998,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 107.53,
-      "fat_g": 48.510000000000005,
-      "carbs_g": 206.28
+      "protein_g": 154.4,
+      "fat_g": 51.720000000000006,
+      "carbs_g": 209.7
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 171.75,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1546.2,
-      1932.4999999999998
+      1778.92,
+      2165.22
     ],
     "exercise_active_kcal": 687.0,
     "exercise_adjusted_kcal": 515.25,
     "tdee_kcal_estimate": 2712.15,
-    "estimated_deficit_kcal": 989.2000000000003,
+    "estimated_deficit_kcal": 756.4800000000002,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -291,10 +311,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 7,
+    "consumed_entries": 8,
     "protein_by_meal_g": {
       "breakfast": 25.25,
-      "dinner": 5.48,
+      "dinner": 52.349999999999994,
       "lunch": 68.5,
       "preworkout": 8.299999999999999
     },
@@ -315,8 +335,8 @@
     "fiber_g_known_sum": 11.2,
     "fiber_g_entries_with_data": 3,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2105.9,
-    "sodium_mg_entries_with_data": 7,
+    "sodium_mg_known_sum": 3208.0,
+    "sodium_mg_entries_with_data": 8,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
