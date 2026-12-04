@@ -178,6 +178,29 @@
   ],
   "exercise_entries": [
     {
+      "id": "apple_watch_strength_dec4",
+      "event_id": "apple_watch_workout_2026_12_04_strength",
+      "type": "传统力量训练（Apple Watch 记录）",
+      "source": "用户上传 Apple Watch 训练摘要截图：2026-12-04 19:59–20:58",
+      "energy_scope": "session_active",
+      "active_kcal": 397.0,
+      "total_kcal": 502.0,
+      "duration_seconds": 3520,
+      "duration_display": "0:58:40",
+      "avg_heart_rate_bpm": 114,
+      "start_local": "2026-12-04T19:59:00+08:00",
+      "end_local": "2026-12-04T20:58:00+08:00",
+      "location": "中国江苏省南京市",
+      "weather": {
+        "temp_c": 17,
+        "humidity_pct": 87,
+        "aqi": 66
+      },
+      "estimate_method": "Apple Watch 实测（第三方算法，非实验室量热）",
+      "uncertainty": "手表估算误差；无动作/负荷明细。",
+      "energy_interpretation_basis": "截图动态千卡397、总502、时长0:58:40、平均心率114；active_kcal填实测值，统一重算时仅乘0.75一次。"
+    },
+    {
       "id": "apple_watch_incline_walk_dec4",
       "event_id": "apple_watch_workout_2026_12_04_walk",
       "type": "室内步行·爬坡训练（Apple Watch 记录）",
@@ -228,16 +251,16 @@
       "carbs_g": 159.15
     },
     "completed_day_base_intake_balance_kcal": null,
-    "training_discount_kcal": 72.5,
+    "training_discount_kcal": 171.75,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
       1356.3,
       1700.3999999999999
     ],
-    "exercise_active_kcal": 290.0,
-    "exercise_adjusted_kcal": 217.5,
-    "tdee_kcal_estimate": 2414.4,
-    "estimated_deficit_kcal": 902.4600000000003,
+    "exercise_active_kcal": 687.0,
+    "exercise_adjusted_kcal": 515.25,
+    "tdee_kcal_estimate": 2712.15,
+    "estimated_deficit_kcal": 1200.2100000000003,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
