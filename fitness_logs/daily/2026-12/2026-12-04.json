@@ -111,6 +111,27 @@
       "sodium_mg_estimate": 142,
       "basis": "全蛋每个约50g：75kcal/P6.3/F5.3/C0.7/Na71；无油煎不加价，2个=150kcal。",
       "uncertainty": "蛋大小未称。"
+    },
+    {
+      "id": "lunch_shaxian_two_legs_dec4",
+      "meal": "lunch",
+      "description": "午饭沙县鸡腿饭（双去皮鸡腿版，默认口径）",
+      "source_kind": "matched_default",
+      "quantity_g": null,
+      "status": "consumed",
+      "match_id": "shaxian_two_skinless_legs",
+      "kcal_base_estimate": 850.0,
+      "kcal_booked": 850.0,
+      "kcal_range": [
+        730.0,
+        980.0
+      ],
+      "protein_g_estimate": 68.5,
+      "fat_g_estimate": 27.5,
+      "carbs_g_estimate": 79.7,
+      "sodium_mg_estimate": 1700,
+      "basis": "沿 food_catalog.json shaxian_two_skinless_legs（2026-11-09 确认：双去皮鸡腿+卤蛋1个+熟米饭250g+少油白菜300g=850kcal）。用户明确点双鸡腿版。",
+      "uncertainty": "米饭与油量为默认口径，未按照片称重。"
     }
   ],
   "exercise_entries": [],
@@ -126,29 +147,29 @@
     "2026-12-04 早餐更正：土豆实吃2/3（约203g，一截丢弃），并补2个无油煎蛋（150kcal/蛋白12.6）——早餐蛋白由14.7升至25.3。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 484.89,
-    "intake_kcal_booked": 484.89,
-    "protein_g_estimate": 25.25,
-    "fat_g_estimate": 19.64,
-    "carbs_g_estimate": 48.85,
-    "intake_kcal_estimate": 484.89,
+    "intake_kcal_base_estimate": 1334.8899999999999,
+    "intake_kcal_booked": 1334.8899999999999,
+    "protein_g_estimate": 93.75,
+    "fat_g_estimate": 47.14,
+    "carbs_g_estimate": 128.55,
+    "intake_kcal_estimate": 1334.8899999999999,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 25.25,
-      "fat_g": 19.64,
-      "carbs_g": 48.85
+      "protein_g": 93.75,
+      "fat_g": 47.14,
+      "carbs_g": 128.55
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      459.25,
-      528.35
+      1189.25,
+      1508.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2196.9,
-    "estimated_deficit_kcal": 1712.0100000000002,
+    "estimated_deficit_kcal": 862.0100000000002,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -157,9 +178,10 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 3,
+    "consumed_entries": 4,
     "protein_by_meal_g": {
-      "breakfast": 25.25
+      "breakfast": 25.25,
+      "lunch": 68.5
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -179,8 +201,8 @@
     "fiber_g_known_sum": 2.64,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 251.5,
-    "sodium_mg_entries_with_data": 3,
+    "sodium_mg_known_sum": 1951.5,
+    "sodium_mg_entries_with_data": 4,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
