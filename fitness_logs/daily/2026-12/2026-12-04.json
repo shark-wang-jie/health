@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-04",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-04 21:44 用户「封账」。饮食：早餐剩余烤土豆实际吃2/3（约203g，一截口感不对丢弃）+牛奶260mL+无油煎蛋2个；午饭沙县双去皮鸡腿版850；练前酵母蛋白吐司1包+橘子1个；晚饭孜然鸡小胸生重214g+本批烤土豆熟重228g（本批生500g→熟416g，缩水比1.20，熟重92.6kcal/100g，仅适用本批）。用户确认鸡胸已按计划吃完，此后无其他进食。训练：Apple Watch 传统力量 58:40（动态397、总502、均心114，19:59–20:58）+ 室内步行·爬坡 25:07（动态290、总337、1.56km、配速16'02\"，21:00–21:25）；合计83分钟、动态687。全天摄入1955.7（训练日区间1950–2000，正好落内）、蛋白154.4、脂肪51.7（0.59g/kg，本月最低）、碳水209.7，完成日缺口756.5。标注：①本日为12月首个『摄入落区间+蛋白≥150+脂肪≤55+健康正缺口』四条件同时成立的日子，可作模板。②未核实项：酵母蛋白吐司每包克重、烤土豆各批生熟口径、橘子实际重量、鸡小胸烹饪用油（按无额外油计）。③钠合计约5000mg（沙县1700+鸡小胸1102+面包146等），预计次日晨重可能小幅波动，但碳水与脂肪低，水潴留有限。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -292,7 +292,7 @@
       "fat_g": 51.720000000000006,
       "carbs_g": 209.7
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": 756.4800000000002,
     "training_discount_kcal": 171.75,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -303,14 +303,14 @@
     "exercise_adjusted_kcal": 515.25,
     "tdee_kcal_estimate": 2712.15,
     "estimated_deficit_kcal": 756.4800000000002,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": 756.4800000000002,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
       2000.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
+    "energy_estimate_provisional": false,
     "consumed_entries": 8,
     "protein_by_meal_g": {
       "breakfast": 25.25,
@@ -318,10 +318,7 @@
       "lunch": 68.5,
       "preworkout": 8.299999999999999
     },
-    "warnings": [
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
@@ -341,5 +338,6 @@
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
