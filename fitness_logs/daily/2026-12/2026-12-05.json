@@ -172,6 +172,28 @@
       "sodium_mg_estimate": 4,
       "basis": "脐橙可食部47kcal/100g，每果可食约180g，2个=169.2kcal。",
       "uncertainty": "未称重。"
+    },
+    {
+      "id": "afternoon_dragon_fruit_465_dec5",
+      "meal": "afternoon_snack",
+      "description": "红心火龙果465g带皮（可食约321g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 465.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 176.51,
+      "kcal_booked": 176.51,
+      "kcal_range": [
+        150.0,
+        210.0
+      ],
+      "protein_g_estimate": 3.56,
+      "fat_g_estimate": 0.42,
+      "carbs_g_estimate": 42.63,
+      "sugar_g_estimate": 32.4,
+      "fiber_g_estimate": 4.2,
+      "sodium_mg_estimate": 1,
+      "basis": "沿 12-01/12-02 同款口径：带皮可食率约69%（432g带皮=可食298g），红心火龙果55kcal/100g可食、C13.3/100g；465g带皮=可食约321g→176.5kcal。",
+      "uncertainty": "可食率与品种（红心/白心）按用户说明为红心；未称可食部分。"
     }
   ],
   "exercise_entries": [
@@ -236,29 +258,29 @@
     "2026-12-05 午饭：练后半斤猪头肉+四分之一只南京烤鸭+卤子，估算约1944kcal、蛋白76、脂肪167——当日第二顿高脂肪餐，全天脂肪超2g/kg。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 3272.39,
-    "intake_kcal_booked": 3272.39,
-    "protein_g_estimate": 127.61999999999999,
-    "fat_g_estimate": 218.03,
-    "carbs_g_estimate": 176.07,
-    "intake_kcal_estimate": 3272.39,
+    "intake_kcal_base_estimate": 3448.8999999999996,
+    "intake_kcal_booked": 3448.8999999999996,
+    "protein_g_estimate": 131.17999999999998,
+    "fat_g_estimate": 218.45,
+    "carbs_g_estimate": 218.7,
+    "intake_kcal_estimate": 3448.8999999999996,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 127.61999999999999,
-      "fat_g": 218.03,
-      "carbs_g": 176.07
+      "protein_g": 131.17999999999998,
+      "fat_g": 218.45,
+      "carbs_g": 218.7
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 259.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2841.8,
-      3746.6
+      2991.8,
+      3956.6
     ],
     "exercise_active_kcal": 1038.0,
     "exercise_adjusted_kcal": 778.5,
     "tdee_kcal_estimate": 2961.0,
-    "estimated_deficit_kcal": -311.3899999999999,
+    "estimated_deficit_kcal": -487.89999999999964,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -267,9 +289,9 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 6,
+    "consumed_entries": 7,
     "protein_by_meal_g": {
-      "afternoon_snack": 20.2,
+      "afternoon_snack": 23.76,
       "breakfast": 31.52,
       "lunch": 75.9
     },
@@ -287,11 +309,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": 2.94,
-    "fiber_g_entries_with_data": 1,
+    "fiber_g_known_sum": 7.140000000000001,
+    "fiber_g_entries_with_data": 2,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 5080.1,
-    "sodium_mg_entries_with_data": 6,
+    "sodium_mg_known_sum": 5081.1,
+    "sodium_mg_entries_with_data": 7,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
