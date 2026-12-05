@@ -1,0 +1,168 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "record_status": "open",
+  "food_log_closed": false,
+  "closure_basis": null,
+  "food_coverage": "unknown",
+  "training_status": "unknown",
+  "training_coverage": "unknown",
+  "missing_sections": [],
+  "non_energy_pending_notes": [],
+  "trend_context": [],
+  "weight_measurement_note": null,
+  "plan_version": "2026-09-08-v3.2",
+  "morning_weight_kg": 86.75,
+  "profile_snapshot": {
+    "sex": "男性",
+    "age": 27,
+    "height_cm": 173,
+    "bmr_weight_kg": 86.75,
+    "bmr_weight_date": "2026-12-05",
+    "bmr_kcal": 1818.75
+  },
+  "energy_method": {
+    "algorithm": "tdee_v1",
+    "activity_factor": 1.2,
+    "training_factor": 0.75
+  },
+  "food_estimation_policy": "photo_margin_v1",
+  "targets": {
+    "rest_day_intake_kcal_range": [
+      1800,
+      1800
+    ],
+    "training_day_intake_kcal_range": [
+      1900,
+      2000
+    ],
+    "protein_target_g": 170,
+    "protein_practical_g_range": [
+      140,
+      180
+    ],
+    "carbohydrate_reference_g_range": [
+      150,
+      180
+    ],
+    "deficit_min_kcal": 400,
+    "deficit_max_kcal": 600
+  },
+  "intake_entries": [
+    {
+      "id": "breakfast_potato_188_dec5",
+      "meal": "breakfast",
+      "description": "早餐昨晚剩余烤土豆熟重188g（本批生500g→熟416g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 188.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 173.99,
+      "kcal_booked": 173.99,
+      "kcal_range": [
+        156.6,
+        191.4
+      ],
+      "protein_g_estimate": 4.52,
+      "fat_g_estimate": 0.23,
+      "carbs_g_estimate": 38.87,
+      "fiber_g_estimate": 2.94,
+      "sodium_mg_estimate": 6.1,
+      "potassium_mg_estimate": 904,
+      "basis": "12-04批生500g→熟416g（缩水比1.20，熟重0.9kcal/100g），昨天吃228g，剩188g。按本批口径折算174.0kcal。",
+      "uncertainty": "本批缩水比仅适用本批。"
+    },
+    {
+      "id": "breakfast_dumpling_half_dec5",
+      "meal": "breakfast",
+      "description": "早饭黑猪肉荠菜水饺半袋360g（约18只）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 360,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 785.2,
+      "kcal_booked": 785.2,
+      "kcal_range": [
+        785.2,
+        785.2
+      ],
+      "protein_g_estimate": 27.0,
+      "fat_g_estimate": 37.8,
+      "carbs_g_estimate": 83.9,
+      "sodium_mg_estimate": 1620,
+      "basis": "标签912kJ/P7.5/F10.5/C23.3/Na450 per100g，净含量720g，吃一半360g=785.2kcal（约18只×20g）。",
+      "uncertainty": "一半按重量计；生熟折算以生重标签值为准。"
+    }
+  ],
+  "exercise_entries": [],
+  "recovery": {
+    "hunger": null,
+    "sleep_hours": null,
+    "training_performance": null,
+    "fatigue_or_pain": null
+  },
+  "corrections": [],
+  "notes": [
+    "2026-12-05 早餐土豆188g+水饺半袋360g，共959kcal、蛋白31.5——碳水122.8、脂肪38.0，又一次蛋白偏低的早餐。"
+  ],
+  "daily_summary": {
+    "intake_kcal_base_estimate": 959.19,
+    "intake_kcal_booked": 959.19,
+    "protein_g_estimate": 31.52,
+    "fat_g_estimate": 38.029999999999994,
+    "carbs_g_estimate": 122.77000000000001,
+    "intake_kcal_estimate": 959.19,
+    "food_margin_kcal": 0.0,
+    "base_macro_estimates": {
+      "protein_g": 31.52,
+      "fat_g": 38.029999999999994,
+      "carbs_g": 122.77000000000001
+    },
+    "completed_day_base_intake_balance_kcal": null,
+    "training_discount_kcal": 0.0,
+    "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
+    "intake_kcal_range": [
+      941.8000000000001,
+      976.6
+    ],
+    "exercise_active_kcal": 0.0,
+    "exercise_adjusted_kcal": 0.0,
+    "tdee_kcal_estimate": 2182.5,
+    "estimated_deficit_kcal": 1223.31,
+    "completed_day_estimated_deficit_kcal": null,
+    "energy_balance_scope": "provisional_recorded_balance",
+    "intake_target_kcal_range": [
+      1800.0,
+      1800.0
+    ],
+    "target_is_provisional": true,
+    "energy_estimate_provisional": true,
+    "consumed_entries": 2,
+    "protein_by_meal_g": {
+      "breakfast": 31.52
+    },
+    "warnings": [
+      "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
+      "饮食完整性未确认：合计仅含已记录摄入",
+      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
+    ],
+    "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
+    "protein_g_range": null,
+    "protein_g_entries_with_range": 0,
+    "protein_g_range_coverage_complete": false,
+    "fat_g_range": null,
+    "fat_g_entries_with_range": 0,
+    "fat_g_range_coverage_complete": false,
+    "carbs_g_range": null,
+    "carbs_g_entries_with_range": 0,
+    "carbs_g_range_coverage_complete": false,
+    "fiber_g_known_sum": 2.94,
+    "fiber_g_entries_with_data": 1,
+    "fiber_g_coverage_complete": false,
+    "sodium_mg_known_sum": 1626.1,
+    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_coverage_complete": true,
+    "fruit_vegetable_g_known_sum": null,
+    "fruit_vegetable_g_entries_with_data": 0,
+    "fruit_vegetable_g_coverage_complete": false
+  }
+}
