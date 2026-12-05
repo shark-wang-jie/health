@@ -116,6 +116,31 @@
       "estimate_method": "Apple Watch 实测（第三方算法，非实验室量热）",
       "uncertainty": "手表估算误差；无动作/负荷明细。",
       "energy_interpretation_basis": "截图动态千卡481、总590、时长1:03:47、平均心率118；active_kcal填实测值，统一重算时仅乘0.75一次。"
+    },
+    {
+      "id": "apple_watch_incline_walk_dec5",
+      "event_id": "apple_watch_workout_2026_12_05_walk",
+      "type": "室内步行·爬坡训练（Apple Watch 记录）",
+      "source": "用户上传 Apple Watch 训练摘要截图：2026-12-05 14:25–15:13",
+      "energy_scope": "session_active",
+      "active_kcal": 557.0,
+      "total_kcal": 645.0,
+      "duration_seconds": 2853,
+      "duration_display": "0:47:33",
+      "avg_heart_rate_bpm": null,
+      "distance_km": 3.03,
+      "avg_pace_per_km": "15'40\"",
+      "start_local": "2026-12-05T14:25:00+08:00",
+      "end_local": "2026-12-05T15:13:00+08:00",
+      "location": "中国江苏省南京市",
+      "weather": {
+        "temp_c": 27,
+        "humidity_pct": 59,
+        "aqi": 38
+      },
+      "estimate_method": "Apple Watch 实测（第三方算法，非实验室量热）",
+      "uncertainty": "坡度未提供；按用户说明为跑步机爬坡走。47.6分钟557kcal=11.7kcal/min，与11-27(9.37)、11-30(10.60)、12-04(11.55) 一致。",
+      "energy_interpretation_basis": "截图动态千卡557、总645、时长0:47:33、距离3.03km、配速15'40\"；active_kcal填实测值，统一重算时仅乘0.75一次。"
     }
   ],
   "recovery": {
@@ -142,16 +167,16 @@
       "carbs_g": 122.77000000000001
     },
     "completed_day_base_intake_balance_kcal": null,
-    "training_discount_kcal": 120.25,
+    "training_discount_kcal": 259.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
       941.8000000000001,
       976.6
     ],
-    "exercise_active_kcal": 481.0,
-    "exercise_adjusted_kcal": 360.75,
-    "tdee_kcal_estimate": 2543.25,
-    "estimated_deficit_kcal": 1584.06,
+    "exercise_active_kcal": 1038.0,
+    "exercise_adjusted_kcal": 778.5,
+    "tdee_kcal_estimate": 2961.0,
+    "estimated_deficit_kcal": 2001.81,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
