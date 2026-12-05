@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-05",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-05 20:29 用户「封账」。饮食：早餐昨晚剩余烤土豆188g（本批生500g→熟416g）+黑猪肉荠菜水饺半袋360g（约18只）；练后午饭卤猪头肉半斤250g+南京烤鸭四分之一只（带骨约450g、可食约230g）+烤鸭卤子；下午鸡腿1个+脐橙2个；下午红心火龙果465g带皮（可食约321g）。用户确认此后无其他进食（未吃计划中的鸡肉红肠）。训练：Apple Watch 传统力量 1:03:47（动态481、总590、均心118，13:18–14:22）+ 室内步行·爬坡 47:33（动态557、总645、3.03km、配速15'40\"，14:25–15:13）；合计112分钟、动态1038。全天摄入3448.9、蛋白131.2、脂肪218.5（2.52g/kg）、碳水218.7，完成日盈余487.9。标注：①本日为高训练量+高脂午餐日，盈余489属可接受（动态1038），但不作趋势样本。②脂肪结构问题突出：猪头肉85g+烤鸭82g贡献全天77%脂肪，而蛋白质效率仅3.8/100kcal。③未核实项：水饺半袋按重量360g计、烤鸭可食率与卤子用量、鸡腿卤/烤与大小、火龙果可食率按69%经验值。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -270,7 +270,7 @@
       "fat_g": 218.45,
       "carbs_g": 218.7
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": -487.89999999999964,
     "training_discount_kcal": 259.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -281,24 +281,21 @@
     "exercise_adjusted_kcal": 778.5,
     "tdee_kcal_estimate": 2961.0,
     "estimated_deficit_kcal": -487.89999999999964,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": -487.89999999999964,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
       2000.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
+    "energy_estimate_provisional": false,
     "consumed_entries": 7,
     "protein_by_meal_g": {
       "afternoon_snack": 23.76,
       "breakfast": 31.52,
       "lunch": 75.9
     },
-    "warnings": [
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
@@ -318,5 +315,6 @@
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
