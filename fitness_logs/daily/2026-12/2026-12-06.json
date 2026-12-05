@@ -74,22 +74,22 @@
     {
       "id": "breakfast_homemade_yogurt_390_dec6",
       "meal": "breakfast",
-      "description": "早餐自制酸奶一瓶半（暂按390g）",
+      "description": "早餐自制酸奶一瓶半（悦鲜活纯牛奶发酵，不加奶粉，约390g）",
       "source_kind": "database_estimate",
       "quantity_g": 390.0,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 438.0,
-      "kcal_booked": 438.0,
+      "kcal_base_estimate": 267.54,
+      "kcal_booked": 267.54,
       "kcal_range": [
-        300.0,
-        470.0
+        257.4,
+        280.8
       ],
-      "protein_g_estimate": 34.79,
-      "fat_g_estimate": 11.82,
-      "carbs_g_estimate": 49.34,
-      "sodium_mg_estimate": 380,
-      "basis": "按 11-18 自制配方口径（500g纯牛奶+100g脱脂奶粉发酵，每100g 112.3kcal/P8.92/F3.03/C12.65/Na97.5）；一瓶暂按260g、一瓶半390g=438kcal。",
-      "uncertainty": "瓶装容量与配方（是否含奶粉、滤不滤乳清）未确认；若为纯牛奶发酵（无奶粉）则约268kcal，差170。"
+      "protein_g_estimate": 12.87,
+      "fat_g_estimate": 13.26,
+      "carbs_g_estimate": 18.72,
+      "sodium_mg_estimate": 15.6,
+      "basis": "用户2026-12-06确认：悦鲜活纯牛奶发酵、不加脱脂奶粉，按牛奶口径68.6kcal/100g（264kJ/100mL）计，390g=267.5kcal。",
+      "uncertainty": "容量为一瓶半的估算；发酵过程水分微蒸发可忽略。"
     }
   ],
   "exercise_entries": [],
@@ -101,32 +101,32 @@
   },
   "corrections": [],
   "notes": [
-    "2026-12-06 早餐自制酸奶容量与配方待确认（一瓶多少mL、是否加脱脂奶粉）；暂按11-18配方390g计。"
+    "2026-12-06 口径确认：自制酸奶＝悦鲜活纯牛奶发酵、不加奶粉，统一按牛奶68.6kcal/100g计（此前按含奶粉112.3/100g高估170kcal/390g）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 570.05,
-    "intake_kcal_booked": 570.05,
-    "protein_g_estimate": 42.39,
-    "fat_g_estimate": 12.72,
-    "carbs_g_estimate": 69.94,
-    "intake_kcal_estimate": 570.05,
+    "intake_kcal_base_estimate": 399.59000000000003,
+    "intake_kcal_booked": 399.59000000000003,
+    "protein_g_estimate": 20.47,
+    "fat_g_estimate": 14.16,
+    "carbs_g_estimate": 39.32,
+    "intake_kcal_estimate": 399.59000000000003,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 42.39,
-      "fat_g": 12.72,
-      "carbs_g": 69.94
+      "protein_g": 20.47,
+      "fat_g": 14.16,
+      "carbs_g": 39.32
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      432.05,
-      602.05
+      389.45,
+      412.85
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2188.5,
-    "estimated_deficit_kcal": 1618.45,
+    "estimated_deficit_kcal": 1788.9099999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -137,7 +137,7 @@
     "energy_estimate_provisional": true,
     "consumed_entries": 2,
     "protein_by_meal_g": {
-      "breakfast": 42.39
+      "breakfast": 20.47
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -157,7 +157,7 @@
     "fiber_g_known_sum": 5.0,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 526.0,
+    "sodium_mg_known_sum": 161.6,
     "sodium_mg_entries_with_data": 2,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
