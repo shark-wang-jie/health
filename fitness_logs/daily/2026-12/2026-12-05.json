@@ -131,6 +131,47 @@
       "sodium_mg_estimate": 1400,
       "basis": "四分之一只带骨约450g、可食约230g；南京烤鸭（带皮+卤）按380kcal/100g可食（P18/F32）计=874kcal；烤鸭卤子约120kcal（含糖油盐）。合计994。",
       "uncertainty": "可食率与卤子用量均按经验估，区间800–1200。"
+    },
+    {
+      "id": "afternoon_chicken_leg_1_dec5",
+      "meal": "afternoon_snack",
+      "description": "下午又吃鸡腿1个（带皮，卤/烤）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 85,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 200.0,
+      "kcal_booked": 200.0,
+      "kcal_range": [
+        160.0,
+        250.0
+      ],
+      "protein_g_estimate": 17.0,
+      "fat_g_estimate": 13.0,
+      "carbs_g_estimate": 1.0,
+      "sodium_mg_estimate": 300,
+      "basis": "整鸡腿带骨约110g、可食约85g，带皮卤/烤按200kcal（P17/F13）估。",
+      "uncertainty": "卤/烤/炸与大小未确认；炸制每个+80–120。"
+    },
+    {
+      "id": "afternoon_navel_orange_2_dec5",
+      "meal": "afternoon_snack",
+      "description": "下午脐橙2个（可食约180g×2）",
+      "source_kind": "database_estimate",
+      "quantity_g": 360,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 169.2,
+      "kcal_booked": 169.2,
+      "kcal_range": [
+        140.0,
+        220.0
+      ],
+      "protein_g_estimate": 3.2,
+      "fat_g_estimate": 0.4,
+      "carbs_g_estimate": 41.0,
+      "sugar_g_estimate": 32.0,
+      "sodium_mg_estimate": 4,
+      "basis": "脐橙可食部47kcal/100g，每果可食约180g，2个=169.2kcal。",
+      "uncertainty": "未称重。"
     }
   ],
   "exercise_entries": [
@@ -195,29 +236,29 @@
     "2026-12-05 午饭：练后半斤猪头肉+四分之一只南京烤鸭+卤子，估算约1944kcal、蛋白76、脂肪167——当日第二顿高脂肪餐，全天脂肪超2g/kg。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2903.19,
-    "intake_kcal_booked": 2903.19,
-    "protein_g_estimate": 107.41999999999999,
-    "fat_g_estimate": 204.63,
-    "carbs_g_estimate": 134.07,
-    "intake_kcal_estimate": 2903.19,
+    "intake_kcal_base_estimate": 3272.39,
+    "intake_kcal_booked": 3272.39,
+    "protein_g_estimate": 127.61999999999999,
+    "fat_g_estimate": 218.03,
+    "carbs_g_estimate": 176.07,
+    "intake_kcal_estimate": 3272.39,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 107.41999999999999,
-      "fat_g": 204.63,
-      "carbs_g": 134.07
+      "protein_g": 127.61999999999999,
+      "fat_g": 218.03,
+      "carbs_g": 176.07
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 259.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2541.8,
-      3276.6
+      2841.8,
+      3746.6
     ],
     "exercise_active_kcal": 1038.0,
     "exercise_adjusted_kcal": 778.5,
     "tdee_kcal_estimate": 2961.0,
-    "estimated_deficit_kcal": 57.809999999999945,
+    "estimated_deficit_kcal": -311.3899999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -226,8 +267,9 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 4,
+    "consumed_entries": 6,
     "protein_by_meal_g": {
+      "afternoon_snack": 20.2,
       "breakfast": 31.52,
       "lunch": 75.9
     },
@@ -248,8 +290,8 @@
     "fiber_g_known_sum": 2.94,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 4776.1,
-    "sodium_mg_entries_with_data": 4,
+    "sodium_mg_known_sum": 5080.1,
+    "sodium_mg_entries_with_data": 6,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
