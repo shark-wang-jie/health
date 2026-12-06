@@ -174,6 +174,27 @@
       "sodium_mg_estimate": 258,
       "basis": "标签165kJ/P0.6/F1.8/饱和1.7/C5.2/糖3.9/Na86 per100mL（12-04 已存档），300mL=118.3kcal。",
       "uncertainty": "瓶装300mL。"
+    },
+    {
+      "id": "dinner_yogurt_drained_dec6",
+      "meal": "dinner",
+      "description": "晚饭自制酸奶（390g牛奶发酵后滤去乳清，只吃凝乳，估约260g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 260,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 187.5,
+      "kcal_booked": 187.5,
+      "kcal_range": [
+        160.0,
+        215.0
+      ],
+      "protein_g_estimate": 10.3,
+      "fat_g_estimate": 13.0,
+      "carbs_g_estimate": 13.5,
+      "sugar_g_estimate": 9.0,
+      "sodium_mg_estimate": 127,
+      "basis": "原料390g悦鲜活牛奶=267.5kcal(P12.9/F13.3/C26.9)。滤去乳清约1/3重量(约130g)，乳清带走大部分乳糖与乳清蛋白、脂肪与酪蛋白留在凝乳：按剩余约260g计≈187.5kcal(P10.3/F13.0/C13.5)。滤后浓度约72kcal/100g。",
+      "uncertainty": "凝乳实际重量未称（疑在240–300g）；滤出量不同会使热量在160–215之间。"
     }
   ],
   "exercise_entries": [],
@@ -185,32 +206,33 @@
   },
   "corrections": [],
   "notes": [
-    "2026-12-06 口径确认：自制酸奶＝悦鲜活纯牛奶发酵、不加奶粉，统一按牛奶68.6kcal/100g计（此前按含奶粉112.3/100g高估170kcal/390g）。"
+    "2026-12-06 口径确认：自制酸奶＝悦鲜活纯牛奶发酵、不加奶粉，统一按牛奶68.6kcal/100g计（此前按含奶粉112.3/100g高估170kcal/390g）。",
+    "2026-12-06 晚饭自制酸奶：用户确认无异味/霉点/黏丝（外观为乳清析出，黄绿色来自核黄素B2），倒掉乳清只吃凝乳；重量待用户称重后校准。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1895.5900000000001,
-    "intake_kcal_booked": 1895.5900000000001,
-    "protein_g_estimate": 91.47,
-    "fat_g_estimate": 87.16000000000001,
-    "carbs_g_estimate": 185.61999999999998,
-    "intake_kcal_estimate": 1895.5900000000001,
+    "intake_kcal_base_estimate": 2083.09,
+    "intake_kcal_booked": 2083.09,
+    "protein_g_estimate": 101.77,
+    "fat_g_estimate": 100.16000000000001,
+    "carbs_g_estimate": 199.11999999999998,
+    "intake_kcal_estimate": 2083.09,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 91.47,
-      "fat_g": 87.16000000000001,
-      "carbs_g": 185.61999999999998
+      "protein_g": 101.77,
+      "fat_g": 100.16000000000001,
+      "carbs_g": 199.11999999999998
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1729.75,
-      2111.15
+      1889.75,
+      2326.15
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2188.5,
-    "estimated_deficit_kcal": 292.90999999999985,
+    "estimated_deficit_kcal": 105.40999999999985,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -219,10 +241,11 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 6,
+    "consumed_entries": 7,
     "protein_by_meal_g": {
       "afternoon_snack": 2.6,
       "breakfast": 20.47,
+      "dinner": 10.3,
       "lunch": 68.4
     },
     "warnings": [
@@ -243,8 +266,8 @@
     "fiber_g_known_sum": 5.0,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 1844.6,
-    "sodium_mg_entries_with_data": 6,
+    "sodium_mg_known_sum": 1971.6,
+    "sodium_mg_entries_with_data": 7,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
