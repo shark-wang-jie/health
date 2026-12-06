@@ -195,6 +195,50 @@
       "sodium_mg_estimate": 127,
       "basis": "原料390g悦鲜活牛奶=267.5kcal(P12.9/F13.3/C26.9)。滤去乳清约1/3重量(约130g)，乳清带走大部分乳糖与乳清蛋白、脂肪与酪蛋白留在凝乳：按剩余约260g计≈187.5kcal(P10.3/F13.0/C13.5)。滤后浓度约72kcal/100g。",
       "uncertainty": "凝乳实际重量未称（疑在240–300g）；滤出量不同会使热量在160–215之间。"
+    },
+    {
+      "id": "postworkout_chicken_sausage_1_dec6",
+      "meal": "postworkout",
+      "description": "练后鸡肉红肠1根100g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 149.1,
+      "kcal_booked": 149.1,
+      "kcal_range": [
+        149.1,
+        149.1
+      ],
+      "protein_g_estimate": 29.5,
+      "fat_g_estimate": 1.8,
+      "saturated_fat_g_estimate": 0.9,
+      "carbs_g_estimate": 3.3,
+      "sugar_g_estimate": 0.7,
+      "sodium_mg_estimate": 460,
+      "basis": "标签624kJ/P29.5/F1.8/饱和0.9/C3.3/糖0.7/Na460 per100g，整根100g=149.1kcal。",
+      "uncertainty": "标签值。"
+    },
+    {
+      "id": "postworkout_duck_leg_1_dec6",
+      "meal": "postworkout",
+      "description": "鲨鱼菲特去皮鸭腿（香辣味）1个110g包装",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 110,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 220.3,
+      "kcal_booked": 220.3,
+      "kcal_range": [
+        200.0,
+        240.0
+      ],
+      "protein_g_estimate": 34.2,
+      "fat_g_estimate": 7.9,
+      "saturated_fat_g_estimate": 2.4,
+      "carbs_g_estimate": 2.8,
+      "sugar_g_estimate": 0.0,
+      "sodium_mg_estimate": 420,
+      "basis": "标签838kJ(200.3kcal)/P31.1/F7.2/饱和2.2/C2.5/Na382 per100g可食部；净含量110g，按1.1倍计220.3kcal（可食部分与净含量差按标签说明计）。",
+      "uncertainty": "标签按100g可食部标注，110g净含量是否含包装液未核实，区间200–240。"
     }
   ],
   "exercise_entries": [
@@ -235,29 +279,29 @@
     "2026-12-06 用户声明：12-07、12-08 两天休息（本次为练四休二），并说明「今天练前身心都在抗拒」。训练记录仍按当日实测入账；后续两日按 confirmed_rest 处理，不安排训练。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2083.09,
-    "intake_kcal_booked": 2083.09,
-    "protein_g_estimate": 101.77,
-    "fat_g_estimate": 100.16000000000001,
-    "carbs_g_estimate": 199.11999999999998,
-    "intake_kcal_estimate": 2083.09,
+    "intake_kcal_base_estimate": 2452.4900000000002,
+    "intake_kcal_booked": 2452.4900000000002,
+    "protein_g_estimate": 165.46999999999997,
+    "fat_g_estimate": 109.86000000000001,
+    "carbs_g_estimate": 205.22,
+    "intake_kcal_estimate": 2452.4900000000002,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 101.77,
-      "fat_g": 100.16000000000001,
-      "carbs_g": 199.11999999999998
+      "protein_g": 165.46999999999997,
+      "fat_g": 109.86000000000001,
+      "carbs_g": 205.22
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 112.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1889.75,
-      2326.15
+      2238.85,
+      2715.25
     ],
     "exercise_active_kcal": 450.0,
     "exercise_adjusted_kcal": 337.5,
     "tdee_kcal_estimate": 2526.0,
-    "estimated_deficit_kcal": 442.90999999999985,
+    "estimated_deficit_kcal": 73.50999999999976,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -266,12 +310,13 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 7,
+    "consumed_entries": 9,
     "protein_by_meal_g": {
       "afternoon_snack": 2.6,
       "breakfast": 20.47,
       "dinner": 10.3,
-      "lunch": 68.4
+      "lunch": 68.4,
+      "postworkout": 63.7
     },
     "warnings": [
       "饮食完整性未确认：合计仅含已记录摄入",
@@ -290,8 +335,8 @@
     "fiber_g_known_sum": 5.0,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 1971.6,
-    "sodium_mg_entries_with_data": 7,
+    "sodium_mg_known_sum": 2851.6,
+    "sodium_mg_entries_with_data": 9,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
