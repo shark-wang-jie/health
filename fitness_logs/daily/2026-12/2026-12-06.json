@@ -115,22 +115,22 @@
     {
       "id": "lunch_beef_fried_rice_dec6",
       "meal": "lunch",
-      "description": "午饭拆骨牛肉炒饭（熟牛肉半斤250g，肥瘦带筋；炒饭含米饭约300g、油约25g）",
+      "description": "午饭拆骨牛肉炒饭（俯拍确认：熟牛肉约200g、米饭约320g、圆白菜丝与葱花，油约22g）",
       "source_kind": "photo_estimate",
       "quantity_g": null,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 1310.0,
-      "kcal_booked": 1310.0,
+      "kcal_base_estimate": 1219.4,
+      "kcal_booked": 1219.4,
       "kcal_range": [
-        1150.0,
-        1550.0
+        1080.0,
+        1400.0
       ],
-      "protein_g_estimate": 74.5,
-      "fat_g_estimate": 75.0,
-      "carbs_g_estimate": 95.0,
-      "sodium_mg_estimate": 1500,
-      "basis": "牛肉：用户报熟重半斤250g、肥瘦带筋，按熟牛肉280kcal/100g（P25/F20）计700kcal；炒饭：米饭约300g(348kcal)+食用油约25g(225kcal)+葱蛋调味约40=610kcal。合计1310。",
-      "uncertainty": "照片显示牛肉层不厚，实际熟重可能180–220g（-80~-160kcal）；炒饭用油20–35g差异±110；米饭量按常见外卖碗估。区间1150–1550。"
+      "protein_g_estimate": 68.4,
+      "fat_g_estimate": 67.4,
+      "carbs_g_estimate": 92.0,
+      "sodium_mg_estimate": 1400,
+      "basis": "俯拍照确认：牛肉铺满但厚度有限，按熟重约200g×2.8kcal/g=560；米饭约320g=372；圆白菜丝/葱/胡萝卜约60g=20；用油约22g=198；调味约9。合计1219。protein=牛肉50+米饭8+蔬菜2+蛋/调味8≈68。",
+      "uncertainty": "熟牛肉实际200–250g（±80）；用油18–30g（±70）。区间1080–1400。"
     }
   ],
   "exercise_entries": [],
@@ -145,29 +145,29 @@
     "2026-12-06 口径确认：自制酸奶＝悦鲜活纯牛奶发酵、不加奶粉，统一按牛奶68.6kcal/100g计（此前按含奶粉112.3/100g高估170kcal/390g）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1817.89,
-    "intake_kcal_booked": 1817.89,
-    "protein_g_estimate": 94.97,
-    "fat_g_estimate": 89.16,
-    "carbs_g_estimate": 161.01999999999998,
-    "intake_kcal_estimate": 1817.89,
+    "intake_kcal_base_estimate": 1727.2900000000002,
+    "intake_kcal_booked": 1727.2900000000002,
+    "protein_g_estimate": 88.87,
+    "fat_g_estimate": 81.56,
+    "carbs_g_estimate": 158.01999999999998,
+    "intake_kcal_estimate": 1727.2900000000002,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 94.97,
-      "fat_g": 89.16,
-      "carbs_g": 161.01999999999998
+      "protein_g": 88.87,
+      "fat_g": 81.56,
+      "carbs_g": 158.01999999999998
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1647.75,
-      2071.15
+      1577.75,
+      1921.15
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2188.5,
-    "estimated_deficit_kcal": 370.6099999999999,
+    "estimated_deficit_kcal": 461.2099999999998,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -179,7 +179,7 @@
     "consumed_entries": 4,
     "protein_by_meal_g": {
       "breakfast": 20.47,
-      "lunch": 74.5
+      "lunch": 68.4
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -199,7 +199,7 @@
     "fiber_g_known_sum": 5.0,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 1685.6,
+    "sodium_mg_known_sum": 1585.6,
     "sodium_mg_entries_with_data": 4,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
