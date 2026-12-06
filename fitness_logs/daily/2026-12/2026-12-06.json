@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-06",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-06 19:31 用户「封账」。饮食全程自报：早餐酵母蛋白吐司1包+自制酸奶（390g牛奶，未加奶粉，按68.6kcal/100g）+柚C美式300mL；午饭拆骨牛肉炒饭（俯拍照估：熟牛肉约200g、米饭320g、油22g）；下午耙耙柑1个+生椰拿铁300mL；晚饭自制酸奶滤去乳清后的凝乳（估260g，重量未称）；练后鸡肉红肠1根100g+去皮鸭腿110g（均有标签）。训练：18:22–19:15 传统力量52:59（动态450、均心率126）。缺口73.5为小幅正缺口，属维持偏减；蛋白165.5为12月首个>160日，脂肪1.27g/kg为12月最低之一。不确定项：晚饭凝乳重量未称（±30g）、炒饭熟牛肉200–250g、鸭腿110g净含量与可食部口径。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -291,7 +291,7 @@
       "fat_g": 109.86000000000001,
       "carbs_g": 205.22
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": 73.50999999999976,
     "training_discount_kcal": 112.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -302,14 +302,14 @@
     "exercise_adjusted_kcal": 337.5,
     "tdee_kcal_estimate": 2526.0,
     "estimated_deficit_kcal": 73.50999999999976,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": 73.50999999999976,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
       2000.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
+    "energy_estimate_provisional": false,
     "consumed_entries": 9,
     "protein_by_meal_g": {
       "afternoon_snack": 2.6,
@@ -318,10 +318,7 @@
       "lunch": 68.4,
       "postworkout": 63.7
     },
-    "warnings": [
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
@@ -341,5 +338,6 @@
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
