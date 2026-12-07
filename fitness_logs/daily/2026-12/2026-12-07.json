@@ -172,6 +172,28 @@
       "sodium_mg_estimate": 630,
       "basis": "标签1978kJ(472.8kcal)/P8.1/F17.9/C69.3/Na210 per100g；用户报10个×约30g=300g，合计1418.4kcal。",
       "uncertainty": "单个30g为用户估重；若实际25–32g，总量1100–1510kcal。"
+    },
+    {
+      "id": "evening_chicken_sausage_1_dec7",
+      "meal": "evening_snack",
+      "description": "最后吃了鸡肉红肠1根100g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 149.1,
+      "kcal_booked": 149.1,
+      "kcal_range": [
+        149.1,
+        149.1
+      ],
+      "protein_g_estimate": 29.5,
+      "fat_g_estimate": 1.8,
+      "saturated_fat_g_estimate": 0.9,
+      "carbs_g_estimate": 3.3,
+      "sugar_g_estimate": 0.7,
+      "sodium_mg_estimate": 460,
+      "basis": "标签624kJ/P29.5/F1.8/C3.3/Na460 per100g，整根100g=149.1kcal。",
+      "uncertainty": "标签值。"
     }
   ],
   "exercise_entries": [],
@@ -187,29 +209,29 @@
     "2026-12-07 为计划休息日（12-06 声明的练四休二第 1 天）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2990.75,
-    "intake_kcal_booked": 2990.75,
-    "protein_g_estimate": 137.38,
-    "fat_g_estimate": 108.24000000000001,
-    "carbs_g_estimate": 358.48,
-    "intake_kcal_estimate": 2990.75,
+    "intake_kcal_base_estimate": 3139.85,
+    "intake_kcal_booked": 3139.85,
+    "protein_g_estimate": 166.88,
+    "fat_g_estimate": 110.04,
+    "carbs_g_estimate": 361.78000000000003,
+    "intake_kcal_estimate": 3139.85,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 137.38,
-      "fat_g": 108.24000000000001,
-      "carbs_g": 358.48
+      "protein_g": 166.88,
+      "fat_g": 110.04,
+      "carbs_g": 361.78000000000003
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2723.35,
-      3303.35
+      2872.45,
+      3452.45
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2188.5,
-    "estimated_deficit_kcal": -802.25,
+    "estimated_deficit_kcal": -951.3499999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -218,11 +240,11 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 6,
+    "consumed_entries": 7,
     "protein_by_meal_g": {
       "afternoon_snack": 1.6,
       "breakfast": 42.98,
-      "evening_snack": 24.3,
+      "evening_snack": 53.8,
       "lunch": 68.5
     },
     "warnings": [
@@ -243,8 +265,8 @@
     "fiber_g_known_sum": 2.6,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 3001.4,
-    "sodium_mg_entries_with_data": 6,
+    "sodium_mg_known_sum": 3461.4,
+    "sodium_mg_entries_with_data": 7,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
