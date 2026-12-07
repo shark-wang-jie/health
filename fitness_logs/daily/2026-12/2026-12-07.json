@@ -91,6 +91,26 @@
       "sodium_mg_estimate": 104,
       "basis": "沿 food_catalog.json milk_260ml（德亚全脂 264kJ/100mL）。",
       "uncertainty": "包装固定。"
+    },
+    {
+      "id": "breakfast_hema_chicken_leg_2_dec7",
+      "meal": "breakfast",
+      "description": "早上盒马鸡腿2个（带骨，按可食约160g估）",
+      "source_kind": "database_estimate",
+      "quantity_g": 160,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 290.0,
+      "kcal_booked": 290.0,
+      "kcal_range": [
+        240.0,
+        350.0
+      ],
+      "protein_g_estimate": 30.4,
+      "fat_g_estimate": 17.6,
+      "carbs_g_estimate": 0.0,
+      "sodium_mg_estimate": 560,
+      "basis": "两个琵琶腿带骨约220g，可食率约72%≈160g；熟鸡腿可食部按180kcal/100g、P19/F11估：288kcal/30.4g蛋白。若为油炸/酱卤带糖，热量上浮10–20%。",
+      "uncertainty": "品种与做法未确认（卤/烤/炸差异大）；是否带皮未说明，戴皮约+40kcal/个。区间240–350。"
     }
   ],
   "exercise_entries": [],
@@ -106,29 +126,29 @@
     "2026-12-07 为计划休息日（12-06 声明的练四休二第 1 天）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 332.35,
-    "intake_kcal_booked": 332.35,
-    "protein_g_estimate": 12.58,
-    "fat_g_estimate": 9.04,
+    "intake_kcal_base_estimate": 622.35,
+    "intake_kcal_booked": 622.35,
+    "protein_g_estimate": 42.98,
+    "fat_g_estimate": 26.64,
     "carbs_g_estimate": 46.879999999999995,
-    "intake_kcal_estimate": 332.35,
+    "intake_kcal_estimate": 622.35,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 12.58,
-      "fat_g": 9.04,
+      "protein_g": 42.98,
+      "fat_g": 26.64,
       "carbs_g": 46.879999999999995
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      318.35,
-      353.35
+      558.35,
+      703.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2188.5,
-    "estimated_deficit_kcal": 1856.15,
+    "estimated_deficit_kcal": 1566.15,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -137,9 +157,9 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 3,
     "protein_by_meal_g": {
-      "breakfast": 12.58
+      "breakfast": 42.98
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -159,8 +179,8 @@
     "fiber_g_known_sum": 2.6,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 109.4,
-    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_known_sum": 669.4,
+    "sodium_mg_entries_with_data": 3,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
