@@ -111,6 +111,47 @@
       "sodium_mg_estimate": 560,
       "basis": "两个琵琶腿带骨约220g，可食率约72%≈160g；熟鸡腿可食部按180kcal/100g、P19/F11估：288kcal/30.4g蛋白。若为油炸/酱卤带糖，热量上浮10–20%。",
       "uncertainty": "品种与做法未确认（卤/烤/炸差异大）；是否带皮未说明，戴皮约+40kcal/个。区间240–350。"
+    },
+    {
+      "id": "lunch_shaxian_two_legs_dec7",
+      "meal": "lunch",
+      "description": "午饭沙县鸡腿饭（双去皮鸡腿版）",
+      "source_kind": "matched_default",
+      "quantity_g": null,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 850.0,
+      "kcal_booked": 850.0,
+      "kcal_range": [
+        730.0,
+        980.0
+      ],
+      "protein_g_estimate": 68.5,
+      "fat_g_estimate": 27.5,
+      "carbs_g_estimate": 79.7,
+      "sodium_mg_estimate": 1700,
+      "basis": "food_catalog.json shaxian_two_skinless_legs（2026-11-09 用户确认：双去皮鸡腿+卤蛋1个+熟米饭250g+少油白菜300g=850kcal，P68.5/F27.5/C79.7/C79.7）。",
+      "uncertainty": "店家份量浮动；米饭250g为默认口径。"
+    },
+    {
+      "id": "afternoon_papagan_2_dec7",
+      "meal": "afternoon_snack",
+      "description": "下午加餐耙耙柑2个（可食约240g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 240,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 100.0,
+      "kcal_booked": 100.0,
+      "kcal_range": [
+        85.0,
+        120.0
+      ],
+      "protein_g_estimate": 1.6,
+      "fat_g_estimate": 0.4,
+      "carbs_g_estimate": 24.0,
+      "sugar_g_estimate": 20.0,
+      "sodium_mg_estimate": 2,
+      "basis": "耙耙柑可食部约42kcal/100g，2个可食约240g=100kcal。",
+      "uncertainty": "未称重。"
     }
   ],
   "exercise_entries": [],
@@ -126,29 +167,29 @@
     "2026-12-07 为计划休息日（12-06 声明的练四休二第 1 天）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 622.35,
-    "intake_kcal_booked": 622.35,
-    "protein_g_estimate": 42.98,
-    "fat_g_estimate": 26.64,
-    "carbs_g_estimate": 46.879999999999995,
-    "intake_kcal_estimate": 622.35,
+    "intake_kcal_base_estimate": 1572.35,
+    "intake_kcal_booked": 1572.35,
+    "protein_g_estimate": 113.07999999999998,
+    "fat_g_estimate": 54.54,
+    "carbs_g_estimate": 150.57999999999998,
+    "intake_kcal_estimate": 1572.35,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 42.98,
-      "fat_g": 26.64,
-      "carbs_g": 46.879999999999995
+      "protein_g": 113.07999999999998,
+      "fat_g": 54.54,
+      "carbs_g": 150.57999999999998
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      558.35,
-      703.35
+      1373.35,
+      1803.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2188.5,
-    "estimated_deficit_kcal": 1566.15,
+    "estimated_deficit_kcal": 616.1500000000001,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -157,9 +198,11 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 3,
+    "consumed_entries": 5,
     "protein_by_meal_g": {
-      "breakfast": 42.98
+      "afternoon_snack": 1.6,
+      "breakfast": 42.98,
+      "lunch": 68.5
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -179,8 +222,8 @@
     "fiber_g_known_sum": 2.6,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 669.4,
-    "sodium_mg_entries_with_data": 3,
+    "sodium_mg_known_sum": 2371.4,
+    "sodium_mg_entries_with_data": 5,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
