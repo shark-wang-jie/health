@@ -2,12 +2,12 @@
   "schema_version": 3,
   "date": "2026-12-07",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
-  "training_status": "unknown",
-  "training_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-07 18:39 用户「全吃 今天封账」。全天自报：早餐生重200g烤土豆+牛奶260mL+盒马鸡腿2个；午饭沙县双腿；下午耙耙柑2个；晚上迪拜软曲奇10个（约300g，标签1978kJ/100g）；收尾鸡肉红肠1根；夜里德克士6件套全吃。训练：计划休息日（练四休二第1天），confirmed_rest。体重：当日未称重（morning_weight_kg=null）。全天摄入5119.9、蛋白296.9、脂肪230.0、碳水461.8，账面盈余2931.4。备注（不评价、不触发补偿）：当日为12月第二个5000+日；曲奇与炸鸡两笔合计3398kcal、碳水约308g，是当日盈余主因；用户自述「最近压制的太过了」，此前12-03 亦出现5307日。次日按1800/蛋白170执行，不加练、不还债。",
+  "food_coverage": "confirmed_complete",
+  "training_status": "confirmed_rest",
+  "training_coverage": "confirmed_complete",
   "missing_sections": [],
   "non_energy_pending_notes": [],
   "trend_context": [],
@@ -194,6 +194,26 @@
       "sodium_mg_estimate": 460,
       "basis": "标签624kJ/P29.5/F1.8/C3.3/Na460 per100g，整根100g=149.1kcal。",
       "uncertainty": "标签值。"
+    },
+    {
+      "id": "night_dicos_6pcs_dec7",
+      "meal": "night_snack",
+      "description": "夜里德克士当红炸子鸡6件套（手枪腿2+脆皮鸡腿2+四方腿2，全吃）",
+      "source_kind": "database_estimate",
+      "quantity_g": 600,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 1980.0,
+      "kcal_booked": 1980.0,
+      "kcal_range": [
+        1700.0,
+        2300.0
+      ],
+      "protein_g_estimate": 130.0,
+      "fat_g_estimate": 120.0,
+      "carbs_g_estimate": 100.0,
+      "sodium_mg_estimate": 3200,
+      "basis": "德克士同类单品推估：手枪腿约420kcal/个、脆皮鸡腿约240/个、四方腿约330/个；2×420+2×240+2×330=1980。蛋白按带皮炸鸡约21g/100g可食（约600g带骨=可食420g）≈130g。",
+      "uncertainty": "德克士未公开单品营养成分表；裹粉厚度与油量为主要变量。区间1700–2300。"
     }
   ],
   "exercise_entries": [],
@@ -209,49 +229,46 @@
     "2026-12-07 为计划休息日（12-06 声明的练四休二第 1 天）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 3139.85,
-    "intake_kcal_booked": 3139.85,
-    "protein_g_estimate": 166.88,
-    "fat_g_estimate": 110.04,
-    "carbs_g_estimate": 361.78000000000003,
-    "intake_kcal_estimate": 3139.85,
+    "intake_kcal_base_estimate": 5119.85,
+    "intake_kcal_booked": 5119.85,
+    "protein_g_estimate": 296.88,
+    "fat_g_estimate": 230.04000000000002,
+    "carbs_g_estimate": 461.78000000000003,
+    "intake_kcal_estimate": 5119.85,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 166.88,
-      "fat_g": 110.04,
-      "carbs_g": 361.78000000000003
+      "protein_g": 296.88,
+      "fat_g": 230.04000000000002,
+      "carbs_g": 461.78000000000003
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": -2931.3500000000004,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2872.45,
-      3452.45
+      4572.45,
+      5752.45
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2188.5,
-    "estimated_deficit_kcal": -951.3499999999999,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "estimated_deficit_kcal": -2931.3500000000004,
+    "completed_day_estimated_deficit_kcal": -2931.3500000000004,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1800.0,
       1800.0
     ],
-    "target_is_provisional": true,
-    "energy_estimate_provisional": true,
-    "consumed_entries": 7,
+    "target_is_provisional": false,
+    "energy_estimate_provisional": false,
+    "consumed_entries": 8,
     "protein_by_meal_g": {
       "afternoon_snack": 1.6,
       "breakfast": 42.98,
       "evening_snack": 53.8,
-      "lunch": 68.5
+      "lunch": 68.5,
+      "night_snack": 130.0
     },
-    "warnings": [
-      "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
@@ -265,12 +282,13 @@
     "fiber_g_known_sum": 2.6,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 3461.4,
-    "sodium_mg_entries_with_data": 7,
+    "sodium_mg_known_sum": 6661.4,
+    "sodium_mg_entries_with_data": 8,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
   },
-  "weight_basis": "2026-12-07 未称重；morning_weight_kg 置 null。能量模型沿用建档时未称重的兜底 BMR 1823.75kcal（约等价 87.05kg），非当日实测，不写入趋势校准。"
+  "weight_basis": "2026-12-07 未称重；morning_weight_kg 置 null。能量模型沿用建档时未称重的兜底 BMR 1823.75kcal（约等价 87.05kg），非当日实测，不写入趋势校准。",
+  "energy_estimate_provisional": false
 }
