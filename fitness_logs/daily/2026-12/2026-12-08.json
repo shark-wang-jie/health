@@ -130,6 +130,67 @@
       "sodium_mg_estimate": 920,
       "basis": "标签624kJ/P29.5/F1.8/C3.3/Na460 per100g，2根200g=298.2kcal。",
       "uncertainty": "标签值。"
+    },
+    {
+      "id": "dinner_wesley_double_beef_burger_dec8",
+      "meal": "dinner",
+      "description": "晚饭卫斯理汉堡 双层牛肉堡（布里面包+双牛肉饼+双层芝士+生菜番茄）",
+      "source_kind": "photo_estimate",
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 780.0,
+      "kcal_booked": 780.0,
+      "kcal_range": [
+        680.0,
+        880.0
+      ],
+      "protein_g_estimate": 45.0,
+      "fat_g_estimate": 45.0,
+      "carbs_g_estimate": 55.0,
+      "sodium_mg_estimate": 1300,
+      "basis": "按照片：双牛肉饼（约110g生重）、双层芝士、布里面包、蔬菜。牛肉饼约2×200=400、芝士2片160、面包280(黄油烤)、蔬菜与酱约40 → 780。蛋白=牛肉40+芝士5=45。",
+      "uncertainty": "店名与规格未核（卫斯理汉堡未公开营养成分表）；面包是否黄油煎制影响±60。区间680–880。"
+    },
+    {
+      "id": "dinner_wesley_potato_wedges_dec8",
+      "meal": "dinner",
+      "description": "晚饭粗薯角数块（约8–10块、150g）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 150,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 400.0,
+      "kcal_booked": 400.0,
+      "kcal_range": [
+        330.0,
+        470.0
+      ],
+      "protein_g_estimate": 5.0,
+      "fat_g_estimate": 18.0,
+      "carbs_g_estimate": 50.0,
+      "sodium_mg_estimate": 450,
+      "basis": "粗切带皮薯角油炸：约265kcal/100g（P3.3/F12/C33）×150g=400kcal。",
+      "uncertainty": "块数与油量未称；区间330–470。"
+    },
+    {
+      "id": "bedtime_chicken_sausage_1_dec8",
+      "meal": "night_snack",
+      "description": "睡前加餐鸡肉红肠1根100g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 149.1,
+      "kcal_booked": 149.1,
+      "kcal_range": [
+        149.1,
+        149.1
+      ],
+      "protein_g_estimate": 29.5,
+      "fat_g_estimate": 1.8,
+      "saturated_fat_g_estimate": 0.9,
+      "carbs_g_estimate": 3.3,
+      "sugar_g_estimate": 0.7,
+      "sodium_mg_estimate": 460,
+      "basis": "标签624kJ/P29.5/F1.8/C3.3/Na460 per100g。",
+      "uncertainty": "标签值。"
     }
   ],
   "exercise_entries": [],
@@ -145,29 +206,29 @@
     "2026-12-08 为计划休息日（练四休二第 2 天），用户明确「也不训练」。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1458.6,
-    "intake_kcal_booked": 1458.6,
-    "protein_g_estimate": 143.68,
-    "fat_g_estimate": 40.84,
-    "carbs_g_estimate": 119.38,
-    "intake_kcal_estimate": 1458.6,
+    "intake_kcal_base_estimate": 2787.7,
+    "intake_kcal_booked": 2787.7,
+    "protein_g_estimate": 223.18,
+    "fat_g_estimate": 105.64,
+    "carbs_g_estimate": 227.68,
+    "intake_kcal_estimate": 2787.7,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 143.68,
-      "fat_g": 40.84,
-      "carbs_g": 119.38
+      "protein_g": 223.18,
+      "fat_g": 105.64,
+      "carbs_g": 227.68
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1326.55,
-      1601.55
+      2485.65,
+      3100.65
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2188.5,
-    "estimated_deficit_kcal": 729.9000000000001,
+    "estimated_deficit_kcal": -599.1999999999998,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -176,11 +237,12 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 4,
+    "consumed_entries": 7,
     "protein_by_meal_g": {
       "breakfast": 8.58,
-      "dinner": 66.6,
-      "lunch": 68.5
+      "dinner": 116.6,
+      "lunch": 68.5,
+      "night_snack": 29.5
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -200,8 +262,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2870.0,
-    "sodium_mg_entries_with_data": 4,
+    "sodium_mg_known_sum": 5080.0,
+    "sodium_mg_entries_with_data": 7,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
