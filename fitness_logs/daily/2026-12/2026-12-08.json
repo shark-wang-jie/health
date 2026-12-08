@@ -1,0 +1,211 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "record_status": "open",
+  "food_log_closed": false,
+  "closure_basis": null,
+  "food_coverage": "unknown",
+  "training_status": "unknown",
+  "training_coverage": "unknown",
+  "missing_sections": [],
+  "non_energy_pending_notes": [],
+  "trend_context": [],
+  "weight_measurement_note": null,
+  "plan_version": "2026-09-08-v3.2",
+  "morning_weight_kg": null,
+  "profile_snapshot": {
+    "sex": "男性",
+    "age": 27,
+    "height_cm": 173,
+    "bmr_weight_kg": 87.25,
+    "bmr_weight_date": "2026-12-06",
+    "bmr_kcal": 1823.75
+  },
+  "energy_method": {
+    "algorithm": "tdee_v1",
+    "activity_factor": 1.2,
+    "training_factor": 0.75
+  },
+  "food_estimation_policy": "photo_margin_v1",
+  "targets": {
+    "rest_day_intake_kcal_range": [
+      1800,
+      1800
+    ],
+    "training_day_intake_kcal_range": [
+      1900,
+      2000
+    ],
+    "protein_target_g": 170,
+    "protein_practical_g_range": [
+      140,
+      180
+    ],
+    "carbohydrate_reference_g_range": [
+      150,
+      180
+    ],
+    "deficit_min_kcal": 400,
+    "deficit_max_kcal": 600
+  },
+  "intake_entries": [
+    {
+      "id": "breakfast_milk_260_dec8",
+      "meal": "breakfast",
+      "description": "早餐牛奶260mL",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 260,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 178.35,
+      "kcal_booked": 178.35,
+      "kcal_range": [
+        178.35,
+        178.35
+      ],
+      "protein_g_estimate": 8.58,
+      "fat_g_estimate": 8.84,
+      "carbs_g_estimate": 12.48,
+      "sodium_mg_estimate": 104,
+      "basis": "沿 milk_260ml 口径（德亚全脂 264kJ/100mL）。",
+      "uncertainty": "包装固定。"
+    },
+    {
+      "id": "lunch_shaxian_two_legs_dec8",
+      "meal": "lunch",
+      "description": "午饭沙县鸡腿饭（双去皮鸡腿版）",
+      "source_kind": "matched_default",
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 850.0,
+      "kcal_booked": 850.0,
+      "kcal_range": [
+        730.0,
+        980.0
+      ],
+      "protein_g_estimate": 68.5,
+      "fat_g_estimate": 27.5,
+      "carbs_g_estimate": 79.7,
+      "sodium_mg_estimate": 1700,
+      "basis": "food_catalog.json shaxian_two_skinless_legs（双去皮鸡腿+卤蛋1个+熟米饭250g+少油白菜300g=850kcal）。",
+      "uncertainty": "店家份量浮动。"
+    },
+    {
+      "id": "dinner_toast_1_dec8",
+      "meal": "dinner",
+      "description": "晚饭酵母蛋白吐司1包（按50g/包）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 50,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 132.05,
+      "kcal_booked": 132.05,
+      "kcal_range": [
+        120.0,
+        145.0
+      ],
+      "protein_g_estimate": 7.6,
+      "fat_g_estimate": 0.9,
+      "carbs_g_estimate": 20.6,
+      "sodium_mg_estimate": 146,
+      "basis": "标签1105kJ(264.1kcal)/P15.2/F1.8/C41.2/纤维10/Na292 per100g；按每包50g计。",
+      "uncertainty": "每包克重仍未核实（疑50–60g）。"
+    },
+    {
+      "id": "dinner_chicken_sausage_2_dec8",
+      "meal": "dinner",
+      "description": "晚饭鸡肉红肠2根200g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 200,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 298.2,
+      "kcal_booked": 298.2,
+      "kcal_range": [
+        298.2,
+        298.2
+      ],
+      "protein_g_estimate": 59.0,
+      "fat_g_estimate": 3.6,
+      "saturated_fat_g_estimate": 1.8,
+      "carbs_g_estimate": 6.6,
+      "sugar_g_estimate": 1.4,
+      "sodium_mg_estimate": 920,
+      "basis": "标签624kJ/P29.5/F1.8/C3.3/Na460 per100g，2根200g=298.2kcal。",
+      "uncertainty": "标签值。"
+    }
+  ],
+  "exercise_entries": [],
+  "recovery": {
+    "hunger": null,
+    "sleep_hours": null,
+    "training_performance": null,
+    "fatigue_or_pain": null
+  },
+  "corrections": [],
+  "notes": [
+    "2026-12-08 用户未称体重（连续第二天），morning_weight_kg=null。",
+    "2026-12-08 为计划休息日（练四休二第 2 天），用户明确「也不训练」。"
+  ],
+  "daily_summary": {
+    "intake_kcal_base_estimate": 1458.6,
+    "intake_kcal_booked": 1458.6,
+    "protein_g_estimate": 143.68,
+    "fat_g_estimate": 40.84,
+    "carbs_g_estimate": 119.38,
+    "intake_kcal_estimate": 1458.6,
+    "food_margin_kcal": 0.0,
+    "base_macro_estimates": {
+      "protein_g": 143.68,
+      "fat_g": 40.84,
+      "carbs_g": 119.38
+    },
+    "completed_day_base_intake_balance_kcal": null,
+    "training_discount_kcal": 0.0,
+    "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
+    "intake_kcal_range": [
+      1326.55,
+      1601.55
+    ],
+    "exercise_active_kcal": 0.0,
+    "exercise_adjusted_kcal": 0.0,
+    "tdee_kcal_estimate": 2188.5,
+    "estimated_deficit_kcal": 729.9000000000001,
+    "completed_day_estimated_deficit_kcal": null,
+    "energy_balance_scope": "provisional_recorded_balance",
+    "intake_target_kcal_range": [
+      1800.0,
+      1800.0
+    ],
+    "target_is_provisional": true,
+    "energy_estimate_provisional": true,
+    "consumed_entries": 4,
+    "protein_by_meal_g": {
+      "breakfast": 8.58,
+      "dinner": 66.6,
+      "lunch": 68.5
+    },
+    "warnings": [
+      "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
+      "饮食完整性未确认：合计仅含已记录摄入",
+      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
+    ],
+    "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
+    "protein_g_range": null,
+    "protein_g_entries_with_range": 0,
+    "protein_g_range_coverage_complete": false,
+    "fat_g_range": null,
+    "fat_g_entries_with_range": 0,
+    "fat_g_range_coverage_complete": false,
+    "carbs_g_range": null,
+    "carbs_g_entries_with_range": 0,
+    "carbs_g_range_coverage_complete": false,
+    "fiber_g_known_sum": null,
+    "fiber_g_entries_with_data": 0,
+    "fiber_g_coverage_complete": false,
+    "sodium_mg_known_sum": 2870.0,
+    "sodium_mg_entries_with_data": 4,
+    "sodium_mg_coverage_complete": true,
+    "fruit_vegetable_g_known_sum": null,
+    "fruit_vegetable_g_entries_with_data": 0,
+    "fruit_vegetable_g_coverage_complete": false
+  },
+  "weight_basis": "2026-12-08 未称重；morning_weight_kg 置 null。能量模型沿用未称重兜底 BMR（约等价 87.05kg），非当日实测，不进趋势校准。"
+}
