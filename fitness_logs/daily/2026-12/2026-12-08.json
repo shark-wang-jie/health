@@ -2,12 +2,12 @@
   "schema_version": 3,
   "date": "2026-12-08",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
-  "training_status": "unknown",
-  "training_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-08 18:26 用户「封账」。全天自报：早餐牛奶260mL；午饭沙县双腿；晚饭酵母蛋白吐司1包+鸡肉红肠2根；晚饭另有卫斯理汉堡双层牛肉堡+粗薯角数块；睡前鸡肉红肠1根。训练：计划休息日第2天，confirmed_rest。体重：连续第二天未称（morning_weight_kg=null）。存疑未计：图中另见一杯约500mL饮料，用户未报，未计入（若饮用需补150–400kcal）。吐司+2根红肠与汉堡+薯角按用户两次报数各自入账，若其中一项未实际食用需后续更正。全天摄入2787.7、蛋白223.2（建库以来最高）、脂肪105.6、碳水227.7，账面盈余599.2。蛋白密度8.0g/100kcal，显著高于12-07的5.8。",
+  "food_coverage": "confirmed_complete",
+  "training_status": "confirmed_rest",
+  "training_coverage": "confirmed_complete",
   "missing_sections": [],
   "non_energy_pending_notes": [],
   "trend_context": [],
@@ -218,7 +218,7 @@
       "fat_g": 105.64,
       "carbs_g": 227.68
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": -599.1999999999998,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -229,14 +229,14 @@
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2188.5,
     "estimated_deficit_kcal": -599.1999999999998,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": -599.1999999999998,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1800.0,
       1800.0
     ],
-    "target_is_provisional": true,
-    "energy_estimate_provisional": true,
+    "target_is_provisional": false,
+    "energy_estimate_provisional": false,
     "consumed_entries": 7,
     "protein_by_meal_g": {
       "breakfast": 8.58,
@@ -244,11 +244,7 @@
       "lunch": 68.5,
       "night_snack": 29.5
     },
-    "warnings": [
-      "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
@@ -269,5 +265,6 @@
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
   },
-  "weight_basis": "2026-12-08 未称重；morning_weight_kg 置 null。能量模型沿用未称重兜底 BMR（约等价 87.05kg），非当日实测，不进趋势校准。"
+  "weight_basis": "2026-12-08 未称重；morning_weight_kg 置 null。能量模型沿用未称重兜底 BMR（约等价 87.05kg），非当日实测，不进趋势校准。",
+  "energy_estimate_provisional": false
 }
