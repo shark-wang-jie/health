@@ -193,6 +193,50 @@
       "sodium_mg_estimate": 8.5,
       "basis": "用户报本批生470g→烤后熟373g（缩水比1.260、出成79.4%）。整批按生重77kcal/100g=361.9kcal，折算熟重97.0kcal/100g；实吃熟重250g≈242.6kcal。按生熟重口径：该熟重单位值仅适用本批。",
       "uncertainty": "生熟重量为用户所报；本批缩水比1.26与11-17批(1.38)、11-24批(1.12)均不同，禁止跨批套用。"
+    },
+    {
+      "id": "snack_chicken_sausage_1_dec9",
+      "meal": "night_snack",
+      "description": "加餐鸡肉红肠1根100g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 149.1,
+      "kcal_booked": 149.1,
+      "kcal_range": [
+        149.1,
+        149.1
+      ],
+      "protein_g_estimate": 29.5,
+      "fat_g_estimate": 1.8,
+      "saturated_fat_g_estimate": 0.9,
+      "carbs_g_estimate": 3.3,
+      "sugar_g_estimate": 0.7,
+      "sodium_mg_estimate": 460,
+      "basis": "标签624kJ/P29.5/F1.8/C3.3/Na460 per100g。",
+      "uncertainty": "标签值。"
+    },
+    {
+      "id": "snack_duck_leg_1_dec9",
+      "meal": "night_snack",
+      "description": "加餐鲨鱼菲特去皮鸭腿1个110g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 110,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 220.3,
+      "kcal_booked": 220.3,
+      "kcal_range": [
+        200.0,
+        240.0
+      ],
+      "protein_g_estimate": 34.2,
+      "fat_g_estimate": 7.9,
+      "saturated_fat_g_estimate": 2.4,
+      "carbs_g_estimate": 2.8,
+      "sugar_g_estimate": 0.0,
+      "sodium_mg_estimate": 420,
+      "basis": "标签838kJ(200.3kcal)/P31.1/F7.2/饱和2.2/C2.5/Na382 per100g可食部；净含量110g按1.1倍计220.3kcal。",
+      "uncertainty": "可食部与净含量口径差，区间200–240。"
     }
   ],
   "exercise_entries": [
@@ -231,29 +275,29 @@
     "2026-12-09 晨重88.45kg（较12-06 87.25 +1.20；连续两天未称后首称）。判断为高碳日（12-07 碳水461.8g、12-08 227.7g）导致的糖原+水分，非脂肪；两日合计账面盈余约3530kcal，对应脂肪上限约0.46kg，与+1.20kg不符。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2201.0099999999998,
-    "intake_kcal_booked": 2201.0099999999998,
-    "protein_g_estimate": 133.58,
-    "fat_g_estimate": 59.76,
-    "carbs_g_estimate": 276.46,
-    "intake_kcal_estimate": 2201.0099999999998,
+    "intake_kcal_base_estimate": 2570.41,
+    "intake_kcal_booked": 2570.41,
+    "protein_g_estimate": 197.28000000000003,
+    "fat_g_estimate": 69.46,
+    "carbs_g_estimate": 282.56,
+    "intake_kcal_estimate": 2570.41,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 133.58,
-      "fat_g": 59.76,
-      "carbs_g": 276.46
+      "protein_g": 197.28000000000003,
+      "fat_g": 69.46,
+      "carbs_g": 282.56
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 91.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1986.6499999999999,
-      2447.25
+      2335.75,
+      2836.35
     ],
     "exercise_active_kcal": 366.0,
     "exercise_adjusted_kcal": 274.5,
     "tdee_kcal_estimate": 2477.4,
-    "estimated_deficit_kcal": 276.3900000000003,
+    "estimated_deficit_kcal": -93.00999999999976,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -262,11 +306,12 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 7,
+    "consumed_entries": 9,
     "protein_by_meal_g": {
       "breakfast": 53.02,
       "dinner": 6.3,
       "lunch": 68.5,
+      "night_snack": 63.7,
       "preworkout": 5.76
     },
     "warnings": [
@@ -286,8 +331,8 @@
     "fiber_g_known_sum": 4.1,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2824.5,
-    "sodium_mg_entries_with_data": 7,
+    "sodium_mg_known_sum": 3704.5,
+    "sodium_mg_entries_with_data": 9,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
