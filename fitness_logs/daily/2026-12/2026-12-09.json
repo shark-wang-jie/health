@@ -132,6 +132,45 @@
       "sodium_mg_estimate": 354,
       "basis": "标签1308kJ(312.6kcal)/P7.2/F7.5/C53.4/Na295 per100g；整包200g分5个，每个40g≈125.0kcal，3个120g=375.1kcal。",
       "uncertainty": "每个40g按整包均分推算。"
+    },
+    {
+      "id": "lunch_shaxian_two_legs_dec9",
+      "meal": "lunch",
+      "description": "午饭沙县鸡腿饭（双去皮鸡腿版）",
+      "source_kind": "matched_default",
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 850.0,
+      "kcal_booked": 850.0,
+      "kcal_range": [
+        730.0,
+        980.0
+      ],
+      "protein_g_estimate": 68.5,
+      "fat_g_estimate": 27.5,
+      "carbs_g_estimate": 79.7,
+      "sodium_mg_estimate": 1700,
+      "basis": "food_catalog.json shaxian_two_skinless_legs（双去皮鸡腿+卤蛋+熟米饭250g+少油白菜300g=850kcal）。",
+      "uncertainty": "店家份量浮动。"
+    },
+    {
+      "id": "preworkout_yogurt_bun_2_dec9",
+      "meal": "preworkout",
+      "description": "练前吃早上剩下的优格绵绵包2个（约80g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 80,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 250.1,
+      "kcal_booked": 250.1,
+      "kcal_range": [
+        235.0,
+        265.0
+      ],
+      "protein_g_estimate": 5.76,
+      "fat_g_estimate": 6.0,
+      "carbs_g_estimate": 42.72,
+      "sodium_mg_estimate": 236,
+      "basis": "整包200g/5个，每个40g≈125.0kcal；2个80g=250.1kcal（标签1308kJ/100g）。",
+      "uncertainty": "每个40g按均分推算。"
     }
   ],
   "exercise_entries": [],
@@ -146,29 +185,29 @@
     "2026-12-09 晨重88.45kg（较12-06 87.25 +1.20；连续两天未称后首称）。判断为高碳日（12-07 碳水461.8g、12-08 227.7g）导致的糖原+水分，非脂肪；两日合计账面盈余约3530kcal，对应脂肪上限约0.46kg，与+1.20kg不符。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 858.35,
-    "intake_kcal_booked": 858.35,
-    "protein_g_estimate": 53.02,
-    "fat_g_estimate": 25.939999999999998,
-    "carbs_g_estimate": 99.86,
-    "intake_kcal_estimate": 858.35,
+    "intake_kcal_base_estimate": 1958.4499999999998,
+    "intake_kcal_booked": 1958.4499999999998,
+    "protein_g_estimate": 127.28000000000002,
+    "fat_g_estimate": 59.44,
+    "carbs_g_estimate": 222.28,
+    "intake_kcal_estimate": 1958.4499999999998,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 53.02,
-      "fat_g": 25.939999999999998,
-      "carbs_g": 99.86
+      "protein_g": 127.28000000000002,
+      "fat_g": 59.44,
+      "carbs_g": 222.28
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      803.35,
-      923.35
+      1768.35,
+      2168.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2202.9,
-    "estimated_deficit_kcal": 1344.5500000000002,
+    "estimated_deficit_kcal": 244.45000000000027,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -177,9 +216,11 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 4,
+    "consumed_entries": 6,
     "protein_by_meal_g": {
-      "breakfast": 53.02
+      "breakfast": 53.02,
+      "lunch": 68.5,
+      "preworkout": 5.76
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -199,8 +240,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 880.0,
-    "sodium_mg_entries_with_data": 4,
+    "sodium_mg_known_sum": 2816.0,
+    "sodium_mg_entries_with_data": 6,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
