@@ -171,6 +171,28 @@
       "sodium_mg_estimate": 236,
       "basis": "整包200g/5个，每个40g≈125.0kcal；2个80g=250.1kcal（标签1308kJ/100g）。",
       "uncertainty": "每个40g按均分推算。"
+    },
+    {
+      "id": "dinner_potato_250cooked_dec9",
+      "meal": "dinner",
+      "description": "晚饭本批烤土豆（生470g→熟373g）吃熟重250g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 250.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 242.56,
+      "kcal_booked": 242.56,
+      "kcal_range": [
+        218.3,
+        278.9
+      ],
+      "protein_g_estimate": 6.3,
+      "fat_g_estimate": 0.32,
+      "carbs_g_estimate": 54.18,
+      "fiber_g_estimate": 4.1,
+      "potassium_mg_estimate": 1260,
+      "sodium_mg_estimate": 8.5,
+      "basis": "用户报本批生470g→烤后熟373g（缩水比1.260、出成79.4%）。整批按生重77kcal/100g=361.9kcal，折算熟重97.0kcal/100g；实吃熟重250g≈242.6kcal。按生熟重口径：该熟重单位值仅适用本批。",
+      "uncertainty": "生熟重量为用户所报；本批缩水比1.26与11-17批(1.38)、11-24批(1.12)均不同，禁止跨批套用。"
     }
   ],
   "exercise_entries": [
@@ -209,29 +231,29 @@
     "2026-12-09 晨重88.45kg（较12-06 87.25 +1.20；连续两天未称后首称）。判断为高碳日（12-07 碳水461.8g、12-08 227.7g）导致的糖原+水分，非脂肪；两日合计账面盈余约3530kcal，对应脂肪上限约0.46kg，与+1.20kg不符。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1958.4499999999998,
-    "intake_kcal_booked": 1958.4499999999998,
-    "protein_g_estimate": 127.28000000000002,
-    "fat_g_estimate": 59.44,
-    "carbs_g_estimate": 222.28,
-    "intake_kcal_estimate": 1958.4499999999998,
+    "intake_kcal_base_estimate": 2201.0099999999998,
+    "intake_kcal_booked": 2201.0099999999998,
+    "protein_g_estimate": 133.58,
+    "fat_g_estimate": 59.76,
+    "carbs_g_estimate": 276.46,
+    "intake_kcal_estimate": 2201.0099999999998,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 127.28000000000002,
-      "fat_g": 59.44,
-      "carbs_g": 222.28
+      "protein_g": 133.58,
+      "fat_g": 59.76,
+      "carbs_g": 276.46
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 91.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1768.35,
-      2168.35
+      1986.6499999999999,
+      2447.25
     ],
     "exercise_active_kcal": 366.0,
     "exercise_adjusted_kcal": 274.5,
     "tdee_kcal_estimate": 2477.4,
-    "estimated_deficit_kcal": 518.9500000000003,
+    "estimated_deficit_kcal": 276.3900000000003,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -240,9 +262,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 6,
+    "consumed_entries": 7,
     "protein_by_meal_g": {
       "breakfast": 53.02,
+      "dinner": 6.3,
       "lunch": 68.5,
       "preworkout": 5.76
     },
@@ -260,11 +283,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": null,
-    "fiber_g_entries_with_data": 0,
+    "fiber_g_known_sum": 4.1,
+    "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2816.0,
-    "sodium_mg_entries_with_data": 6,
+    "sodium_mg_known_sum": 2824.5,
+    "sodium_mg_entries_with_data": 7,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
