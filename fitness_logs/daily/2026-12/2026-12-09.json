@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "record_status": "open",
+  "food_log_closed": false,
+  "closure_basis": null,
+  "food_coverage": "unknown",
+  "training_status": "unknown",
+  "training_coverage": "unknown",
+  "missing_sections": [],
+  "non_energy_pending_notes": [],
+  "trend_context": [],
+  "weight_measurement_note": null,
+  "plan_version": "2026-09-08-v3.2",
+  "morning_weight_kg": 88.45,
+  "profile_snapshot": {
+    "sex": "男性",
+    "age": 27,
+    "height_cm": 173,
+    "bmr_weight_kg": 88.45,
+    "bmr_weight_date": "2026-12-09",
+    "bmr_kcal": 1835.75
+  },
+  "energy_method": {
+    "algorithm": "tdee_v1",
+    "activity_factor": 1.2,
+    "training_factor": 0.75
+  },
+  "food_estimation_policy": "photo_margin_v1",
+  "targets": {
+    "rest_day_intake_kcal_range": [
+      1800,
+      1800
+    ],
+    "training_day_intake_kcal_range": [
+      1900,
+      2000
+    ],
+    "protein_target_g": 170,
+    "protein_practical_g_range": [
+      140,
+      180
+    ],
+    "carbohydrate_reference_g_range": [
+      150,
+      180
+    ],
+    "deficit_min_kcal": 400,
+    "deficit_max_kcal": 600
+  },
+  "intake_entries": [
+    {
+      "id": "breakfast_milk_260_dec9",
+      "meal": "breakfast",
+      "description": "早餐牛奶260mL",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 260,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 178.35,
+      "kcal_booked": 178.35,
+      "kcal_range": [
+        178.35,
+        178.35
+      ],
+      "protein_g_estimate": 8.58,
+      "fat_g_estimate": 8.84,
+      "carbs_g_estimate": 12.48,
+      "sodium_mg_estimate": 104,
+      "basis": "沿 milk_260ml 口径（德亚全脂 264kJ/100mL）。",
+      "uncertainty": "包装固定。"
+    },
+    {
+      "id": "breakfast_navel_orange_1_dec9",
+      "meal": "breakfast",
+      "description": "早餐脐橙1个（可食约180g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 180,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 84.6,
+      "kcal_booked": 84.6,
+      "kcal_range": [
+        70.0,
+        110.0
+      ],
+      "protein_g_estimate": 1.6,
+      "fat_g_estimate": 0.2,
+      "carbs_g_estimate": 20.5,
+      "sugar_g_estimate": 16.0,
+      "sodium_mg_estimate": 2,
+      "basis": "脐橙可食部47kcal/100g、中等果可食180g。",
+      "uncertainty": "未称重。"
+    }
+  ],
+  "exercise_entries": [],
+  "recovery": {
+    "hunger": null,
+    "sleep_hours": null,
+    "training_performance": null,
+    "fatigue_or_pain": null
+  },
+  "corrections": [],
+  "notes": [
+    "2026-12-09 晨重88.45kg（较12-06 87.25 +1.20；连续两天未称后首称）。判断为高碳日（12-07 碳水461.8g、12-08 227.7g）导致的糖原+水分，非脂肪；两日合计账面盈余约3530kcal，对应脂肪上限约0.46kg，与+1.20kg不符。"
+  ],
+  "daily_summary": {
+    "intake_kcal_base_estimate": 262.95,
+    "intake_kcal_booked": 262.95,
+    "protein_g_estimate": 10.18,
+    "fat_g_estimate": 9.04,
+    "carbs_g_estimate": 32.980000000000004,
+    "intake_kcal_estimate": 262.95,
+    "food_margin_kcal": 0.0,
+    "base_macro_estimates": {
+      "protein_g": 10.18,
+      "fat_g": 9.04,
+      "carbs_g": 32.980000000000004
+    },
+    "completed_day_base_intake_balance_kcal": null,
+    "training_discount_kcal": 0.0,
+    "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
+    "intake_kcal_range": [
+      248.35,
+      288.35
+    ],
+    "exercise_active_kcal": 0.0,
+    "exercise_adjusted_kcal": 0.0,
+    "tdee_kcal_estimate": 2202.9,
+    "estimated_deficit_kcal": 1939.95,
+    "completed_day_estimated_deficit_kcal": null,
+    "energy_balance_scope": "provisional_recorded_balance",
+    "intake_target_kcal_range": [
+      1800.0,
+      1800.0
+    ],
+    "target_is_provisional": true,
+    "energy_estimate_provisional": true,
+    "consumed_entries": 2,
+    "protein_by_meal_g": {
+      "breakfast": 10.18
+    },
+    "warnings": [
+      "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
+      "饮食完整性未确认：合计仅含已记录摄入",
+      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
+    ],
+    "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
+    "protein_g_range": null,
+    "protein_g_entries_with_range": 0,
+    "protein_g_range_coverage_complete": false,
+    "fat_g_range": null,
+    "fat_g_entries_with_range": 0,
+    "fat_g_range_coverage_complete": false,
+    "carbs_g_range": null,
+    "carbs_g_entries_with_range": 0,
+    "carbs_g_range_coverage_complete": false,
+    "fiber_g_known_sum": null,
+    "fiber_g_entries_with_data": 0,
+    "fiber_g_coverage_complete": false,
+    "sodium_mg_known_sum": 106.0,
+    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_coverage_complete": true,
+    "fruit_vegetable_g_known_sum": null,
+    "fruit_vegetable_g_entries_with_data": 0,
+    "fruit_vegetable_g_coverage_complete": false
+  }
+}
