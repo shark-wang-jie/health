@@ -90,6 +90,28 @@
       "sodium_mg_estimate": 2,
       "basis": "脐橙可食部47kcal/100g、中等果可食180g。",
       "uncertainty": "未称重。"
+    },
+    {
+      "id": "breakfast_duck_leg_1_dec9",
+      "meal": "breakfast",
+      "description": "早上另加鲨鱼菲特去皮鸭腿1个110g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 110,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 220.3,
+      "kcal_booked": 220.3,
+      "kcal_range": [
+        200.0,
+        240.0
+      ],
+      "protein_g_estimate": 34.2,
+      "fat_g_estimate": 7.9,
+      "saturated_fat_g_estimate": 2.4,
+      "carbs_g_estimate": 2.8,
+      "sugar_g_estimate": 0.0,
+      "sodium_mg_estimate": 420,
+      "basis": "标签838kJ(200.3kcal)/P31.1/F7.2/饱和2.2/C2.5/Na382 per100g可食部；净含量110g按1.1倍计220.3kcal。",
+      "uncertainty": "可食部与净含量口径差，区间200–240。"
     }
   ],
   "exercise_entries": [],
@@ -104,29 +126,29 @@
     "2026-12-09 晨重88.45kg（较12-06 87.25 +1.20；连续两天未称后首称）。判断为高碳日（12-07 碳水461.8g、12-08 227.7g）导致的糖原+水分，非脂肪；两日合计账面盈余约3530kcal，对应脂肪上限约0.46kg，与+1.20kg不符。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 262.95,
-    "intake_kcal_booked": 262.95,
-    "protein_g_estimate": 10.18,
-    "fat_g_estimate": 9.04,
-    "carbs_g_estimate": 32.980000000000004,
-    "intake_kcal_estimate": 262.95,
+    "intake_kcal_base_estimate": 483.25,
+    "intake_kcal_booked": 483.25,
+    "protein_g_estimate": 44.38,
+    "fat_g_estimate": 16.939999999999998,
+    "carbs_g_estimate": 35.78,
+    "intake_kcal_estimate": 483.25,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 10.18,
-      "fat_g": 9.04,
-      "carbs_g": 32.980000000000004
+      "protein_g": 44.38,
+      "fat_g": 16.939999999999998,
+      "carbs_g": 35.78
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      248.35,
-      288.35
+      448.35,
+      528.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2202.9,
-    "estimated_deficit_kcal": 1939.95,
+    "estimated_deficit_kcal": 1719.65,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -135,9 +157,9 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 3,
     "protein_by_meal_g": {
-      "breakfast": 10.18
+      "breakfast": 44.38
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -157,8 +179,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 106.0,
-    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_known_sum": 526.0,
+    "sodium_mg_entries_with_data": 3,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
