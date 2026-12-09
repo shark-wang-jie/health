@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-09",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-09 22:09 用户「封账」。饮食全程自报：早餐牛奶260mL+脐橙1个+去皮鸭腿1个+优格绵绵包3个(120g)；午饭沙县双腿；练前绵绵包2个(80g)；晚饭本批烤土豆熟重250g（生470g→熟373g，缩水比1.260）；加餐鸡肉红肠1根+去皮鸭腿1个。训练：18:22–19:24 传统力量1:01:22（动态366、均心率111）、21:11–22:04 室内单车53:48（动态586、均心率139），合计115分钟、动态952。全天摄入2570.4、蛋白197.3、脂肪69.5（0.79g/kg）、碳水282.6，账面缺口346.5。备注（不评价）：当日出现「加餐→立即加练」的时间相邻序列（21:00加餐、21:11开练），与12-01的『摄入后加练』同形；当日训练量仍在正常范围，未触发补偿性判断。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -310,7 +310,7 @@
       "fat_g": 69.46,
       "carbs_g": 282.56
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": 346.49000000000024,
     "training_discount_kcal": 238.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -321,14 +321,14 @@
     "exercise_adjusted_kcal": 714.0,
     "tdee_kcal_estimate": 2916.9,
     "estimated_deficit_kcal": 346.49000000000024,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": 346.49000000000024,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
       2000.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
+    "energy_estimate_provisional": false,
     "consumed_entries": 9,
     "protein_by_meal_g": {
       "breakfast": 53.02,
@@ -337,10 +337,7 @@
       "night_snack": 63.7,
       "preworkout": 5.76
     },
-    "warnings": [
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
@@ -360,5 +357,6 @@
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
