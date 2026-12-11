@@ -2,13 +2,15 @@
   "schema_version": 3,
   "date": "2026-12-11",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-11 22:00 用户「今天封账」。已记录：早餐生重425g烤土豆+牛奶260mL+鸡肉红肠1根；下午脐橙1个；晚上公司聚餐（仅报「吃了很多」，无明细，按占位 2500kcal/区间1800–3500 记）。训练：用户当日未报训练，training_status=unknown（不假定为休息）。体重：晨重86.85kg。因晚餐为一整段未量化摄入，全天摄入与缺口均不可作为完成日数值：completed_day_estimated_deficit_kcal 置 null，energy_estimate_provisional=true。账面暂算摄入3239.3、蛋白168.2，仅供内部参考，不得用于趋势校准或对外引用。",
+  "food_coverage": "partial",
   "training_status": "unknown",
   "training_coverage": "unknown",
-  "missing_sections": [],
+  "missing_sections": [
+    "dinner: 2026-12-11 公司聚餐，用户仅报「吃了很多」，未提供菜品、份量、是否饮酒，热量为占位估算，不可视为测量值。"
+  ],
   "non_energy_pending_notes": [],
   "trend_context": [],
   "weight_measurement_note": null,
@@ -113,6 +115,46 @@
       "sodium_mg_estimate": 460,
       "basis": "标签624kJ/P29.5/F1.8/C3.3/Na460 per100g。",
       "uncertainty": "标签值。"
+    },
+    {
+      "id": "afternoon_navel_orange_1_dec11",
+      "meal": "afternoon_snack",
+      "description": "下午脐橙1个（可食约180g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 180,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 84.6,
+      "kcal_booked": 84.6,
+      "kcal_range": [
+        70.0,
+        110.0
+      ],
+      "protein_g_estimate": 1.6,
+      "fat_g_estimate": 0.2,
+      "carbs_g_estimate": 20.5,
+      "sugar_g_estimate": 16.0,
+      "sodium_mg_estimate": 2,
+      "basis": "脐橙可食部47kcal/100g、中等果可食180g。",
+      "uncertainty": "未称重。"
+    },
+    {
+      "id": "dinner_company_gathering_dec11",
+      "meal": "dinner",
+      "description": "晚上公司聚餐（用户仅报「吃了很多」，无菜品与份量）",
+      "source_kind": "photo_estimate",
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 2500.0,
+      "kcal_booked": 2500.0,
+      "kcal_range": [
+        1800.0,
+        3500.0
+      ],
+      "protein_g_estimate": 120.0,
+      "fat_g_estimate": 140.0,
+      "carbs_g_estimate": 150.0,
+      "sodium_mg_estimate": 4000,
+      "basis": "占位估算，非测量：按中式聚餐常见结构（含酒水、油炸/红烧菜、主食）取中位 2500kcal。用户未提供菜品、份量与是否饮酒，故不给单菜拆分。",
+      "uncertainty": "极高。区间 1800–3500；若饮酒或含大量油炸，可超 3500。"
     }
   ],
   "exercise_entries": [],
@@ -127,29 +169,29 @@
     "2026-12-11 晨重86.85kg（较12-10 88.20 −1.35）。为12-07高碳日后首次回到87以下；判断主要为糖原与钠水排出（12-10 摄入1750.8/碳水148.7、脂肪48.2、缺口746.1）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 654.7,
-    "intake_kcal_booked": 654.7,
-    "protein_g_estimate": 46.58,
-    "fat_g_estimate": 11.06,
-    "carbs_g_estimate": 88.88,
-    "intake_kcal_estimate": 654.7,
+    "intake_kcal_base_estimate": 3239.3,
+    "intake_kcal_booked": 3239.3,
+    "protein_g_estimate": 168.18,
+    "fat_g_estimate": 151.26,
+    "carbs_g_estimate": 259.38,
+    "intake_kcal_estimate": 3239.3,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 46.58,
-      "fat_g": 11.06,
-      "carbs_g": 88.88
+      "protein_g": 168.18,
+      "fat_g": 151.26,
+      "carbs_g": 259.38
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      621.95,
-      703.75
+      2491.95,
+      4313.75
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2183.7,
-    "estimated_deficit_kcal": 1528.9999999999998,
+    "estimated_deficit_kcal": -1055.6000000000004,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -158,14 +200,16 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 3,
+    "consumed_entries": 5,
     "protein_by_meal_g": {
-      "breakfast": 46.58
+      "afternoon_snack": 1.6,
+      "breakfast": 46.58,
+      "dinner": 120.0
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
       "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
+      "存在影响能量解释或完整性的待确认项"
     ],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
@@ -180,11 +224,12 @@
     "fiber_g_known_sum": 5.52,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 575.5,
-    "sodium_mg_entries_with_data": 3,
+    "sodium_mg_known_sum": 4577.5,
+    "sodium_mg_entries_with_data": 5,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": true
 }
