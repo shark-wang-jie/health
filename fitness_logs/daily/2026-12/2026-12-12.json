@@ -74,23 +74,88 @@
     {
       "id": "breakfast_yogurt_toast_2_dec12",
       "meal": "breakfast",
-      "description": "早餐酵母蛋白吐司2包（按每包50g=100g）",
+      "description": "早餐藜麦蛋白全麦吐司（最新款酵母蛋白吐司）2包，按每包50g=100g",
       "source_kind": "label_known_quantity",
       "quantity_g": 100,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 264.1,
-      "kcal_booked": 264.1,
+      "kcal_base_estimate": 219.6,
+      "kcal_booked": 219.6,
       "kcal_range": [
-        250.0,
-        280.0
+        205.0,
+        235.0
       ],
-      "protein_g_estimate": 15.2,
-      "fat_g_estimate": 1.8,
-      "carbs_g_estimate": 41.2,
-      "fiber_g_estimate": 10.0,
-      "sodium_mg_estimate": 292,
-      "basis": "标签1105kJ(264.1kcal)/P15.2/F1.8/C41.2/纤维10/Na292 per100g；「一包」克重仍未核实，按50g/包计。",
-      "uncertainty": "每包克重未确认（历史多次按50g推）。"
+      "protein_g_estimate": 17.4,
+      "fat_g_estimate": 2.7,
+      "fiber_g_estimate": 7.0,
+      "sodium_mg_estimate": 167,
+      "basis": "2026-12-12 用户提供最新款标签：919kJ(219.6kcal)/P17.4/F2.7(饱和1.5)/C27.5/糖5.9/纤维7.0/Na167 per100g；替换旧款 1105kJ/P15.2 口径。",
+      "uncertainty": "每包克重仍按50g推（未核实）。",
+      "carbohydrate_g_estimate": 27.5,
+      "carbs_g_estimate": 27.5
+    },
+    {
+      "id": "lunch_peanut_noodle_dec12",
+      "meal": "lunch",
+      "description": "孔记面馆青椒肉丝拌面（花生酱/芝麻酱底料，碗底剩料未全部食用）",
+      "source_kind": "photo_estimate",
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 760.0,
+      "kcal_booked": 760.0,
+      "kcal_range": [
+        680.0,
+        900.0
+      ],
+      "protein_g_estimate": 25.0,
+      "fat_g_estimate": 32.0,
+      "carbs_g_estimate": 79.0,
+      "sodium_mg_estimate": 1800,
+      "basis": "面条熟约300g=350、猪肉丝约80g=200、底料（花生酱/芝麻酱/香油）约195但碗底剩六七成→实吞约90、青红椒蔬菜约35；合计约760kcal。",
+      "uncertainty": "底料残留比例为用户口述，区间680–900。"
+    },
+    {
+      "id": "dinner_toast_2_dec12",
+      "meal": "dinner",
+      "description": "晚饭藜麦蛋白全麦吐司2包（约100g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 219.6,
+      "kcal_booked": 219.6,
+      "kcal_range": [
+        205.0,
+        235.0
+      ],
+      "protein_g_estimate": 17.4,
+      "fat_g_estimate": 2.7,
+      "saturated_fat_g_estimate": 1.5,
+      "carbs_g_estimate": 27.5,
+      "sugar_g_estimate": 5.9,
+      "fiber_g_estimate": 7.0,
+      "sodium_mg_estimate": 167,
+      "basis": "最新款标签919kJ/100g；2包按50g/包=100g。",
+      "uncertainty": "每包克重未核实。"
+    },
+    {
+      "id": "dinner_homemade_yogurt_600_dec12",
+      "meal": "dinner",
+      "description": "晚饭自制酸奶约600g（悦鲜活牛奶发酵，未加奶粉）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 600,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 411.6,
+      "kcal_booked": 411.6,
+      "kcal_range": [
+        380.0,
+        450.0
+      ],
+      "protein_g_estimate": 19.8,
+      "fat_g_estimate": 24.0,
+      "saturated_fat_g_estimate": 15.0,
+      "carbs_g_estimate": 28.8,
+      "sugar_g_estimate": 28.8,
+      "sodium_mg_estimate": 240,
+      "basis": "按用户2026-12-06确认的口径：自制酸奶未加奶粉时按牛奶计 68.6kcal/100g（P3.3/F4.0/C4.8）。",
+      "uncertainty": "600g为自报；若滤去乳清则热量与乳糖均下降。"
     }
   ],
   "exercise_entries": [],
@@ -102,32 +167,33 @@
   },
   "corrections": [],
   "notes": [
-    "2026-12-12 晨重87.80kg（较12-11 86.85 +0.95）。12-11 晚公司聚餐（未量化，占位2500kcal、钠约4000mg）后回升，判断主要为钠水与糖原，非脂肪。"
+    "2026-12-12 晨重87.80kg（较12-11 86.85 +0.95）。12-11 晚公司聚餐（未量化，占位2500kcal、钠约4000mg）后回升，判断主要为钠水与糖原，非脂肪。",
+    "2026-12-12 吐司口径变更：用户确认早餐与晚餐所用为「最新款酵母蛋白吐司」（藜麦蛋白全麦吐司），标签 919kJ/P17.4/F2.7/C27.5/纤维7/Na167 per100g，替换旧款 1105kJ/P15.2/C41.2/纤维10/Na292。自本日起按新标签记账，历史条目不改（旧款每100g高估约44kcal）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 484.40000000000003,
-    "intake_kcal_booked": 484.40000000000003,
-    "protein_g_estimate": 49.400000000000006,
-    "fat_g_estimate": 9.700000000000001,
-    "carbs_g_estimate": 44.0,
-    "intake_kcal_estimate": 484.40000000000003,
+    "intake_kcal_base_estimate": 1831.1,
+    "intake_kcal_booked": 1831.1,
+    "protein_g_estimate": 113.8,
+    "fat_g_estimate": 69.30000000000001,
+    "carbs_g_estimate": 165.60000000000002,
+    "intake_kcal_estimate": 1831.1,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 49.400000000000006,
-      "fat_g": 9.700000000000001,
-      "carbs_g": 44.0
+      "protein_g": 113.8,
+      "fat_g": 69.30000000000001,
+      "carbs_g": 165.60000000000002
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      450.0,
-      520.0
+      1670.0,
+      2060.0
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2195.1,
-    "estimated_deficit_kcal": 1710.6999999999998,
+    "estimated_deficit_kcal": 364.0,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -136,9 +202,11 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 5,
     "protein_by_meal_g": {
-      "breakfast": 49.400000000000006
+      "breakfast": 51.6,
+      "dinner": 37.2,
+      "lunch": 25.0
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -155,11 +223,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": 10.0,
-    "fiber_g_entries_with_data": 1,
+    "fiber_g_known_sum": 14.0,
+    "fiber_g_entries_with_data": 2,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 712.0,
-    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_known_sum": 2794.0,
+    "sodium_mg_entries_with_data": 5,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
