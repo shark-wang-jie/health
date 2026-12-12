@@ -1,0 +1,168 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "record_status": "open",
+  "food_log_closed": false,
+  "closure_basis": null,
+  "food_coverage": "unknown",
+  "training_status": "unknown",
+  "training_coverage": "unknown",
+  "missing_sections": [],
+  "non_energy_pending_notes": [],
+  "trend_context": [],
+  "weight_measurement_note": null,
+  "plan_version": "2026-09-08-v3.2",
+  "morning_weight_kg": 87.8,
+  "profile_snapshot": {
+    "sex": "男性",
+    "age": 27,
+    "height_cm": 173,
+    "bmr_weight_kg": 87.8,
+    "bmr_weight_date": "2026-12-12",
+    "bmr_kcal": 1829.25
+  },
+  "energy_method": {
+    "algorithm": "tdee_v1",
+    "activity_factor": 1.2,
+    "training_factor": 0.75
+  },
+  "food_estimation_policy": "photo_margin_v1",
+  "targets": {
+    "rest_day_intake_kcal_range": [
+      1800,
+      1800
+    ],
+    "training_day_intake_kcal_range": [
+      1900,
+      2000
+    ],
+    "protein_target_g": 170,
+    "protein_practical_g_range": [
+      140,
+      180
+    ],
+    "carbohydrate_reference_g_range": [
+      150,
+      180
+    ],
+    "deficit_min_kcal": 400,
+    "deficit_max_kcal": 600
+  },
+  "intake_entries": [
+    {
+      "id": "breakfast_duck_leg_1_dec12",
+      "meal": "breakfast",
+      "description": "早餐鲨鱼菲特去皮鸭腿1个110g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 110,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 220.3,
+      "kcal_booked": 220.3,
+      "kcal_range": [
+        200.0,
+        240.0
+      ],
+      "protein_g_estimate": 34.2,
+      "fat_g_estimate": 7.9,
+      "saturated_fat_g_estimate": 2.4,
+      "carbs_g_estimate": 2.8,
+      "sodium_mg_estimate": 420,
+      "basis": "标签838kJ(200.3kcal)/P31.1/F7.2/C2.5/Na382 per100g；110g按1.1倍。",
+      "uncertainty": "可食部口径，区间200–240。"
+    },
+    {
+      "id": "breakfast_yogurt_toast_2_dec12",
+      "meal": "breakfast",
+      "description": "早餐酵母蛋白吐司2包（按每包50g=100g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 264.1,
+      "kcal_booked": 264.1,
+      "kcal_range": [
+        250.0,
+        280.0
+      ],
+      "protein_g_estimate": 15.2,
+      "fat_g_estimate": 1.8,
+      "carbs_g_estimate": 41.2,
+      "fiber_g_estimate": 10.0,
+      "sodium_mg_estimate": 292,
+      "basis": "标签1105kJ(264.1kcal)/P15.2/F1.8/C41.2/纤维10/Na292 per100g；「一包」克重仍未核实，按50g/包计。",
+      "uncertainty": "每包克重未确认（历史多次按50g推）。"
+    }
+  ],
+  "exercise_entries": [],
+  "recovery": {
+    "hunger": null,
+    "sleep_hours": null,
+    "training_performance": null,
+    "fatigue_or_pain": null
+  },
+  "corrections": [],
+  "notes": [
+    "2026-12-12 晨重87.80kg（较12-11 86.85 +0.95）。12-11 晚公司聚餐（未量化，占位2500kcal、钠约4000mg）后回升，判断主要为钠水与糖原，非脂肪。"
+  ],
+  "daily_summary": {
+    "intake_kcal_base_estimate": 484.40000000000003,
+    "intake_kcal_booked": 484.40000000000003,
+    "protein_g_estimate": 49.400000000000006,
+    "fat_g_estimate": 9.700000000000001,
+    "carbs_g_estimate": 44.0,
+    "intake_kcal_estimate": 484.40000000000003,
+    "food_margin_kcal": 0.0,
+    "base_macro_estimates": {
+      "protein_g": 49.400000000000006,
+      "fat_g": 9.700000000000001,
+      "carbs_g": 44.0
+    },
+    "completed_day_base_intake_balance_kcal": null,
+    "training_discount_kcal": 0.0,
+    "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
+    "intake_kcal_range": [
+      450.0,
+      520.0
+    ],
+    "exercise_active_kcal": 0.0,
+    "exercise_adjusted_kcal": 0.0,
+    "tdee_kcal_estimate": 2195.1,
+    "estimated_deficit_kcal": 1710.6999999999998,
+    "completed_day_estimated_deficit_kcal": null,
+    "energy_balance_scope": "provisional_recorded_balance",
+    "intake_target_kcal_range": [
+      1800.0,
+      1800.0
+    ],
+    "target_is_provisional": true,
+    "energy_estimate_provisional": true,
+    "consumed_entries": 2,
+    "protein_by_meal_g": {
+      "breakfast": 49.400000000000006
+    },
+    "warnings": [
+      "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
+      "饮食完整性未确认：合计仅含已记录摄入",
+      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
+    ],
+    "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
+    "protein_g_range": null,
+    "protein_g_entries_with_range": 0,
+    "protein_g_range_coverage_complete": false,
+    "fat_g_range": null,
+    "fat_g_entries_with_range": 0,
+    "fat_g_range_coverage_complete": false,
+    "carbs_g_range": null,
+    "carbs_g_entries_with_range": 0,
+    "carbs_g_range_coverage_complete": false,
+    "fiber_g_known_sum": 10.0,
+    "fiber_g_entries_with_data": 1,
+    "fiber_g_coverage_complete": false,
+    "sodium_mg_known_sum": 712.0,
+    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_coverage_complete": true,
+    "fruit_vegetable_g_known_sum": null,
+    "fruit_vegetable_g_entries_with_data": 0,
+    "fruit_vegetable_g_coverage_complete": false
+  }
+}
