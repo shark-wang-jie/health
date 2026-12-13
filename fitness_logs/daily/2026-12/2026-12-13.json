@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-13",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-13 19:14 用户「又吃了两包酵母蛋白吐司 … 封账」。饮食：早餐（自制酸奶400g+去皮鸭腿2个）、练前（藜麦吐司1包）、练后（重庆小面2包240g+调料包按80kcal+鸡肉红肠1根）、晚饭（藜麦吐司1包+去皮鸭腿1个）、饭后（藜麦吐司2包）。训练：用户口头报告下午训练约90分钟，未佩戴手表，按个人历史强度7.4kcal/min估600（区间450–720），training_coverage=partial。因此完成日缺口按中值457给出，实际区间约 285–660（取决于真实训练消耗）。口径：鸭腿按实测可食80g/袋（160.2kcal）计；吐司按新款标签919kJ/100g计；小面调料包按用户口径80kcal计。全天摄入2186.3、蛋白177.2、脂肪52.5、碳水241.0。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "partial",
   "missing_sections": [],
@@ -221,6 +221,29 @@
       "sodium_mg_estimate": 306,
       "basis": "标签838kJ(200.3kcal)/P31.1/F7.2/C2.5/Na382 per100g可食部；实测骨头30g/袋→可食80g。",
       "uncertainty": "可食率72.7%为单次实测。"
+    },
+    {
+      "id": "night_toast_2_dec13",
+      "meal": "dinner",
+      "description": "饭后追加藜麦蛋白全麦吐司2包（约100g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 219.6,
+      "kcal_booked": 219.6,
+      "kcal_range": [
+        205.0,
+        235.0
+      ],
+      "protein_g_estimate": 17.4,
+      "fat_g_estimate": 2.7,
+      "saturated_fat_g_estimate": 1.5,
+      "carbs_g_estimate": 27.5,
+      "sugar_g_estimate": 5.9,
+      "fiber_g_estimate": 7.0,
+      "sodium_mg_estimate": 167,
+      "basis": "最新款标签919kJ(219.6kcal)/100g；2包按50g/包=100g。",
+      "uncertainty": "每包克重按50g推。"
     }
   ],
   "exercise_entries": [
@@ -257,30 +280,30 @@
     "2026-12-13 小面调料包：按用户口径整份计 80kcal（区间60–180）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1966.6999999999998,
-    "intake_kcal_booked": 1966.6999999999998,
-    "protein_g_estimate": 159.8,
-    "fat_g_estimate": 49.8,
-    "carbs_g_estimate": 213.5,
-    "intake_kcal_estimate": 1966.6999999999998,
+    "intake_kcal_base_estimate": 2186.2999999999997,
+    "intake_kcal_booked": 2186.2999999999997,
+    "protein_g_estimate": 177.20000000000002,
+    "fat_g_estimate": 52.5,
+    "carbs_g_estimate": 241.0,
+    "intake_kcal_estimate": 2186.2999999999997,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 159.8,
-      "fat_g": 49.8,
-      "carbs_g": 213.5
+      "protein_g": 177.20000000000002,
+      "fat_g": 52.5,
+      "carbs_g": 241.0
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 150.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1855.1,
-      2169.1
+      2060.1,
+      2404.1
     ],
     "exercise_active_kcal": 600.0,
     "exercise_adjusted_kcal": 450.0,
     "tdee_kcal_estimate": 2643.2999999999997,
-    "estimated_deficit_kcal": 676.5999999999999,
-    "completed_day_estimated_deficit_kcal": null,
+    "estimated_deficit_kcal": 457.0,
+    "completed_day_estimated_deficit_kcal": 457.0,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
       1900.0,
@@ -288,17 +311,15 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 8,
+    "consumed_entries": 9,
     "protein_by_meal_g": {
       "breakfast": 63.0,
-      "dinner": 33.599999999999994,
+      "dinner": 51.0,
       "lunch": 54.5,
       "preworkout": 8.7
     },
     "warnings": [
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "已报告部分训练，全天训练是否报完尚未确认",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
+      "已报告部分训练，全天训练是否报完尚未确认"
     ],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
@@ -310,14 +331,15 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": 7.0,
-    "fiber_g_entries_with_data": 2,
+    "fiber_g_known_sum": 14.0,
+    "fiber_g_entries_with_data": 3,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 3133.0,
-    "sodium_mg_entries_with_data": 8,
+    "sodium_mg_known_sum": 3300.0,
+    "sodium_mg_entries_with_data": 9,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
