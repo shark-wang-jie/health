@@ -92,6 +92,48 @@
       "sodium_mg_estimate": 612,
       "basis": "标签838kJ(200.3kcal)/P31.1/F7.2/C2.5/Na382 per100g可食部；实测骨头30g/袋→可食80g，2个=160g可食。",
       "uncertainty": "可食率72.7%为单次实测。"
+    },
+    {
+      "id": "postworkout_chongqing_noodle_2_dec13",
+      "meal": "lunch",
+      "description": "练后重庆小面2包（每包120g，干重共240g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 240,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 763.0,
+      "kcal_booked": 763.0,
+      "kcal_range": [
+        740.0,
+        790.0
+      ],
+      "protein_g_estimate": 24.5,
+      "fat_g_estimate": 3.4,
+      "carbs_g_estimate": 156.0,
+      "sodium_mg_estimate": 828,
+      "basis": "标签1330kJ(317.9kcal)/P10.2/F1.4/C65.0/Na345 per100g（面体干重）；2包×120g=240g → 763kcal。",
+      "uncertainty": "标签仅覆盖面体；若使用随包调料（红油/芝麻酱/花椒油）需另加油脂，每包约+12–18g油（+110–160kcal），待用户确认。"
+    },
+    {
+      "id": "postworkout_chicken_sausage_1_dec13",
+      "meal": "lunch",
+      "description": "练后鸡肉红肠1根100g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 149.1,
+      "kcal_booked": 149.1,
+      "kcal_range": [
+        149.1,
+        149.1
+      ],
+      "protein_g_estimate": 29.5,
+      "fat_g_estimate": 1.8,
+      "saturated_fat_g_estimate": 0.9,
+      "carbs_g_estimate": 3.3,
+      "sugar_g_estimate": 0.7,
+      "sodium_mg_estimate": 460,
+      "basis": "标签624kJ/P29.5/F1.8/C3.3/Na460 per100g。",
+      "uncertainty": "标签值。"
     }
   ],
   "exercise_entries": [
@@ -123,32 +165,33 @@
   "notes": [
     "2026-12-13 晨重87.65kg（较12-12 87.80 −0.15）。12-12 摄入2140.4/蛋白168.2，碳水170.9，水未再进一步波动。",
     "鸭腿自本日起按实测可食80g/袋（160.2kcal、P24.9）计。",
-    "2026-12-13 训练为口头报告（90分钟、无手表），按个人历史强度 7.4kcal/min 估 600kcal（区间450–720），已标记 training_coverage=partial。"
+    "2026-12-13 训练为口头报告（90分钟、无手表），按个人历史强度 7.4kcal/min 估 600kcal（区间450–720），已标记 training_coverage=partial。",
+    "2026-12-13 练后：重庆小面2包（干重240g）763kcal + 鸡肉红肠1根。调料包（红油）是否使用待确认，若使用需补 220–320kcal。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 594.8,
-    "intake_kcal_booked": 594.8,
-    "protein_g_estimate": 63.0,
-    "fat_g_estimate": 27.6,
-    "carbs_g_estimate": 23.2,
-    "intake_kcal_estimate": 594.8,
+    "intake_kcal_base_estimate": 1506.8999999999999,
+    "intake_kcal_booked": 1506.8999999999999,
+    "protein_g_estimate": 117.0,
+    "fat_g_estimate": 32.8,
+    "carbs_g_estimate": 182.5,
+    "intake_kcal_estimate": 1506.8999999999999,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 63.0,
-      "fat_g": 27.6,
-      "carbs_g": 23.2
+      "protein_g": 117.0,
+      "fat_g": 32.8,
+      "carbs_g": 182.5
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 150.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      550.0,
-      640.0
+      1439.1,
+      1579.1
     ],
     "exercise_active_kcal": 600.0,
     "exercise_adjusted_kcal": 450.0,
     "tdee_kcal_estimate": 2643.2999999999997,
-    "estimated_deficit_kcal": 2048.5,
+    "estimated_deficit_kcal": 1136.3999999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -157,9 +200,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 4,
     "protein_by_meal_g": {
-      "breakfast": 63.0
+      "breakfast": 63.0,
+      "lunch": 54.0
     },
     "warnings": [
       "饮食完整性未确认：合计仅含已记录摄入",
@@ -179,8 +223,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 772.0,
-    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_known_sum": 2060.0,
+    "sodium_mg_entries_with_data": 4,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
