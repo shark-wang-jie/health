@@ -96,7 +96,7 @@
     {
       "id": "postworkout_chongqing_noodle_2_dec13",
       "meal": "lunch",
-      "description": "练后重庆小面2包（每包120g，干重共240g）",
+      "description": "练后重庆小面2包（每包120g，干重共240g；调料包按用户口径计80kcal）",
       "source_kind": "label_known_quantity",
       "quantity_g": 240,
       "status": "consumed_estimated",
@@ -110,8 +110,8 @@
       "fat_g_estimate": 3.4,
       "carbs_g_estimate": 156.0,
       "sodium_mg_estimate": 828,
-      "basis": "标签1330kJ(317.9kcal)/P10.2/F1.4/C65.0/Na345 per100g（面体干重）；2包×120g=240g → 763kcal。",
-      "uncertainty": "标签仅覆盖面体；若使用随包调料（红油/芝麻酱/花椒油）需另加油脂，每包约+12–18g油（+110–160kcal），待用户确认。"
+      "basis": "标签1330kJ(317.9kcal)/P10.2/F1.4/C65.0/Na345 per100g（面体干重）；2包×120g=240g → 763kcal。调料包无标签数据，按用户2026-12-13口径计 80kcal（约9g油）。",
+      "uncertainty": "调料包为估算（80kcal，若为每包80则需补至160）；面体重量按包装120g/包。"
     },
     {
       "id": "postworkout_chicken_sausage_1_dec13",
@@ -157,6 +157,26 @@
       "sodium_mg_estimate": 83.5,
       "basis": "最新款标签919kJ(219.6kcal)/P17.4/F2.7/C27.5/纤维7/Na167 per100g；1包按50g=109.8kcal。",
       "uncertainty": "每包克重按50g推（仍未核实）。"
+    },
+    {
+      "id": "lunch_noodle_seasoning_dec13",
+      "meal": "lunch",
+      "description": "重庆小面调料包（无标签数据，按用户口径80kcal）",
+      "source_kind": "database_estimate",
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 80.0,
+      "kcal_booked": 80.0,
+      "kcal_range": [
+        60.0,
+        180.0
+      ],
+      "protein_g_estimate": 0.5,
+      "fat_g_estimate": 8.5,
+      "saturated_fat_g_estimate": 1.2,
+      "carbs_g_estimate": 1.5,
+      "sodium_mg_estimate": 600,
+      "basis": "用户2026-12-13指示「调料包没有具体数据 就按照八十大卡记录」；80kcal≈9g油+酱油/味精。",
+      "uncertainty": "包装无营养成分；若实际为每包80kcal（共160）或红油放全（每包18g油），需上调至160–360。"
     }
   ],
   "exercise_entries": [
@@ -189,32 +209,33 @@
     "2026-12-13 晨重87.65kg（较12-12 87.80 −0.15）。12-12 摄入2140.4/蛋白168.2，碳水170.9，水未再进一步波动。",
     "鸭腿自本日起按实测可食80g/袋（160.2kcal、P24.9）计。",
     "2026-12-13 训练为口头报告（90分钟、无手表），按个人历史强度 7.4kcal/min 估 600kcal（区间450–720），已标记 training_coverage=partial。",
-    "2026-12-13 练后：重庆小面2包（干重240g）763kcal + 鸡肉红肠1根。调料包（红油）是否使用待确认，若使用需补 220–320kcal。"
+    "2026-12-13 练后：重庆小面2包（干重240g）763kcal + 鸡肉红肠1根。调料包（红油）是否使用待确认，若使用需补 220–320kcal。",
+    "2026-12-13 小面调料包：按用户口径整份计 80kcal（区间60–180）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1616.6999999999998,
-    "intake_kcal_booked": 1616.6999999999998,
-    "protein_g_estimate": 125.7,
-    "fat_g_estimate": 34.15,
-    "carbs_g_estimate": 196.25,
-    "intake_kcal_estimate": 1616.6999999999998,
+    "intake_kcal_base_estimate": 1696.6999999999998,
+    "intake_kcal_booked": 1696.6999999999998,
+    "protein_g_estimate": 126.2,
+    "fat_g_estimate": 42.65,
+    "carbs_g_estimate": 197.75,
+    "intake_kcal_estimate": 1696.6999999999998,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 125.7,
-      "fat_g": 34.15,
-      "carbs_g": 196.25
+      "protein_g": 126.2,
+      "fat_g": 42.65,
+      "carbs_g": 197.75
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 150.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1542.1,
-      1699.1
+      1602.1,
+      1879.1
     ],
     "exercise_active_kcal": 600.0,
     "exercise_adjusted_kcal": 450.0,
     "tdee_kcal_estimate": 2643.2999999999997,
-    "estimated_deficit_kcal": 1026.6,
+    "estimated_deficit_kcal": 946.5999999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -223,10 +244,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 5,
+    "consumed_entries": 6,
     "protein_by_meal_g": {
       "breakfast": 63.0,
-      "lunch": 54.0,
+      "lunch": 54.5,
       "preworkout": 8.7
     },
     "warnings": [
@@ -247,8 +268,8 @@
     "fiber_g_known_sum": 3.5,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2143.5,
-    "sodium_mg_entries_with_data": 5,
+    "sodium_mg_known_sum": 2743.5,
+    "sodium_mg_entries_with_data": 6,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
