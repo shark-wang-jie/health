@@ -134,6 +134,29 @@
       "sodium_mg_estimate": 460,
       "basis": "标签624kJ/P29.5/F1.8/C3.3/Na460 per100g。",
       "uncertainty": "标签值。"
+    },
+    {
+      "id": "preworkout_toast_1_dec13",
+      "meal": "preworkout",
+      "description": "练前藜麦蛋白全麦吐司1包（约50g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 50,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 109.8,
+      "kcal_booked": 109.8,
+      "kcal_range": [
+        103.0,
+        120.0
+      ],
+      "protein_g_estimate": 8.7,
+      "fat_g_estimate": 1.35,
+      "saturated_fat_g_estimate": 0.75,
+      "carbs_g_estimate": 13.75,
+      "sugar_g_estimate": 2.95,
+      "fiber_g_estimate": 3.5,
+      "sodium_mg_estimate": 83.5,
+      "basis": "最新款标签919kJ(219.6kcal)/P17.4/F2.7/C27.5/纤维7/Na167 per100g；1包按50g=109.8kcal。",
+      "uncertainty": "每包克重按50g推（仍未核实）。"
     }
   ],
   "exercise_entries": [
@@ -169,29 +192,29 @@
     "2026-12-13 练后：重庆小面2包（干重240g）763kcal + 鸡肉红肠1根。调料包（红油）是否使用待确认，若使用需补 220–320kcal。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1506.8999999999999,
-    "intake_kcal_booked": 1506.8999999999999,
-    "protein_g_estimate": 117.0,
-    "fat_g_estimate": 32.8,
-    "carbs_g_estimate": 182.5,
-    "intake_kcal_estimate": 1506.8999999999999,
+    "intake_kcal_base_estimate": 1616.6999999999998,
+    "intake_kcal_booked": 1616.6999999999998,
+    "protein_g_estimate": 125.7,
+    "fat_g_estimate": 34.15,
+    "carbs_g_estimate": 196.25,
+    "intake_kcal_estimate": 1616.6999999999998,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 117.0,
-      "fat_g": 32.8,
-      "carbs_g": 182.5
+      "protein_g": 125.7,
+      "fat_g": 34.15,
+      "carbs_g": 196.25
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 150.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1439.1,
-      1579.1
+      1542.1,
+      1699.1
     ],
     "exercise_active_kcal": 600.0,
     "exercise_adjusted_kcal": 450.0,
     "tdee_kcal_estimate": 2643.2999999999997,
-    "estimated_deficit_kcal": 1136.3999999999999,
+    "estimated_deficit_kcal": 1026.6,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -200,10 +223,11 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 4,
+    "consumed_entries": 5,
     "protein_by_meal_g": {
       "breakfast": 63.0,
-      "lunch": 54.0
+      "lunch": 54.0,
+      "preworkout": 8.7
     },
     "warnings": [
       "饮食完整性未确认：合计仅含已记录摄入",
@@ -220,11 +244,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": null,
-    "fiber_g_entries_with_data": 0,
+    "fiber_g_known_sum": 3.5,
+    "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2060.0,
-    "sodium_mg_entries_with_data": 4,
+    "sodium_mg_known_sum": 2143.5,
+    "sodium_mg_entries_with_data": 5,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
