@@ -177,6 +177,50 @@
       "sodium_mg_estimate": 600,
       "basis": "用户2026-12-13指示「调料包没有具体数据 就按照八十大卡记录」；80kcal≈9g油+酱油/味精。",
       "uncertainty": "包装无营养成分；若实际为每包80kcal（共160）或红油放全（每包18g油），需上调至160–360。"
+    },
+    {
+      "id": "dinner_toast_1_dec13",
+      "meal": "dinner",
+      "description": "晚饭藜麦蛋白全麦吐司1包（约50g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 50,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 109.8,
+      "kcal_booked": 109.8,
+      "kcal_range": [
+        103.0,
+        120.0
+      ],
+      "protein_g_estimate": 8.7,
+      "fat_g_estimate": 1.35,
+      "saturated_fat_g_estimate": 0.75,
+      "carbs_g_estimate": 13.75,
+      "sugar_g_estimate": 2.95,
+      "fiber_g_estimate": 3.5,
+      "sodium_mg_estimate": 83.5,
+      "basis": "最新款标签919kJ(219.6kcal)/P17.4/F2.7/C27.5/纤维7/Na167 per100g；1包50g。",
+      "uncertainty": "每包克重按50g推。"
+    },
+    {
+      "id": "dinner_duck_leg_1_dec13",
+      "meal": "dinner",
+      "description": "晚饭鲨鱼菲特去皮鸭腿1个（可食80g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 80,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 160.2,
+      "kcal_booked": 160.2,
+      "kcal_range": [
+        150.0,
+        170.0
+      ],
+      "protein_g_estimate": 24.9,
+      "fat_g_estimate": 5.8,
+      "saturated_fat_g_estimate": 1.8,
+      "carbs_g_estimate": 2.0,
+      "sodium_mg_estimate": 306,
+      "basis": "标签838kJ(200.3kcal)/P31.1/F7.2/C2.5/Na382 per100g可食部；实测骨头30g/袋→可食80g。",
+      "uncertainty": "可食率72.7%为单次实测。"
     }
   ],
   "exercise_entries": [
@@ -213,29 +257,29 @@
     "2026-12-13 小面调料包：按用户口径整份计 80kcal（区间60–180）。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1696.6999999999998,
-    "intake_kcal_booked": 1696.6999999999998,
-    "protein_g_estimate": 126.2,
-    "fat_g_estimate": 42.65,
-    "carbs_g_estimate": 197.75,
-    "intake_kcal_estimate": 1696.6999999999998,
+    "intake_kcal_base_estimate": 1966.6999999999998,
+    "intake_kcal_booked": 1966.6999999999998,
+    "protein_g_estimate": 159.8,
+    "fat_g_estimate": 49.8,
+    "carbs_g_estimate": 213.5,
+    "intake_kcal_estimate": 1966.6999999999998,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 126.2,
-      "fat_g": 42.65,
-      "carbs_g": 197.75
+      "protein_g": 159.8,
+      "fat_g": 49.8,
+      "carbs_g": 213.5
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 150.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1602.1,
-      1879.1
+      1855.1,
+      2169.1
     ],
     "exercise_active_kcal": 600.0,
     "exercise_adjusted_kcal": 450.0,
     "tdee_kcal_estimate": 2643.2999999999997,
-    "estimated_deficit_kcal": 946.5999999999999,
+    "estimated_deficit_kcal": 676.5999999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -244,9 +288,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 6,
+    "consumed_entries": 8,
     "protein_by_meal_g": {
       "breakfast": 63.0,
+      "dinner": 33.599999999999994,
       "lunch": 54.5,
       "preworkout": 8.7
     },
@@ -265,11 +310,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": 3.5,
-    "fiber_g_entries_with_data": 1,
+    "fiber_g_known_sum": 7.0,
+    "fiber_g_entries_with_data": 2,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2743.5,
-    "sodium_mg_entries_with_data": 6,
+    "sodium_mg_known_sum": 3133.0,
+    "sodium_mg_entries_with_data": 8,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
