@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-14",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-14 21:59 用户「封账」。早餐（鸡蛋2+糯玉米）、午饭（沙县双腿）、下午（芝士玉米圈1袋60g）、晚饭（鸡腿4个+卤猪肝50g）。训练：用户确认为休息日（confirmed_rest）。全天摄入2122.8、蛋白178.1、脂肪86.5、碳水156.8，TDEE 2194.5，完成日估计缺口+71.7（基本维持）。口径：糯玉米106kcal/100g；鸡腿按卤/烧、可食80g/个估（若为炸制或更大需上调300–500kcal）。",
+  "food_coverage": "confirmed_complete",
   "training_status": "confirmed_rest",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -199,7 +199,7 @@
       "fat_g": 86.5,
       "carbs_g": 156.79999999999998
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": 71.69999999999982,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -210,14 +210,14 @@
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2194.5,
     "estimated_deficit_kcal": 71.69999999999982,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": 71.69999999999982,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1800.0,
       1800.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
+    "energy_estimate_provisional": false,
     "consumed_entries": 6,
     "protein_by_meal_g": {
       "afternoon_snack": 2.5,
@@ -225,10 +225,7 @@
       "dinner": 87.3,
       "lunch": 68.5
     },
-    "warnings": [
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
@@ -248,5 +245,6 @@
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
