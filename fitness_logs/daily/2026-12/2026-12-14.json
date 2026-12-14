@@ -91,6 +91,25 @@
       "sodium_mg_estimate": 3.6,
       "basis": "用户2026-12-14确认为糯玉米：可食部约106kcal/100g（P4.0/F1.2/C22.8/纤维2.9）；可食约180g=190.8kcal。",
       "uncertainty": "未称重；若为整根带棒芯称重，可食部按57%折。"
+    },
+    {
+      "id": "lunch_shaxian_two_legs_dec14",
+      "meal": "lunch",
+      "description": "午饭沙县鸡腿饭（双去皮鸡腿版）",
+      "source_kind": "matched_default",
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 850.0,
+      "kcal_booked": 850.0,
+      "kcal_range": [
+        730.0,
+        980.0
+      ],
+      "protein_g_estimate": 68.5,
+      "fat_g_estimate": 27.5,
+      "carbs_g_estimate": 79.7,
+      "sodium_mg_estimate": 1700,
+      "basis": "food_catalog.json shaxian_two_skinless_legs（双去皮鸡腿+卤蛋+米饭250g+少油白菜300g=850kcal）。",
+      "uncertainty": "店家份量浮动。"
     }
   ],
   "exercise_entries": [],
@@ -106,29 +125,29 @@
     "2026-12-14 用户确认为休息日（confirmed_rest）；早餐玉米为糯玉米，按106kcal/100g计。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 340.8,
-    "intake_kcal_booked": 340.8,
-    "protein_g_estimate": 19.8,
-    "fat_g_estimate": 12.8,
-    "carbs_g_estimate": 42.4,
-    "intake_kcal_estimate": 340.8,
+    "intake_kcal_base_estimate": 1190.8,
+    "intake_kcal_booked": 1190.8,
+    "protein_g_estimate": 88.3,
+    "fat_g_estimate": 40.3,
+    "carbs_g_estimate": 122.1,
+    "intake_kcal_estimate": 1190.8,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 19.8,
-      "fat_g": 12.8,
-      "carbs_g": 42.4
+      "protein_g": 88.3,
+      "fat_g": 40.3,
+      "carbs_g": 122.1
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      305.0,
-      385.0
+      1035.0,
+      1365.0
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2194.5,
-    "estimated_deficit_kcal": 1853.7,
+    "estimated_deficit_kcal": 1003.7,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -137,9 +156,10 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 3,
     "protein_by_meal_g": {
-      "breakfast": 19.8
+      "breakfast": 19.8,
+      "lunch": 68.5
     },
     "warnings": [
       "饮食完整性未确认：合计仅含已记录摄入",
@@ -158,8 +178,8 @@
     "fiber_g_known_sum": 5.2,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 145.6,
-    "sodium_mg_entries_with_data": 2,
+    "sodium_mg_known_sum": 1845.6,
+    "sodium_mg_entries_with_data": 3,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
