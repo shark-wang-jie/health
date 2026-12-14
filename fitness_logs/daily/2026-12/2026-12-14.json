@@ -132,6 +132,46 @@
       "sodium_mg_estimate": 260,
       "basis": "标签（每份60g）：1278kJ=305.5kcal、P2.5、F20.2（饱和9.5）、C28.7（糖8.3）、Na260；折每100g 509kcal/F33.7。",
       "uncertainty": "标签值。"
+    },
+    {
+      "id": "dinner_chicken_leg_4_dec14",
+      "meal": "dinner",
+      "description": "晚饭鸡腿4个（卤/烧鸡腿，带骨按可食约80g/个估）",
+      "source_kind": "database_estimate",
+      "quantity_g": 320,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 544.0,
+      "kcal_booked": 544.0,
+      "kcal_range": [
+        440.0,
+        680.0
+      ],
+      "protein_g_estimate": 76.8,
+      "fat_g_estimate": 23.0,
+      "carbs_g_estimate": 4.0,
+      "sodium_mg_estimate": 1200,
+      "basis": "卤鸡腿可食部约170kcal/100g（P24/F7.2/C1.2），按每只带骨可食约80g；4个=320g → 544kcal。",
+      "uncertainty": "未报重量与做法；若为炸鸡腿或每只更大，需上调至 680+。带骨制品应扣骨：已按可食80g/只估。"
+    },
+    {
+      "id": "dinner_braised_pork_liver_50_dec14",
+      "meal": "dinner",
+      "description": "晚饭卤猪肝50g",
+      "source_kind": "database_estimate",
+      "quantity_g": 50,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 82.5,
+      "kcal_booked": 82.5,
+      "kcal_range": [
+        65.0,
+        95.0
+      ],
+      "protein_g_estimate": 10.5,
+      "fat_g_estimate": 3.0,
+      "carbs_g_estimate": 2.0,
+      "sodium_mg_estimate": 350,
+      "basis": "熟猪肝约165kcal/100g（P21/F6/C4.5）；50g=82.5kcal。",
+      "uncertainty": "做法（卤/炒）与份量按常见估算。"
     }
   ],
   "exercise_entries": [],
@@ -147,29 +187,29 @@
     "2026-12-14 用户确认为休息日（confirmed_rest）；早餐玉米为糯玉米，按106kcal/100g计。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1496.3,
-    "intake_kcal_booked": 1496.3,
-    "protein_g_estimate": 90.8,
-    "fat_g_estimate": 60.5,
-    "carbs_g_estimate": 150.79999999999998,
-    "intake_kcal_estimate": 1496.3,
+    "intake_kcal_base_estimate": 2122.8,
+    "intake_kcal_booked": 2122.8,
+    "protein_g_estimate": 178.1,
+    "fat_g_estimate": 86.5,
+    "carbs_g_estimate": 156.79999999999998,
+    "intake_kcal_estimate": 2122.8,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 90.8,
-      "fat_g": 60.5,
-      "carbs_g": 150.79999999999998
+      "protein_g": 178.1,
+      "fat_g": 86.5,
+      "carbs_g": 156.79999999999998
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1330.0,
-      1685.0
+      1835.0,
+      2460.0
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2194.5,
-    "estimated_deficit_kcal": 698.2,
+    "estimated_deficit_kcal": 71.69999999999982,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -178,10 +218,11 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 4,
+    "consumed_entries": 6,
     "protein_by_meal_g": {
       "afternoon_snack": 2.5,
       "breakfast": 19.8,
+      "dinner": 87.3,
       "lunch": 68.5
     },
     "warnings": [
@@ -201,8 +242,8 @@
     "fiber_g_known_sum": 5.2,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 2105.6,
-    "sodium_mg_entries_with_data": 4,
+    "sodium_mg_known_sum": 3655.6,
+    "sodium_mg_entries_with_data": 6,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
