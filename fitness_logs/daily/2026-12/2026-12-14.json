@@ -6,8 +6,8 @@
   "food_log_closed": false,
   "closure_basis": null,
   "food_coverage": "unknown",
-  "training_status": "unknown",
-  "training_coverage": "unknown",
+  "training_status": "confirmed_rest",
+  "training_coverage": "confirmed_complete",
   "missing_sections": [],
   "non_energy_pending_notes": [],
   "trend_context": [],
@@ -74,23 +74,23 @@
     {
       "id": "breakfast_corn_1_dec14",
       "meal": "breakfast",
-      "description": "早餐玉米1根（甜玉米，可食约180g）",
+      "description": "早餐糯玉米1根（可食约180g）",
       "source_kind": "database_estimate",
       "quantity_g": 180,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 154.8,
-      "kcal_booked": 154.8,
+      "kcal_base_estimate": 190.8,
+      "kcal_booked": 190.8,
       "kcal_range": [
-        130.0,
-        200.0
+        165.0,
+        215.0
       ],
-      "protein_g_estimate": 4.5,
-      "fat_g_estimate": 1.6,
-      "carbs_g_estimate": 33.0,
-      "fiber_g_estimate": 4.3,
-      "sodium_mg_estimate": 2,
-      "basis": "甜玉米可食部约86kcal/100g（P2.5/F0.9/C18.4/纤维2.4）；一根可食约180g。",
-      "uncertainty": "未称重；若为糯玉米（106kcal/100g）需上调至约190kcal。"
+      "protein_g_estimate": 7.2,
+      "fat_g_estimate": 2.2,
+      "carbs_g_estimate": 41.0,
+      "fiber_g_estimate": 5.2,
+      "sodium_mg_estimate": 3.6,
+      "basis": "用户2026-12-14确认为糯玉米：可食部约106kcal/100g（P4.0/F1.2/C22.8/纤维2.9）；可食约180g=190.8kcal。",
+      "uncertainty": "未称重；若为整根带棒芯称重，可食部按57%折。"
     }
   ],
   "exercise_entries": [],
@@ -102,46 +102,46 @@
   },
   "corrections": [],
   "notes": [
-    "2026-12-14 晨重87.75kg（较12-13 87.65 +0.10，基本持平）。"
+    "2026-12-14 晨重87.75kg（较12-13 87.65 +0.10，基本持平）。",
+    "2026-12-14 用户确认为休息日（confirmed_rest）；早餐玉米为糯玉米，按106kcal/100g计。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 304.8,
-    "intake_kcal_booked": 304.8,
-    "protein_g_estimate": 17.1,
-    "fat_g_estimate": 12.2,
-    "carbs_g_estimate": 34.4,
-    "intake_kcal_estimate": 304.8,
+    "intake_kcal_base_estimate": 340.8,
+    "intake_kcal_booked": 340.8,
+    "protein_g_estimate": 19.8,
+    "fat_g_estimate": 12.8,
+    "carbs_g_estimate": 42.4,
+    "intake_kcal_estimate": 340.8,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 17.1,
-      "fat_g": 12.2,
-      "carbs_g": 34.4
+      "protein_g": 19.8,
+      "fat_g": 12.8,
+      "carbs_g": 42.4
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      270.0,
-      370.0
+      305.0,
+      385.0
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2194.5,
-    "estimated_deficit_kcal": 1889.7,
+    "estimated_deficit_kcal": 1853.7,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
       1800.0,
       1800.0
     ],
-    "target_is_provisional": true,
+    "target_is_provisional": false,
     "energy_estimate_provisional": true,
     "consumed_entries": 2,
     "protein_by_meal_g": {
-      "breakfast": 17.1
+      "breakfast": 19.8
     },
     "warnings": [
-      "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
       "饮食完整性未确认：合计仅含已记录摄入",
       "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
     ],
@@ -155,10 +155,10 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": 4.3,
+    "fiber_g_known_sum": 5.2,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 144.0,
+    "sodium_mg_known_sum": 145.6,
     "sodium_mg_entries_with_data": 2,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
