@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "record_status": "final",
   "food_log_closed": true,
-  "closure_basis": "2026-12-14 21:59 用户「封账」。早餐（鸡蛋2+糯玉米）、午饭（沙县双腿）、下午（芝士玉米圈1袋60g）、晚饭（鸡腿4个+卤猪肝50g）。训练：用户确认为休息日（confirmed_rest）。全天摄入2122.8、蛋白178.1、脂肪86.5、碳水156.8，TDEE 2194.5，完成日估计缺口+71.7（基本维持）。口径：糯玉米106kcal/100g；鸡腿按卤/烧、可食80g/个估（若为炸制或更大需上调300–500kcal）。【22:22 补充】封账后用户又食酸奶约500g（按自制口径343kcal/P16.5），已追加，全天摄入2465.8、蛋白194.6、脂肪106.5、碳水180.8，缺口转为盈余271.3（休息日）。",
+  "closure_basis": "2026-12-14 21:59 用户「封账」。早餐（鸡蛋2+糯玉米）、午饭（沙县双腿）、下午（芝士玉米圈1袋60g）、晚饭（鸡腿4个+卤猪肝50g）。训练：用户确认为休息日（confirmed_rest）。全天摄入2122.8、蛋白178.1、脂肪86.5、碳水156.8，TDEE 2194.5，完成日估计缺口+71.7（基本维持）。口径：糯玉米106kcal/100g；鸡腿按卤/烧、可食80g/个估（若为炸制或更大需上调300–500kcal）。【22:22 补充】封账后用户又食酸奶约500g（按大桶装口径 415kcal/P20.0（用户22:25确认为购买的大桶装，非自制）），已追加，全天摄入2465.8、蛋白194.6、脂肪106.5、碳水180.8，缺口转为盈余271.3（休息日）。【22:25 更正】酸奶非自制，改按大桶装 83.17kcal/100g → 500g=415.0kcal，全天摄入2537.8。",
   "food_coverage": "confirmed_complete",
   "training_status": "confirmed_rest",
   "training_coverage": "confirmed_complete",
@@ -174,26 +174,26 @@
       "uncertainty": "做法（卤/炒）与份量按常见估算。"
     },
     {
-      "id": "night_homemade_yogurt_500_dec14",
+      "id": "night_bucket_yogurt_500_dec14",
       "meal": "dinner",
-      "description": "22:22 追加自制酸奶约500g（按悦鲜活牛奶发酵、未加奶粉口径，若为大桶装需改83.17/100g）",
+      "description": "22:22 追加大桶装酸奶约500g（用户确认非自制）",
       "source_kind": "label_known_quantity",
       "quantity_g": 500,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 343.0,
-      "kcal_booked": 343.0,
+      "kcal_base_estimate": 415.0,
+      "kcal_booked": 415.0,
       "kcal_range": [
-        320.0,
-        370.0
+        395.0,
+        440.0
       ],
-      "protein_g_estimate": 16.5,
-      "fat_g_estimate": 20.0,
-      "saturated_fat_g_estimate": 12.5,
-      "carbs_g_estimate": 24.0,
-      "sugar_g_estimate": 24.0,
+      "protein_g_estimate": 20.0,
+      "fat_g_estimate": 25.0,
+      "saturated_fat_g_estimate": 15.6,
+      "carbs_g_estimate": 28.0,
+      "sugar_g_estimate": 28.0,
       "sodium_mg_estimate": 200,
-      "basis": "按2026-12-06确认口径：自制酸奶未加奶粉按牛奶计 68.6kcal/100g（P3.3/F4.0/C4.8）；500g=343kcal。",
-      "uncertainty": "用户只说「酸奶」，按自制口径记；若为大桶装原味发酵乳应为83.17kcal/100g=415.9kcal、脂肪25g。"
+      "basis": "用户2026-12-14 22:25确认「酸奶不是自制的 就是买的大桶装」→ 按 food_catalog.json yogurt_bucket_100g 83.17kcal/100g（P4.0/F5.0/C5.6）计，500g=415.0kcal。",
+      "uncertainty": "重量自报500g；按大桶装口径。"
     }
   ],
   "exercise_entries": [],
@@ -209,30 +209,30 @@
     "2026-12-14 用户确认为休息日（confirmed_rest）；早餐玉米为糯玉米，按106kcal/100g计。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2465.8,
-    "intake_kcal_booked": 2465.8,
-    "protein_g_estimate": 194.6,
-    "fat_g_estimate": 106.5,
-    "carbs_g_estimate": 180.79999999999998,
-    "intake_kcal_estimate": 2465.8,
+    "intake_kcal_base_estimate": 2537.8,
+    "intake_kcal_booked": 2537.8,
+    "protein_g_estimate": 198.1,
+    "fat_g_estimate": 111.5,
+    "carbs_g_estimate": 184.79999999999998,
+    "intake_kcal_estimate": 2537.8,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 194.6,
-      "fat_g": 106.5,
-      "carbs_g": 180.79999999999998
+      "protein_g": 198.1,
+      "fat_g": 111.5,
+      "carbs_g": 184.79999999999998
     },
-    "completed_day_base_intake_balance_kcal": -271.3000000000002,
+    "completed_day_base_intake_balance_kcal": -343.3000000000002,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2155.0,
-      2830.0
+      2230.0,
+      2900.0
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2194.5,
-    "estimated_deficit_kcal": -271.3000000000002,
-    "completed_day_estimated_deficit_kcal": -271.3000000000002,
+    "estimated_deficit_kcal": -343.3000000000002,
+    "completed_day_estimated_deficit_kcal": -343.3000000000002,
     "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1800.0,
@@ -244,7 +244,7 @@
     "protein_by_meal_g": {
       "afternoon_snack": 2.5,
       "breakfast": 19.8,
-      "dinner": 103.8,
+      "dinner": 107.3,
       "lunch": 68.5
     },
     "warnings": [],
