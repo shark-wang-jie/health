@@ -303,7 +303,7 @@
     "exercise_adjusted_kcal": 450.0,
     "tdee_kcal_estimate": 2643.2999999999997,
     "estimated_deficit_kcal": 398.6999999999998,
-    "completed_day_estimated_deficit_kcal": 398.6999999999998,
+    "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
       1900.0,
@@ -341,5 +341,5 @@
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
   },
-  "energy_estimate_provisional": false
+  "energy_estimate_provisional": true
 }
