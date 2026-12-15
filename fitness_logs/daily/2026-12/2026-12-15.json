@@ -88,6 +88,27 @@
       "sodium_mg_estimate": null,
       "basis": "用户报「571-314g酸奶」（净重约257g），未说自制→按规则默认大桶装 yogurt_bucket_100g（348kJ=83.17kcal/100g、P4.0/F5.0/C5.6）。",
       "uncertainty": "按571−314=257g理解；若571/314含义不同需更正。"
+    },
+    {
+      "id": "lunch_preworkout_sweet_potato_500_dec15",
+      "meal": "lunch",
+      "description": "中午+练前共吃红薯生重500g（一斤）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 500.0,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 430.0,
+      "kcal_booked": 430.0,
+      "kcal_range": [
+        410.0,
+        450.0
+      ],
+      "protein_g_estimate": 5.5,
+      "fat_g_estimate": 1.0,
+      "carbs_g_estimate": 100.5,
+      "fiber_g_estimate": 8.0,
+      "sodium_mg_estimate": 55,
+      "basis": "用户报生重一斤=500g；按「2026-11-17起生熟重口径」肉/薯按生重计，红薯86kcal/100g（11-17批口径）→430kcal，P1.1/F0.2/C20.1 per100g。",
+      "uncertainty": "未区分午/练前各自克重，合一条记；生重用户自报。"
     }
   ],
   "exercise_entries": [],
@@ -100,29 +121,29 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 926.65,
-    "intake_kcal_booked": 926.65,
-    "protein_g_estimate": 38.68,
-    "fat_g_estimate": 34.75,
-    "carbs_g_estimate": 116.19,
-    "intake_kcal_estimate": 926.65,
+    "intake_kcal_base_estimate": 1356.65,
+    "intake_kcal_booked": 1356.65,
+    "protein_g_estimate": 44.18,
+    "fat_g_estimate": 35.75,
+    "carbs_g_estimate": 216.69,
+    "intake_kcal_estimate": 1356.65,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 38.68,
-      "fat_g": 34.75,
-      "carbs_g": 116.19
+      "protein_g": 44.18,
+      "fat_g": 35.75,
+      "carbs_g": 216.69
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      883.1,
-      974.4
+      1293.1,
+      1424.4
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2193.2999999999997,
-    "estimated_deficit_kcal": 1266.6499999999996,
+    "estimated_deficit_kcal": 836.6499999999996,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -131,9 +152,10 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 3,
     "protein_by_meal_g": {
-      "breakfast": 38.68
+      "breakfast": 38.68,
+      "lunch": 5.5
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -150,11 +172,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": null,
-    "fiber_g_entries_with_data": 0,
+    "fiber_g_known_sum": 8.0,
+    "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 260.0,
-    "sodium_mg_entries_with_data": 1,
+    "sodium_mg_known_sum": 315.0,
+    "sodium_mg_entries_with_data": 2,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
