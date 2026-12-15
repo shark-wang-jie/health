@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-15",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-15 21:51 用户「额外吃了二百五十克酸奶 封账」。早餐蛋炒饭（128g生米+3蛋+5g油）+酸奶257g；午饭+练前红薯生重500g；晚饭蛋炒饭（同早做法）+鸡排2块×100g（标签412kJ/P15.3/F1.4/C5.9/Na515）；额外酸奶250g（默认大桶装）。训练：传统力量44:13（动态302、总380、均心117，17:53–18:37）。全天摄入2474.5、蛋白113.2、脂肪73.0、碳水344.3、动态302、TDEE 2419.8，完成日缺口−54.7（小幅盈余）。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -150,6 +150,26 @@
       "sodium_mg_estimate": 1030,
       "basis": "用户2026-12-15 21:20 拍标签：412kJ(98.5kcal)/P15.3/F1.4(饱和0.2)/C5.9/糖0/Na515 per100g；2块×100g=200g→197kcal。",
       "uncertainty": "按标签与每块100g。"
+    },
+    {
+      "id": "night_bucket_yogurt_250_dec15",
+      "meal": "night_snack",
+      "description": "额外酸奶250g（默认大桶装）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 250,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 207.93,
+      "kcal_booked": 207.93,
+      "kcal_range": [
+        198.0,
+        218.0
+      ],
+      "protein_g_estimate": 10.0,
+      "fat_g_estimate": 12.5,
+      "carbs_g_estimate": 14.0,
+      "sodium_mg_estimate": null,
+      "basis": "用户2026-12-15 21:51报额外250g酸奶，未说自制→按默认大桶装 yogurt_bucket_100g（83.17kcal/100g、P4.0/F5.0/C5.6）。",
+      "uncertainty": "重量自报。"
     }
   ],
   "exercise_entries": [
@@ -186,47 +206,45 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2266.55,
-    "intake_kcal_booked": 2266.55,
-    "protein_g_estimate": 103.18,
-    "fat_g_estimate": 60.449999999999996,
-    "carbs_g_estimate": 330.29,
-    "intake_kcal_estimate": 2266.55,
+    "intake_kcal_base_estimate": 2474.48,
+    "intake_kcal_booked": 2474.48,
+    "protein_g_estimate": 113.18,
+    "fat_g_estimate": 72.94999999999999,
+    "carbs_g_estimate": 344.29,
+    "intake_kcal_estimate": 2474.48,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 103.18,
-      "fat_g": 60.449999999999996,
-      "carbs_g": 330.29
+      "protein_g": 113.18,
+      "fat_g": 72.94999999999999,
+      "carbs_g": 344.29
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": -54.68000000000029,
     "training_discount_kcal": 75.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2158.1,
-      2384.4
+      2356.1,
+      2602.4
     ],
     "exercise_active_kcal": 302.0,
     "exercise_adjusted_kcal": 226.5,
     "tdee_kcal_estimate": 2419.7999999999997,
-    "estimated_deficit_kcal": 153.24999999999955,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "estimated_deficit_kcal": -54.68000000000029,
+    "completed_day_estimated_deficit_kcal": -54.68000000000029,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
       2000.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
-    "consumed_entries": 5,
+    "energy_estimate_provisional": false,
+    "consumed_entries": 6,
     "protein_by_meal_g": {
       "breakfast": 38.68,
       "dinner": 59.0,
-      "lunch": 5.5
+      "lunch": 5.5,
+      "night_snack": 10.0
     },
-    "warnings": [
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
@@ -246,5 +264,6 @@
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
     "fruit_vegetable_g_coverage_complete": false
-  }
+  },
+  "energy_estimate_provisional": false
 }
