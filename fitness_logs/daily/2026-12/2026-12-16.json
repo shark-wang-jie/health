@@ -152,6 +152,66 @@
       "sodium_mg_estimate": 22,
       "basis": "用户2026-12-16报下午加餐200g红薯，确认是生重；按生红薯86kcal/100g（P1.1/F0.2/C20.1）→200g=172kcal。",
       "uncertainty": "品种未细分，按普通红薯口径。"
+    },
+    {
+      "id": "dinner_fried_rice_mixed_dec16",
+      "meal": "dinner",
+      "description": "晚饭炒饭：生米110g+牛油果油3g+鸡蛋4个+娃娃菜150g+青椒2个（约150g）",
+      "source_kind": "label_known_quantity",
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 762.6,
+      "kcal_booked": 762.6,
+      "kcal_range": [
+        730.0,
+        800.0
+      ],
+      "protein_g_estimate": 36.3,
+      "fat_g_estimate": 25.6,
+      "carbs_g_estimate": 99.7,
+      "sodium_mg_estimate": 344,
+      "basis": "用户2026-12-16报按计划吃：生米110g(380.6/P8.1/F0.9/C85.7)+油3g(27/F3)+蛋4个(300/P25.2/F21.2/C2.8)+娃娃菜150g(22/P1.5/F0.2/C4.2)+青椒2个约150g(33/P1.5/F0.3/C7.0)=762.6kcal。",
+      "uncertainty": "按计划量；蔬菜按常规估。"
+    },
+    {
+      "id": "dinner_chicken_cutlet_2_dec16",
+      "meal": "dinner",
+      "description": "晚饭鸡排2块（每块100g，共200g，同12-15款）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 200,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 197.0,
+      "kcal_booked": 197.0,
+      "kcal_range": [
+        185.0,
+        210.0
+      ],
+      "protein_g_estimate": 30.6,
+      "fat_g_estimate": 2.8,
+      "saturated_fat_g_estimate": 0.4,
+      "carbs_g_estimate": 11.8,
+      "sodium_mg_estimate": 1030,
+      "basis": "标签412kJ(98.5kcal)/P15.3/F1.4/C5.9/Na515 per100g（12-15已用）。",
+      "uncertainty": "每块100g按用户报。"
+    },
+    {
+      "id": "dinner_yellow_croaker_balls_200_dec16",
+      "meal": "dinner",
+      "description": "晚饭黄花鱼丸1包200g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 200,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 241.0,
+      "kcal_booked": 241.0,
+      "kcal_range": [
+        225.0,
+        255.0
+      ],
+      "protein_g_estimate": 37.6,
+      "fat_g_estimate": 10.0,
+      "carbs_g_estimate": 0.0,
+      "sodium_mg_estimate": 192,
+      "basis": "历史记录（2026-08-08 同款）：每100g 505kJ≈120.7kcal、P18.8/F5.0/C0/Na96；一包200g=241kcal。",
+      "uncertainty": "同款包装按历史口径。"
     }
   ],
   "exercise_entries": [
@@ -210,29 +270,29 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1273.05,
-    "intake_kcal_booked": 1273.05,
-    "protein_g_estimate": 77.06,
-    "fat_g_estimate": 34.29,
-    "carbs_g_estimate": 159.51,
-    "intake_kcal_estimate": 1273.05,
+    "intake_kcal_base_estimate": 2473.65,
+    "intake_kcal_booked": 2473.65,
+    "protein_g_estimate": 181.56,
+    "fat_g_estimate": 72.69,
+    "carbs_g_estimate": 271.01,
+    "intake_kcal_estimate": 2473.65,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 77.06,
-      "fat_g": 34.29,
-      "carbs_g": 159.51
+      "protein_g": 181.56,
+      "fat_g": 72.69,
+      "carbs_g": 271.01
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 228.5,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1152.35,
-      1413.35
+      2292.35,
+      2678.35
     ],
     "exercise_active_kcal": 914.0,
     "exercise_adjusted_kcal": 685.5,
     "tdee_kcal_estimate": 2874.0,
-    "estimated_deficit_kcal": 1600.95,
+    "estimated_deficit_kcal": 400.3499999999999,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -241,10 +301,11 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 5,
+    "consumed_entries": 8,
     "protein_by_meal_g": {
       "afternoon_snack": 2.2,
       "breakfast": 34.86,
+      "dinner": 104.5,
       "lunch": 40.0
     },
     "warnings": [
@@ -264,8 +325,8 @@
     "fiber_g_known_sum": 5.2,
     "fiber_g_entries_with_data": 2,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 1946.0,
-    "sodium_mg_entries_with_data": 5,
+    "sodium_mg_known_sum": 3512.0,
+    "sodium_mg_entries_with_data": 8,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
