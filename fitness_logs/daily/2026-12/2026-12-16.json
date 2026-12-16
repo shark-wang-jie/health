@@ -112,6 +112,25 @@
       "sodium_mg_estimate": 14,
       "basis": "用户报生重125g；按「生熟重口径」薯类按生重计，红薯/蜜薯86kcal/100g（11-17批口径）→107.5kcal，P1.1/F0.2/C20.1 per100g。",
       "uncertainty": "蜜薯品种热量可能略高于普通红薯。"
+    },
+    {
+      "id": "lunch_shaxian_one_leg_dec16",
+      "meal": "lunch",
+      "description": "午饭沙县鸡腿饭（单去皮鸡腿版）",
+      "source_kind": "matched_default",
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 655.0,
+      "kcal_booked": 655.0,
+      "kcal_range": [
+        560.0,
+        760.0
+      ],
+      "protein_g_estimate": 40.0,
+      "fat_g_estimate": 19.0,
+      "carbs_g_estimate": 79.7,
+      "sodium_mg_estimate": 1500,
+      "basis": "用户报「单鸡腿沙县」→ 沿 11-14 单腿口径：双腿版850kcal减一根去皮鸡腿195kcal=655kcal（P40/F19/C79.7）。",
+      "uncertainty": "店家份量浮动。"
     }
   ],
   "exercise_entries": [],
@@ -124,29 +143,29 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 446.04999999999995,
-    "intake_kcal_booked": 446.04999999999995,
-    "protein_g_estimate": 34.86,
-    "fat_g_estimate": 14.89,
-    "carbs_g_estimate": 39.61,
-    "intake_kcal_estimate": 446.04999999999995,
+    "intake_kcal_base_estimate": 1101.05,
+    "intake_kcal_booked": 1101.05,
+    "protein_g_estimate": 74.86,
+    "fat_g_estimate": 33.89,
+    "carbs_g_estimate": 119.31,
+    "intake_kcal_estimate": 1101.05,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 34.86,
-      "fat_g": 14.89,
-      "carbs_g": 39.61
+      "protein_g": 74.86,
+      "fat_g": 33.89,
+      "carbs_g": 119.31
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      428.35,
-      473.35
+      988.35,
+      1233.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2188.5,
-    "estimated_deficit_kcal": 1742.45,
+    "estimated_deficit_kcal": 1087.45,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -155,9 +174,10 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 3,
+    "consumed_entries": 4,
     "protein_by_meal_g": {
-      "breakfast": 34.86
+      "breakfast": 34.86,
+      "lunch": 40.0
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -177,8 +197,8 @@
     "fiber_g_known_sum": 2.0,
     "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 424.0,
-    "sodium_mg_entries_with_data": 3,
+    "sodium_mg_known_sum": 1924.0,
+    "sodium_mg_entries_with_data": 4,
     "sodium_mg_coverage_complete": true,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
