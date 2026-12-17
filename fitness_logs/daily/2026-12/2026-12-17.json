@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-17",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-17 21:36 用户「封账」。饮食：早餐牛奶260mL+去皮鸭腿1个（可食80g）+烤蜜薯生重200g；午饭沙县单鸡腿饭655；下午烤蜜薯生重250g；晚饭番茄炒蛋（番茄罐头400g+鸡蛋2个+喷油3g）+生米110g+鸡肉肠200g。全天摄入2296.2、蛋白140.5、脂肪52.1、碳水299.9；训练传统力量51:00（动态309、总397、均心114），TDEE 2415.5，完成日缺口119.3（训练日目标1900–2000，超上限296.2）。番茄罐头/鸡肉肠为标签，鸭腿/牛奶/沙县为历史口径，鸡蛋/米/蜜薯为常规估算，番茄炒蛋用油为用户报的喷3g。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -330,7 +330,7 @@
       "fat_g": 52.14,
       "carbs_g": 299.93
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": 119.26999999999998,
     "training_discount_kcal": 77.25,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -341,14 +341,14 @@
     "exercise_adjusted_kcal": 231.75,
     "tdee_kcal_estimate": 2415.45,
     "estimated_deficit_kcal": 119.26999999999998,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": 119.26999999999998,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
       2000.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
+    "energy_estimate_provisional": false,
     "consumed_entries": 10,
     "protein_by_meal_g": {
       "afternoon_snack": 2.75,
@@ -356,10 +356,7 @@
       "dinner": 62.1,
       "lunch": 40.0
     },
-    "warnings": [
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
