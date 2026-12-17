@@ -149,6 +149,109 @@
       "sodium_mg_estimate": null,
       "basis": "同上，蜜薯生重86kcal/100g口径。",
       "uncertainty": "生重口径，当日默认。"
+    },
+    {
+      "id": "dinner_tomato_can_400_dec17",
+      "meal": "dinner",
+      "description": "晚饭番茄炒蛋·番茄罐头400g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 400,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 74.57,
+      "kcal_booked": 74.57,
+      "kcal_range": [
+        74.57,
+        74.57
+      ],
+      "protein_g_estimate": 2.8,
+      "fat_g_estimate": 0.0,
+      "saturated_fat_g_estimate": 0.0,
+      "carbs_g_estimate": 15.6,
+      "sugar_g_estimate": 11.2,
+      "sodium_mg_estimate": 40,
+      "basis": "用户报这罐400g；标签每100g：78kJ（18.64kcal）、蛋白质0.7g、脂肪0g、饱和脂肪0g、碳水3.9g、糖2.8g、钠10mg。整罐×4=74.57kcal/P2.8/F0/C15.6/糖11.2/Na40mg。",
+      "uncertainty": "标签清晰；未拍到净含量，按用户报400g。"
+    },
+    {
+      "id": "dinner_egg_2_dec17",
+      "meal": "dinner",
+      "description": "晚饭番茄炒蛋加鸡蛋2个",
+      "source_kind": "database_estimate",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 150.0,
+      "kcal_booked": 150.0,
+      "kcal_range": [
+        140.0,
+        170.0
+      ],
+      "protein_g_estimate": 12.6,
+      "fat_g_estimate": 10.6,
+      "saturated_fat_g_estimate": 3.5,
+      "carbs_g_estimate": 1.4,
+      "sodium_mg_estimate": 142,
+      "basis": "全蛋每个约50g：75kcal/P6.3/F5.3/C0.7/Na71（沿12-14蛋口径）；2个=150kcal。",
+      "uncertainty": "蛋大小未称。"
+    },
+    {
+      "id": "dinner_cooking_oil_est_dec17",
+      "meal": "dinner",
+      "description": "番茄炒蛋烹调用油（估计35g）",
+      "source_kind": "database_estimate",
+      "quantity_g": 35,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 315.0,
+      "kcal_booked": 315.0,
+      "kcal_range": [
+        135.0,
+        450.0
+      ],
+      "protein_g_estimate": 0.0,
+      "fat_g_estimate": 35.0,
+      "carbs_g_estimate": 0.0,
+      "sodium_mg_estimate": 0,
+      "basis": "用户未报用油量；按此前家庭炒菜口径 7g油/100g菜品：番茄罐头400g+鸡蛋2个约500g → 35g油×9=315kcal/F35。",
+      "uncertainty": "用油量未报告，按家常7g/100g估；实际可能约15–50g，可据实原位修正。"
+    },
+    {
+      "id": "dinner_rice_raw_110_dec17",
+      "meal": "dinner",
+      "description": "晚饭米饭·生米110g",
+      "source_kind": "database_estimate",
+      "quantity_g": 110,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 380.6,
+      "kcal_booked": 380.6,
+      "kcal_range": [
+        360.0,
+        400.0
+      ],
+      "protein_g_estimate": 8.1,
+      "fat_g_estimate": 0.9,
+      "carbs_g_estimate": 85.7,
+      "sodium_mg_estimate": null,
+      "basis": "用户报生米110g；按346kcal/100g、P7.36/F0.82/C77.9折算（沿12-16生米口径）：380.6kcal/P8.1/F0.9/C85.7。",
+      "uncertainty": "生米重量为用户报；品种/生熟比未核实。"
+    },
+    {
+      "id": "dinner_chicken_sausage_200_dec17",
+      "meal": "dinner",
+      "description": "晚饭额外鸡肉肠200g",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 200,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 283.46,
+      "kcal_booked": 283.46,
+      "kcal_range": [
+        283.46,
+        283.46
+      ],
+      "protein_g_estimate": 38.6,
+      "fat_g_estimate": 7.6,
+      "carbs_g_estimate": 14.6,
+      "sodium_mg_estimate": 1190,
+      "basis": "2026-11-04 用户提供的鸡肉肠标签：593kJ/100g≈141.75kcal、P19.3/F3.8/C7.3/Na595；200g→283.46kcal/P38.6/F7.6/C14.6/Na1190。",
+      "uncertainty": "按历史同款标签；本次未重拍包装。"
     }
   ],
   "exercise_entries": [
@@ -183,31 +286,33 @@
     "fatigue_or_pain": null
   },
   "corrections": [],
-  "notes": [],
+  "notes": [
+    "2026-12-17 晚饭用油未报告：番茄炒蛋按家庭炒菜口径 7g油/100g菜品估（番茄罐头400g+蛋2个≈500g→35g油/315kcal），单列 dinner_cooking_oil_est_dec17（范围15–50g油）；如用户补充实际用油或做法需原位更正。番茄罐头标签来自当日照片，净含量400g为用户所报。"
+  ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1380.55,
-    "intake_kcal_booked": 1380.55,
-    "protein_g_estimate": 78.43,
-    "fat_g_estimate": 30.04,
-    "carbs_g_estimate": 182.63,
-    "intake_kcal_estimate": 1380.55,
+    "intake_kcal_base_estimate": 2584.18,
+    "intake_kcal_booked": 2584.18,
+    "protein_g_estimate": 140.53,
+    "fat_g_estimate": 84.14,
+    "carbs_g_estimate": 299.93,
+    "intake_kcal_estimate": 2584.18,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 78.43,
-      "fat_g": 30.04,
-      "carbs_g": 182.63
+      "protein_g": 140.53,
+      "fat_g": 84.14,
+      "carbs_g": 299.93
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 77.25,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      1278.55,
-      1503.55
+      2271.58,
+      2881.58
     ],
     "exercise_active_kcal": 309.0,
     "exercise_adjusted_kcal": 231.75,
     "tdee_kcal_estimate": 2415.45,
-    "estimated_deficit_kcal": 1034.8999999999999,
+    "estimated_deficit_kcal": -168.73000000000002,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -216,10 +321,11 @@
     ],
     "target_is_provisional": false,
     "energy_estimate_provisional": true,
-    "consumed_entries": 5,
+    "consumed_entries": 10,
     "protein_by_meal_g": {
       "afternoon_snack": 2.75,
       "breakfast": 35.68,
+      "dinner": 62.1,
       "lunch": 40.0
     },
     "warnings": [
@@ -239,8 +345,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 1660.0,
-    "sodium_mg_entries_with_data": 3,
+    "sodium_mg_known_sum": 3032.0,
+    "sodium_mg_entries_with_data": 7,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
