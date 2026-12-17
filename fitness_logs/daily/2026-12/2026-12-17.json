@@ -196,22 +196,22 @@
     {
       "id": "dinner_cooking_oil_est_dec17",
       "meal": "dinner",
-      "description": "番茄炒蛋烹调用油（估计35g）",
+      "description": "番茄炒蛋烹调用油（喷3g）",
       "source_kind": "database_estimate",
-      "quantity_g": 35,
+      "quantity_g": 3,
       "status": "consumed_estimated",
-      "kcal_base_estimate": 315.0,
-      "kcal_booked": 315.0,
+      "kcal_base_estimate": 27.0,
+      "kcal_booked": 27.0,
       "kcal_range": [
-        135.0,
-        450.0
+        24.0,
+        30.0
       ],
       "protein_g_estimate": 0.0,
-      "fat_g_estimate": 35.0,
+      "fat_g_estimate": 3.0,
       "carbs_g_estimate": 0.0,
       "sodium_mg_estimate": 0,
-      "basis": "用户未报用油量；按此前家庭炒菜口径 7g油/100g菜品：番茄罐头400g+鸡蛋2个约500g → 35g油×9=315kcal/F35。",
-      "uncertainty": "用油量未报告，按家常7g/100g估；实际可能约15–50g，可据实原位修正。"
+      "basis": "用户2026-12-17 21:35 更正：油是喷的3g；按食用油9kcal/g → 27kcal/F3。",
+      "uncertainty": "用户报喷油3g（非称重）；按9kcal/g折算。"
     },
     {
       "id": "dinner_rice_raw_110_dec17",
@@ -285,34 +285,62 @@
     "training_performance": null,
     "fatigue_or_pain": null
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-17",
+      "entry_id": "dinner_cooking_oil_est_dec17",
+      "reason": "用户2026-12-17 21:35更正：油是喷的3g；原位改掉此前未报油量时按家常7g/100g估的35g。",
+      "old_value": {
+        "description": "番茄炒蛋烹调用油（估计35g）",
+        "quantity_g": 35,
+        "kcal_base_estimate": 315.0,
+        "kcal_booked": 315.0,
+        "kcal_range": [
+          135.0,
+          450.0
+        ],
+        "fat_g_estimate": 35.0
+      },
+      "new_value": {
+        "description": "番茄炒蛋烹调用油（喷3g）",
+        "quantity_g": 3,
+        "kcal_base_estimate": 27.0,
+        "kcal_booked": 27.0,
+        "kcal_range": [
+          24.0,
+          30.0
+        ],
+        "fat_g_estimate": 3.0
+      }
+    }
+  ],
   "notes": [
-    "2026-12-17 晚饭用油未报告：番茄炒蛋按家庭炒菜口径 7g油/100g菜品估（番茄罐头400g+蛋2个≈500g→35g油/315kcal），单列 dinner_cooking_oil_est_dec17（范围15–50g油）；如用户补充实际用油或做法需原位更正。番茄罐头标签来自当日照片，净含量400g为用户所报。"
+    "2026-12-17 晚饭用油：用户21:35更正为喷3g → dinner_cooking_oil_est_dec17 已按 27kcal/F3 原位更正（此前未报油按家常7g/100g估35g已作废）。番茄罐头标签来自当日照片，净含量400g为用户所报。"
   ],
   "daily_summary": {
-    "intake_kcal_base_estimate": 2584.18,
-    "intake_kcal_booked": 2584.18,
+    "intake_kcal_base_estimate": 2296.18,
+    "intake_kcal_booked": 2296.18,
     "protein_g_estimate": 140.53,
-    "fat_g_estimate": 84.14,
+    "fat_g_estimate": 52.14,
     "carbs_g_estimate": 299.93,
-    "intake_kcal_estimate": 2584.18,
+    "intake_kcal_estimate": 2296.18,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
       "protein_g": 140.53,
-      "fat_g": 84.14,
+      "fat_g": 52.14,
       "carbs_g": 299.93
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 77.25,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      2271.58,
-      2881.58
+      2160.58,
+      2461.58
     ],
     "exercise_active_kcal": 309.0,
     "exercise_adjusted_kcal": 231.75,
     "tdee_kcal_estimate": 2415.45,
-    "estimated_deficit_kcal": -168.73000000000002,
+    "estimated_deficit_kcal": 119.26999999999998,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
