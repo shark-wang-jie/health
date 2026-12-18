@@ -89,6 +89,65 @@
       "sodium_mg_estimate": null,
       "basis": "用户2026-12-18报早饭榴莲蜜薯300g；榴莲蜜薯为甘薯品种，沿生红薯86kcal/100g（P1.1/F0.2/C20.1）粗估；薯类按生重计。",
       "uncertainty": "榴莲蜜薯为甘薯品种，无本次标签；按普通红薯生重86kcal/100g估，糖度更高可能略有偏差。"
+    },
+    {
+      "id": "lunch_quinoa_rice_200_dec18",
+      "meal": "lunch",
+      "description": "午饭藜麦杂粮饭（熟重约200g，全吃完）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 200,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 240.0,
+      "kcal_booked": 240.0,
+      "kcal_range": [
+        230.0,
+        250.0
+      ],
+      "protein_g_estimate": 5.5,
+      "fat_g_estimate": 0.8,
+      "carbs_g_estimate": 51.5,
+      "sodium_mg_estimate": null,
+      "basis": "照片目测：不锈钢碗一碗，约200g熟饭；白米为主+藜麦+少量黄小米/玉米，按熟米饭116kcal/100g折算约120kcal/100g→240kcal。用户2026-12-18 12:03确认吃完了。",
+      "uncertainty": "照片估量：实际熟重约180–220g，区间230–250kcal。"
+    },
+    {
+      "id": "lunch_braised_fish_dec18",
+      "meal": "lunch",
+      "description": "午饭红烧鱼块：带皮鱼中段1块（含鱼籽），去骨可食鱼肉约140g",
+      "source_kind": "photo_estimate",
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 220.0,
+      "kcal_booked": 220.0,
+      "kcal_range": [
+        200.0,
+        240.0
+      ],
+      "protein_g_estimate": 24.0,
+      "fat_g_estimate": 10.5,
+      "carbs_g_estimate": 3.0,
+      "sodium_mg_estimate": 800,
+      "basis": "照片目测：一大块带皮鱼中段，去骨可食鱼肉约130–150g，取140g；红烧（煎/过油+酱油糖）按约157kcal/100g→220kcal，P24/F10.5/C3，红烧汁钠约800mg。用户2026-12-18 12:03确认吃完了。",
+      "uncertainty": "鱼种和可食重量为目测；红烧油糖不确定，区间200–240kcal。"
+    },
+    {
+      "id": "lunch_stirfried_bokchoy_dec18",
+      "meal": "lunch",
+      "description": "午饭清炒小白菜/上海青（约220g，含油约10g）",
+      "source_kind": "photo_estimate",
+      "quantity_g": 220,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 140.0,
+      "kcal_booked": 140.0,
+      "kcal_range": [
+        100.0,
+        150.0
+      ],
+      "protein_g_estimate": 3.5,
+      "fat_g_estimate": 11.5,
+      "carbs_g_estimate": 6.5,
+      "sodium_mg_estimate": 500,
+      "basis": "照片目测：一小碗绿叶小白菜/上海青，约220g（菜本身约40kcal）；表面油光明显，按炒菜油约10–11g（90–100kcal）计；合计约140kcal，P3.5/F11.5/C6.5，钠约500mg。用户2026-12-18 12:03确认吃完了。",
+      "uncertainty": "蔬菜重量与用油量为目测，区间100–150kcal。"
     }
   ],
   "exercise_entries": [],
@@ -101,29 +160,29 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 436.35,
-    "intake_kcal_booked": 436.35,
-    "protein_g_estimate": 11.879999999999999,
-    "fat_g_estimate": 9.44,
-    "carbs_g_estimate": 72.78,
-    "intake_kcal_estimate": 436.35,
+    "intake_kcal_base_estimate": 1036.35,
+    "intake_kcal_booked": 1036.35,
+    "protein_g_estimate": 44.879999999999995,
+    "fat_g_estimate": 32.24,
+    "carbs_g_estimate": 133.78,
+    "intake_kcal_estimate": 1036.35,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 11.879999999999999,
-      "fat_g": 9.44,
-      "carbs_g": 72.78
+      "protein_g": 44.879999999999995,
+      "fat_g": 32.24,
+      "carbs_g": 133.78
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      418.35,
-      478.35
+      948.35,
+      1118.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2186.1,
-    "estimated_deficit_kcal": 1749.75,
+    "estimated_deficit_kcal": 1149.75,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -132,9 +191,10 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 2,
+    "consumed_entries": 5,
     "protein_by_meal_g": {
-      "breakfast": 11.879999999999999
+      "breakfast": 11.879999999999999,
+      "lunch": 33.0
     },
     "warnings": [
       "训练状态未确认：仅暂按基础活动估算，不等于确认休息",
@@ -154,8 +214,8 @@
     "fiber_g_known_sum": null,
     "fiber_g_entries_with_data": 0,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 104.0,
-    "sodium_mg_entries_with_data": 1,
+    "sodium_mg_known_sum": 1404.0,
+    "sodium_mg_entries_with_data": 3,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
