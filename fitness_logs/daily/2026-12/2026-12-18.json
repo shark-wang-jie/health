@@ -148,6 +148,48 @@
       "sodium_mg_estimate": 500,
       "basis": "照片目测：一小碗绿叶小白菜/上海青，约220g（菜本身约40kcal）；表面油光明显，按炒菜油约10–11g（90–100kcal）计；合计约140kcal，P3.5/F11.5/C6.5，钠约500mg。用户2026-12-18 12:03确认吃完了。",
       "uncertainty": "蔬菜重量与用油量为目测，区间100–150kcal。"
+    },
+    {
+      "id": "afternoon_luolian_sweet_potato_200_dec18",
+      "meal": "afternoon_snack",
+      "description": "下午加餐榴莲蜜薯200g（按生重）",
+      "source_kind": "database_estimate",
+      "quantity_g": 200,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 172.0,
+      "kcal_booked": 172.0,
+      "kcal_range": [
+        160.0,
+        200.0
+      ],
+      "protein_g_estimate": 2.2,
+      "fat_g_estimate": 0.4,
+      "carbs_g_estimate": 40.2,
+      "sodium_mg_estimate": null,
+      "basis": "用户2026-12-18 18:13报下午加餐榴莲蜜薯200g；沿用上午口径：榴莲蜜薯为甘薯品种，按生红薯86kcal/100g（P1.1/F0.2/C20.1）估，薯类按生重计。",
+      "uncertainty": "榴莲蜜薯无本次标签；按普通红薯生重86kcal/100g估，糖度更高可能略有偏差。"
+    },
+    {
+      "id": "afternoon_yeast_protein_toast_2_dec18",
+      "meal": "afternoon_snack",
+      "description": "下午加餐酵母蛋白吐司（最新款）2包（每包50g，共100g）",
+      "source_kind": "label_known_quantity",
+      "quantity_g": 100,
+      "status": "consumed_estimated",
+      "kcal_base_estimate": 219.6,
+      "kcal_booked": 219.6,
+      "kcal_range": [
+        205.0,
+        235.0
+      ],
+      "protein_g_estimate": 17.4,
+      "fat_g_estimate": 2.7,
+      "fiber_g_estimate": 7.0,
+      "sodium_mg_estimate": 167,
+      "basis": "2026-12-12 用户提供最新款标签：919kJ(219.6kcal)/P17.4/F2.7(饱和1.5)/C27.5/糖5.9/纤维7.0/Na167 per100g；2包×50g=100g。",
+      "uncertainty": "每包克重仍按50g推（未核实）。",
+      "carbohydrate_g_estimate": 27.5,
+      "carbs_g_estimate": 27.5
     }
   ],
   "exercise_entries": [],
@@ -160,29 +202,29 @@
   "corrections": [],
   "notes": [],
   "daily_summary": {
-    "intake_kcal_base_estimate": 1036.35,
-    "intake_kcal_booked": 1036.35,
-    "protein_g_estimate": 44.879999999999995,
-    "fat_g_estimate": 32.24,
-    "carbs_g_estimate": 133.78,
-    "intake_kcal_estimate": 1036.35,
+    "intake_kcal_base_estimate": 1427.9499999999998,
+    "intake_kcal_booked": 1427.9499999999998,
+    "protein_g_estimate": 64.47999999999999,
+    "fat_g_estimate": 35.34,
+    "carbs_g_estimate": 201.48000000000002,
+    "intake_kcal_estimate": 1427.9499999999998,
     "food_margin_kcal": 0.0,
     "base_macro_estimates": {
-      "protein_g": 44.879999999999995,
-      "fat_g": 32.24,
-      "carbs_g": 133.78
+      "protein_g": 64.47999999999999,
+      "fat_g": 35.34,
+      "carbs_g": 201.48000000000002
     },
     "completed_day_base_intake_balance_kcal": null,
     "training_discount_kcal": 0.0,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
-      948.35,
-      1118.35
+      1313.35,
+      1553.35
     ],
     "exercise_active_kcal": 0.0,
     "exercise_adjusted_kcal": 0.0,
     "tdee_kcal_estimate": 2186.1,
-    "estimated_deficit_kcal": 1149.75,
+    "estimated_deficit_kcal": 758.1500000000001,
     "completed_day_estimated_deficit_kcal": null,
     "energy_balance_scope": "provisional_recorded_balance",
     "intake_target_kcal_range": [
@@ -191,8 +233,9 @@
     ],
     "target_is_provisional": true,
     "energy_estimate_provisional": true,
-    "consumed_entries": 5,
+    "consumed_entries": 7,
     "protein_by_meal_g": {
+      "afternoon_snack": 19.599999999999998,
       "breakfast": 11.879999999999999,
       "lunch": 33.0
     },
@@ -211,11 +254,11 @@
     "carbs_g_range": null,
     "carbs_g_entries_with_range": 0,
     "carbs_g_range_coverage_complete": false,
-    "fiber_g_known_sum": null,
-    "fiber_g_entries_with_data": 0,
+    "fiber_g_known_sum": 7.0,
+    "fiber_g_entries_with_data": 1,
     "fiber_g_coverage_complete": false,
-    "sodium_mg_known_sum": 1404.0,
-    "sodium_mg_entries_with_data": 3,
+    "sodium_mg_known_sum": 1571.0,
+    "sodium_mg_entries_with_data": 4,
     "sodium_mg_coverage_complete": false,
     "fruit_vegetable_g_known_sum": null,
     "fruit_vegetable_g_entries_with_data": 0,
