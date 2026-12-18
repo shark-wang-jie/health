@@ -2,10 +2,10 @@
   "schema_version": 3,
   "date": "2026-12-18",
   "timezone": "Asia/Shanghai",
-  "record_status": "open",
-  "food_log_closed": false,
-  "closure_basis": null,
-  "food_coverage": "unknown",
+  "record_status": "final",
+  "food_log_closed": true,
+  "closure_basis": "2026-12-18 22:03 用户「封账」。饮食：早饭牛奶260mL+榴莲蜜薯300g；午饭藜麦杂粮饭200g+红烧鱼块（去骨鱼肉约140g）+清炒小白菜220g；下午榴莲蜜薯200g+酵母蛋白吐司2包；练后去皮鸭腿3个（可食240g）+榴莲蜜薯508g。全天摄入2345.4、蛋白144.8、脂肪53.8、碳水303.6；训练传统力量1:12:38（动态453、总576、均心114）+室内步行4.00km 1:04:16（动态608、总727、配速16'03），TDEE 2981.85，完成日缺口636.4（训练日目标1900–2000，超上限345.4）。午饭为照片估算，其余为标签或常规估算；榴莲蜜薯按生重86kcal/100g估。",
+  "food_coverage": "confirmed_complete",
   "training_status": "reported_training",
   "training_coverage": "confirmed_complete",
   "missing_sections": [],
@@ -290,7 +290,11 @@
     "fatigue_or_pain": null
   },
   "corrections": [],
-  "notes": [],
+  "notes": [
+    "2026-12-18 午饭照片估算：藜麦杂粮饭熟重200g、红烧鱼块去骨鱼肉约140g（带皮、含鱼籽）、清炒小白菜/上海青约220g（含油约10g）；用户确认「吃完了 你估算就行」。",
+    "2026-12-18 榴莲蜜薯全天按生重86kcal/100g估（沿用12-17生重口径）；酵母蛋白吐司按2026-12-12最新款标签919kJ(219.6kcal)/100g，2包×50g=100g。",
+    "2026-12-18 训练来自两张Apple Watch截图：传统力量18:39–19:52；室内步行19:53–20:58（4.00km，平均心率截断未填）。"
+  ],
   "daily_summary": {
     "intake_kcal_base_estimate": 2345.43,
     "intake_kcal_booked": 2345.43,
@@ -304,7 +308,7 @@
       "fat_g": 53.760000000000005,
       "carbs_g": 303.59000000000003
     },
-    "completed_day_base_intake_balance_kcal": null,
+    "completed_day_base_intake_balance_kcal": 636.4200000000001,
     "training_discount_kcal": 265.25,
     "assumption_note": "基础宏量与记账宏量区分附加余量；两个摄入口径的能量差额是模型对照，不是可信区间或真实上下界。",
     "intake_kcal_range": [
@@ -315,14 +319,14 @@
     "exercise_adjusted_kcal": 795.75,
     "tdee_kcal_estimate": 2981.85,
     "estimated_deficit_kcal": 636.4200000000001,
-    "completed_day_estimated_deficit_kcal": null,
-    "energy_balance_scope": "provisional_recorded_balance",
+    "completed_day_estimated_deficit_kcal": 636.4200000000001,
+    "energy_balance_scope": "completed_day_estimate",
     "intake_target_kcal_range": [
       1900.0,
       2000.0
     ],
     "target_is_provisional": false,
-    "energy_estimate_provisional": true,
+    "energy_estimate_provisional": false,
     "consumed_entries": 9,
     "protein_by_meal_g": {
       "afternoon_snack": 19.599999999999998,
@@ -330,10 +334,7 @@
       "lunch": 33.0,
       "postworkout": 80.29
     },
-    "warnings": [
-      "饮食完整性未确认：合计仅含已记录摄入",
-      "尚未封账：全天模型消耗减已记录摄入只是暂算差额"
-    ],
+    "warnings": [],
     "interpretation": "按偏高记账摄入估算的缺口；非实测值或真实缺口下限。食物范围不包含完整消耗误差。",
     "protein_g_range": null,
     "protein_g_entries_with_range": 0,
